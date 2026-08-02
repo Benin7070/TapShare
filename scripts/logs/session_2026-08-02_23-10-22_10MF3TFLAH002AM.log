@@ -1,0 +1,1032 @@
+[10MF3TFLAH002AM] 08-02 23:10:12.158  9874  9908 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/kernel_blob.bin
+[10MF3TFLAH002AM] 08-02 23:10:12.160  9874  9908 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/vm_snapshot_data
+[10MF3TFLAH002AM] 08-02 23:10:12.327  9874  9908 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/isolate_snapshot_data
+[10MF3TFLAH002AM] 08-02 23:10:12.610  9874  9926 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+[10MF3TFLAH002AM] 08-02 23:10:12.671  9874  9938 I flutter : The Dart VM service is listening on http://127.0.0.1:36805/4LJai7Wj_6Q=/
+[10MF3TFLAH002AM] 08-02 23:10:13.138  9874  9874 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-02 23:10:13.138  9874  9874 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-02 23:10:13.138  9874  9874 I pshare.tapshare: hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-02 23:10:13.139  9874  9874 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-02 23:10:13.670  9874  9881 I pshare.tapshare: Compiler allocated 8111KB to compile void android.view.ViewRootImpl.performTraversals()
+[10MF3TFLAH002AM] 08-02 23:10:13.691  9874  9926 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x38
+[10MF3TFLAH002AM] 08-02 23:10:13.691  9874  9926 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x3b
+[10MF3TFLAH002AM] 08-02 23:10:13.691  9874  9926 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x38
+[10MF3TFLAH002AM] 08-02 23:10:13.691  9874  9926 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x3b
+[10MF3TFLAH002AM] 08-02 23:10:15.496  1619  1643 I ActivityTaskManager: Displayed com.tapshare.tapshare/.MainActivity for user 0: +5s306ms
+[10MF3TFLAH002AM] 08-02 23:10:15.500  1619  1643 I ActivityTaskManager: Fully drawn com.tapshare.tapshare/.MainActivity: +5s306ms
+[10MF3TFLAH002AM] 08-02 23:10:15.575 26093 26093 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+[10MF3TFLAH002AM] 08-02 23:10:28.533  9874  9874 D [FBP-Android]: [FBP] onMethodCall: flutterRestart
+[10MF3TFLAH002AM] 08-02 23:10:28.547  9874  9874 D [FBP-Android]: [FBP] disconnectAllDevices(flutterRestart)
+[10MF3TFLAH002AM] 08-02 23:10:28.760  9874  9986 D vulkan  : searching for layers in '/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/lib/arm64'
+[10MF3TFLAH002AM] 08-02 23:10:28.761  9874  9986 D vulkan  : searching for layers in '/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk!/lib/arm64-v8a'
+[10MF3TFLAH002AM] 08-02 23:10:28.773  9874  9986 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+[10MF3TFLAH002AM] 08-02 23:10:29.560  9874  9874 I flutter : [TapShare-RT] [RECEIVER] Listening for incoming tap events...
+[10MF3TFLAH002AM] 08-02 23:10:29.655  9874  9874 I flutter : [TapShare-RT] [RECEIVER-LAN] Broadcasting local IP: 10.155.197.130
+[10MF3TFLAH002AM] 08-02 23:10:30.037  9874  9874 I flutter : [TapShare-RT] [BLE] Started native BLE advertising (with data: false)
+[10MF3TFLAH002AM] 08-02 23:10:30.108  9874  9874 I flutter : [TapShare-RT] [BLE] Started scanning for TapShare devices...
+[10MF3TFLAH002AM] 08-02 23:10:30.109  9874  9874 I flutter : [TapShare-RT] [BLE] Discovery started (scan + advertise)
+[10MF3TFLAH002AM] 08-02 23:10:30.128  9874  9874 I flutter : [TapShare-RT] [BLE] Started native BLE advertising (with data: true)
+[10MF3TFLAH002AM] 08-02 23:10:30.290  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -54 dBm | Smoothed: -54.0 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:10:31.908  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -56 dBm | Smoothed: -56.720359637460945 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:33.537  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -57 dBm | Smoothed: -56.16701991292342 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:35.044  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -59 dBm | Smoothed: -57.661773043398064 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:36.548  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -62 dBm | Smoothed: -58.51737006495428 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:38.441  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -54 dBm | Smoothed: -54.038757155631956 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:10:40.090  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -58 dBm | Smoothed: -56.64584593298953 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:41.592  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -53 dBm | Smoothed: -53.655892771663645 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:10:43.099  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -55 dBm | Smoothed: -55.52920232367356 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:44.010  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:44.455  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:44.617  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -59 dBm | Smoothed: -55.62133699279263 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:46.118  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -54 dBm | Smoothed: -54.85046565137167 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:10:46.443  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:47.259  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:47.633  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -54 dBm | Smoothed: -55.63575844602877 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:48.179  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:48.991  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:49.289  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -55 dBm | Smoothed: -56.35602139553768 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:49.913  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:50.912  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -56 dBm | Smoothed: -55.7192356822905 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:51.844  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:52.429  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -54 dBm | Smoothed: -54.15971287526909 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:10:53.064  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:54.032  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -53 dBm | Smoothed: -54.151272878033055 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:10:54.480  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:55.199  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:55.413  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:55.690  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -60 dBm | Smoothed: -58.48902083973167 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:57.318  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -55 dBm | Smoothed: -55.34262815757875 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:10:58.049  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:58.956  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -53 dBm | Smoothed: -54.32492582755661 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:10:59.384  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:10:59.684  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:00.503  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:00.740  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -53 dBm | Smoothed: -54.446324552907406 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:01.420  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:01.935  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:02.035  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:02.241  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -60 dBm | Smoothed: -56.39544151150078 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:11:02.652  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:03.877  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -61 dBm | Smoothed: -58.86598229484915 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:11:04.588  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:04.689  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:05.310  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (59:09:F6:02:37:46) | Raw: -57 dBm | Smoothed: -57.0 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:11:05.379  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -62 dBm | Smoothed: -61.03739859615409 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:11:05.403  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:06.119  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:06.617  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:06.722  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:06.835  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (59:09:F6:02:37:46) | Raw: -59 dBm | Smoothed: -57.94018079667969 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:11:06.995  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -57 dBm | Smoothed: -58.824793880734575 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:11:07.339  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:08.056  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:08.256  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:08.345  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (59:09:F6:02:37:46) | Raw: -70 dBm | Smoothed: -63.50884115829863 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:11:08.627  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -74 dBm | Smoothed: -69.5702956270041 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:11:08.773  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:08.952  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:09.073  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:09.174  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:09.890  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:10.096  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (59:09:F6:02:37:46) | Raw: -49 dBm | Smoothed: -55.32866632195819 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:11:10.127  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -47 dBm | Smoothed: -55.0934128096484 dBm | 🟡 NEAR (~1-2 meters)
+[10MF3TFLAH002AM] 08-02 23:11:10.190  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:10.290  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:10.364  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (59:09:F6:02:37:46) | Raw: -43 dBm | Smoothed: -48.20886152102734 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:10.503  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (59:09:F6:02:37:46) | Raw: -39 dBm | Smoothed: -44.985759988667766 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:10.533  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -46 dBm | Smoothed: -49.159466912076454 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:10.646  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (59:09:F6:02:37:46) | Raw: -38 dBm | Smoothed: -42.54074399263405 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:10.663  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -37 dBm | Smoothed: -44.9036534928497 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:10.780  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (59:09:F6:02:37:46) | Raw: -32 dBm | Smoothed: -38.85148359521213 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:10.780  9874  9874 I flutter : [TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold (-40 dBm) crossed for "TapShare Device" (-38.85148359521213 dBm)! Triggering handshake...
+[10MF3TFLAH002AM] 08-02 23:11:10.782  9874  9874 I flutter : [TapShare-RT] [TAP-EVENT] Firing tap event for "TapShare Device" (RSSI: -38.85148359521213 dBm)
+[10MF3TFLAH002AM] 08-02 23:11:10.787  9874  9874 I flutter : [TapShare-RT] [TAP-DETECTED-RECEIVER] 🔥 Tap from "TapShare Device" (RSSI: -32 dBm)
+[10MF3TFLAH002AM] 08-02 23:11:10.798  9874  9874 I flutter : [TapShare-RT] [RECEIVER] Found file metadata: Vikram (2022)  (3969954146 bytes)
+[10MF3TFLAH002AM] 08-02 23:11:11.095  9874  9874 I flutter : [TapShare-RT] [BLE] Stopped native BLE advertising
+[10MF3TFLAH002AM] 08-02 23:11:14.720  9874  9874 I flutter : [TapShare-RT] [RECEIVER-ACCEPT] User accepted transfer from "TapShare Device"
+[10MF3TFLAH002AM] 08-02 23:11:14.721  9874  9874 I flutter : [TapShare-RT] [BLE] Sending ACCEPT ACK (0x03)...
+[10MF3TFLAH002AM] 08-02 23:11:14.793  9874  9874 I flutter : [TapShare-RT] [BLE] Started native BLE advertising (with data: true)
+[10MF3TFLAH002AM] 08-02 23:11:14.822  9874  9874 I flutter : [TapShare-RT] [BLE] Started scanning for TapShare devices...
+[10MF3TFLAH002AM] 08-02 23:11:14.876  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (59:09:F6:02:37:46) | Raw: -52 dBm | Smoothed: -52.0 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:14.906  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -53 dBm | Smoothed: -53.0 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:15.451  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -44 dBm | Smoothed: -48.32973125 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:15.578  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -40 dBm | Smoothed: -45.4143253125 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:15.853  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -40 dBm | Smoothed: -43.519311453125 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:15.990  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -41 dBm | Smoothed: -42.63755244453125 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:16.117  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -41 dBm | Smoothed: -42.06440908894531 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:16.395  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -41 dBm | Smoothed: -41.69186590781445 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:16.533  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -42 dBm | Smoothed: -41.799712840079394 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:16.672  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -38 dBm | Smoothed: -40.46981334605161 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:16.806  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -38 dBm | Smoothed: -39.60537867493355 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:16.806  9874  9874 I flutter : [TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold (-40 dBm) crossed for "TapShare Device" (-39.60537867493355 dBm)! Triggering handshake...
+[10MF3TFLAH002AM] 08-02 23:11:16.806  9874  9874 I flutter : [TapShare-RT] [TAP-EVENT] Firing tap event for "TapShare Device" (RSSI: -39.60537867493355 dBm)
+[10MF3TFLAH002AM] 08-02 23:11:17.077  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -41 dBm | Smoothed: -40.093496138706804 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:17.343  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -39 dBm | Smoothed: -39.71077249015942 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:17.476  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -40 dBm | Smoothed: -39.81200211860363 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:17.618  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -41 dBm | Smoothed: -40.22780137709236 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[10MF3TFLAH002AM] 08-02 23:11:17.755  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -37 dBm | Smoothed: -39.098070895110034 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:18.041  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -37 dBm | Smoothed: -38.36374608182152 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:18.175  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -37 dBm | Smoothed: -37.886434953183986 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:18.306  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -37 dBm | Smoothed: -37.57618271956959 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:18.317  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:18.440  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -38 dBm | Smoothed: -37.724518767720234 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:18.572  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -41 dBm | Smoothed: -38.87093719901815 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:18.713  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (66:65:EA:F1:33:B1) | Raw: -36 dBm | Smoothed: -37.8661091793618 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:18.733  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:18.821  9874  9874 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (57:BD:C0:2E:4E:44) | Raw: -38 dBm | Smoothed: -38.0 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[10MF3TFLAH002AM] 08-02 23:11:18.821  9874  9874 I flutter : [TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold (-40 dBm) crossed for "TapShare Device" (-38.0 dBm)! Triggering handshake...
+[10MF3TFLAH002AM] 08-02 23:11:18.821  9874  9874 I flutter : [TapShare-RT] [TAP-EVENT] Firing tap event for "TapShare Device" (RSSI: -38.0 dBm)
+[10MF3TFLAH002AM] 08-02 23:11:18.846  9874  9874 I flutter : [TapShare-RT] [BLE] Stopped native BLE advertising
+[10MF3TFLAH002AM] 08-02 23:11:19.006  9874  9874 I flutter : [TapShare-RT] [TRANSFER] Evaluating strategy: LOCAL LAN
+[10MF3TFLAH002AM] 08-02 23:11:19.033  9874  9874 I flutter : [TapShare-RT] [LOCAL-LAN] TCP server started on port 8888. Waiting for LAN connection...
+[10MF3TFLAH002AM] 08-02 23:11:21.064  9874  9874 I flutter : [TapShare-RT] [LOCAL-LAN] LAN Connection established! Bypassing further strategies.
+[10MF3TFLAH002AM] 08-02 23:11:21.136  9874  9926 E BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:1,a:6) acquireNextBufferLocked: Can't acquire next buffer. Already acquired max frames 6 max:4 + 2
+[10MF3TFLAH002AM] 08-02 23:11:21.204  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 0 B/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.265  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 659.8 KB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.268  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 1.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.271  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 1.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.274  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 2.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.276  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 2.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.279  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 3.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.281  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 3.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.285  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.289  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.291  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.293  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.295  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.297  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.299  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.300  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.301  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.302  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.321  8263 10484 D SQLiteQueryBuilder: INSERT INTO files (_user_id,inferred_date,format,bucket_display_name,owner_package_name,parent,volume_name,date_expires,_modifier,_display_name,mime_type,_data,title,is_trashed,is_pending,date_added,bucket_id,media_type,relative_path,generation_added,generation_modified,_id) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,(SELECT generation FROM local_metadata),(SELECT generation FROM local_metadata),_GET_ID( '/storage/emulated/0/Download/TapShare/Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv.tmp' ))
+[10MF3TFLAH002AM] 08-02 23:11:21.343  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.379  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.394  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.410  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.415  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.419  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.422  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.425  8263  8373 V DatabaseBackupAndRecovery: Created relation b/w 704 and com.tapshare.tapshare::0
+[10MF3TFLAH002AM] 08-02 23:11:21.427  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.429  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.432  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.435  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.440  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.442  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.445  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.448  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.464  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.468  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.472  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.478  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.482  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.484  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.487  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.489  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.491  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 7.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.493  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 8.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.494  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 8.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.593  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.602  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.610  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.625  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.659  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.741  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.767  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.786  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.796  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.803  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.817  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.846  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.897  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.907  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.914  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.928  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.950  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.962  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.973  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:21.990  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.032  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.091  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.099  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.105  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.110  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.115  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.122  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.133  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.158  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.186  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.221  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.230  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.235  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.239  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.244  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.248  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.252  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.256  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.260  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.265  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.283  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.307  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.320  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.350  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.355  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.361  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.365  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.369  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.372  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.375  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.379  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.382  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.384  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 4.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.387  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.389  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.392  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.395  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.397  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.399  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.401  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.404  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.406  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.408  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.411  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.412  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.413  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.414  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.415  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.416  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.518  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.525  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.531  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.537  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.542  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.548  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.554  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.568  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.584  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.612  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.628  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.633  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.640  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.645  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.650  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.655  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.659  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.667  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.683  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.697  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.704  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.725  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.738  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.744  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.748  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.752  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.755  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.759  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.762  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.766  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.769  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.772  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.775  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.781  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.793  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.798  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.803  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.809  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.813  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.820  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.826  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.855  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.866  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.869  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.872  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.874  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.876  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.878  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.880  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.881  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.882  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.883  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.884  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.927  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.950  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:22.998  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.008  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.017  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.025  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.033  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.043  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.055  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.071  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.126  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.156  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.165  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.173  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.182  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.195  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.225  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.259  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.275  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.283  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.291  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.299  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.311  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.330  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.352  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.389  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.409  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.417  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.425  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.434  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.454  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.469  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.511  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.518  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.524  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.531  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.537  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.543  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.548  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.554  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.560  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.565  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.573  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.591  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.641  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.647  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.653  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.659  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.664  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.669  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.675  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.680  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.684  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.689  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.694  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.705  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.717  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.730  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.765  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.770  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.774  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.777  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.781  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.784  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.788  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.791  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.794  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.797  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.5 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.800  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.803  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.805  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.808  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.810  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.812  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.6 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.815  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.817  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.819  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.821  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.823  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.824  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.827  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.830  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.835  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.837  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.839  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.840  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.921  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.927  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.933  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.939  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.944  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.950  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.959  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.974  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:23.993  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.031  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.037  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.042  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.047  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.7 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.051  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.056  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.062  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.068  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.074  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.079  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.095  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.109  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.132  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.148  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.153  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.158  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.162  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.165  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.169  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.172  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.175  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.179  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.182  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.185  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.187  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.190  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.196  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.202  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.208  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.215  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.220  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.234  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.239  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.256  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.264  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.274  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.277  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.279  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.280  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.281  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.282  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.283  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.328  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.360  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.402  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.411  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.420  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.428  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.436  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.444  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.452  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.461  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.472  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.533  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.562  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.570  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.577  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.584  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.592  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.602  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.618  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.637  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.675  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.682  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.689  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.695  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.702  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.708  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.714  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.721  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.728  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.747  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.758  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.783  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.803  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.809  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.814  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.820  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.825  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.830  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.835  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.841  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.848  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.860  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.875  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.887  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.924  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.929  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.934  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.938  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.943  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.947  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.8 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.951  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.955  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.958  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.962  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.966  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.970  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:24.979  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.001  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.006  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.014  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.021  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.030  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.044  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.059  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.062  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.067  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.070  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.072  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 5.9 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.074  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.077  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.079  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.081  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.083  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.085  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.087  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.088  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.090  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.091  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.092  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.093  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.094  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.095  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.095  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.119  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.125  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.133  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.155  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.236  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.241  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.246  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.0 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.252  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.257  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.262  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.267  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.273  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.288  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.299  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.309  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.343  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.348  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.352  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.356  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.360  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.364  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.367  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.371  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.375  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.378  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.382  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.385  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.388  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.393  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.400  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.411  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.417  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.428  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.435  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.461  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.467  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.470  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.474  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.476  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.478  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.480  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.482  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.484  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.486  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.487  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.489  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.490  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.491  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.492  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.493  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.494  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.495  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.552  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.594  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.617  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.626  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.635  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.644  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.653  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.662  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.673  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.698  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.710  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.743  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.774  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.782  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.790  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.797  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.805  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.813  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.821  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.830  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.857  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.889  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.913  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.921  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.928  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.936  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.943  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.950  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.959  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.977  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:25.996  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.025  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.041  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.047  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.054  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.060  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.066  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.072  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.078  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.086  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.102  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.112  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.124  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.160  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.166  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.171  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.176  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.181  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.186  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.191  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.195  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.200  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.204  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.209  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.214  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.219  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.232  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.272  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.287  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.291  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.295  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.298  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.302  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.305  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.308  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.311  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.314  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.1 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.317  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.320  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.323  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.325  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.327  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.330  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.332  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.334  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.336  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.338  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.340  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.342  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.344  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.345  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.346  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.362  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.363  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.365  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.366  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.468  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.476  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.482  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.488  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.494  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.502  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.512  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.522  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.530  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.538  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.544  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.562  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.574  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.587  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.619  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.624  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.629  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.633  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.638  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.642  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.646  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.650  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.654  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.658  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.662  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.666  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.669  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.673  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.681  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.689  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.699  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.707  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.717  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.744  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.748  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.751  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.753  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.756  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.758  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.760  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.762  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.764  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.766  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.767  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.769  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.770  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.771  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.772  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.773  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.774  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.775  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.828  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.872  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.893  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.901  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.910  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.919  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.927  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.936  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.947  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.972  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:26.988  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.024  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.036  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.044  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.052  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.059  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.068  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.075  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.086  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.110  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.143  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.168  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.175  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.183  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.189  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.196  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.203  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.212  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 0%
+[10MF3TFLAH002AM] 08-02 23:11:27.241  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.275  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.295  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.302  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.308  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.313  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.319  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.325  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.330  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.336  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.344  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.356  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.374  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.419  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.424  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.429  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.434  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.439  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.443  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.448  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.452  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.457  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.461  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.465  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.471  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.482  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.491  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.508  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.540  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.545  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.549  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.552  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.556  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.2 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.560  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.563  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.566  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.569  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.572  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.575  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.578  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.581  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.584  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.586  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.588  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.591  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.593  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.595  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.597  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.599  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.601  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.603  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.605  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.609  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.611  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.613  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.614  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.615  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.701  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.717  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.723  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.728  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.734  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.739  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.745  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.750  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.758  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.773  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.782  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.796  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.820  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.837  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.843  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.848  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.852  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.857  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.861  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.865  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.869  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.873  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.892  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.896  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.901  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.912  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.922  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.928  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.939  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.963  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.980  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.985  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.988  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.991  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.994  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.997  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:27.999  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.002  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.004  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.007  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.009  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.011  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.014  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.015  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.017  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.019  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.020  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.022  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.023  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.024  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.024  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.025  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.026  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.088  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.147  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:28.157  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:32.929  9874  9878 I pshare.tapshare: Thread[2,tid=9878,WaitingInMainSignalCatcherLoop,Thread*=0xb400007800023570,peer=0x2800368,"Signal Catcher"]: reacting to signal 3
+[10MF3TFLAH002AM] 08-02 23:11:32.929  9874  9878 I pshare.tapshare:
+[10MF3TFLAH002AM] 08-02 23:11:35.038  9874  9878 I pshare.tapshare: Wrote stack traces to tombstoned
+[10MF3TFLAH002AM] 08-02 23:11:36.225  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.225  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.226  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.3 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.5 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.227  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:36.228  9874  9874 I flutter : [TapShare-RT] [STREAMING] Vikram (2022) Tamil HQ BluRay - 1080p - x264 - (DD+5.1 A.mkv | 6.4 MB/s | 1%
+[10MF3TFLAH002AM] 08-02 23:11:39.376  9874  9874 I libc    : Requested dump for pid 9874 (pshare.tapshare)
+[10MF3TFLAH002AM] 08-02 23:11:46.419 10249 10249 I artd    : GetBestInfo: /data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk has no usable artifacts
+[10MF3TFLAH002AM] 08-02 23:11:46.429 10764 10764 I pshare.tapshare: Late-enabling -Xcheck:jni
+[10MF3TFLAH002AM] 08-02 23:11:46.477 10764 10764 I pshare.tapshare: Using generational CollectorTypeCC GC.
+[10MF3TFLAH002AM] 08-02 23:11:46.648 10764 10764 E pshare.tapshare: BBinder_init Processname  <pre-initialized>
+[10MF3TFLAH002AM] 08-02 23:11:46.648 10764 10764 E pshare.tapshare: BBinder_init hasGetProcessName  <pre-initialized>
+[10MF3TFLAH002AM] 08-02 23:11:47.152 10764 10764 D nativeloader: Configuring clns-7 for other apk /data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/lib/arm64:/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.tapshare.tapshare
+[10MF3TFLAH002AM] 08-02 23:11:47.204 10764 10764 V GraphicsEnvironment: com.tapshare.tapshare is not listed in per-application setting
+[10MF3TFLAH002AM] 08-02 23:11:47.387 10764 10825 D FlutterJNI: Beginning load of flutter...
+[10MF3TFLAH002AM] 08-02 23:11:47.443 10764 10825 D nativeloader: Load /data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk!/lib/arm64-v8a/libflutter.so using class loader ns clns-7 (caller=/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk): ok
+[10MF3TFLAH002AM] 08-02 23:11:47.445 10764 10825 D FlutterJNI: flutter (null) was loaded normally!
+[10MF3TFLAH002AM] 08-02 23:11:47.531 10764 10828 D vulkan  : searching for layers in '/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/lib/arm64'
+[10MF3TFLAH002AM] 08-02 23:11:47.531 10764 10828 D vulkan  : searching for layers in '/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk!/lib/arm64-v8a'
+[10MF3TFLAH002AM] 08-02 23:11:47.648 10764 10828 D vulkan  : added global layer 'VK_LAYER_KHRONOS_validation' from library '/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk!/lib/arm64-v8a/libVkLayer_khronos_validation.so'
+[10MF3TFLAH002AM] 08-02 23:11:47.652 10764 10828 D vulkan  : searching for layers in '/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/lib/arm64'
+[10MF3TFLAH002AM] 08-02 23:11:47.652 10764 10828 D vulkan  : searching for layers in '/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk!/lib/arm64-v8a'
+[10MF3TFLAH002AM] 08-02 23:11:47.685 10764 10828 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+[10MF3TFLAH002AM] 08-02 23:11:47.872 10764 10839 I flutter : The Dart VM service is listening on http://127.0.0.1:46691/MC9yi7ynD2k=/
+[10MF3TFLAH002AM] 08-02 23:11:48.736 10764 10764 D nativeloader: Load /data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk!/lib/arm64-v8a/libdartjni.so using class loader ns clns-7 (caller=/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk!classes9.dex): ok
+[10MF3TFLAH002AM] 08-02 23:11:48.840 10764 10764 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-02 23:11:48.840 10764 10764 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-02 23:11:48.840 10764 10764 I pshare.tapshare: hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-02 23:11:48.840 10764 10764 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-02 23:11:48.864 10764 10764 D FlutterRenderer: Width is zero. 0,0
+[10MF3TFLAH002AM] 08-02 23:11:49.315 10764 10860 D vulkan  : searching for layers in '/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/lib/arm64'
+[10MF3TFLAH002AM] 08-02 23:11:49.317 10764 10860 D vulkan  : searching for layers in '/data/app/~~gZ66lhZQ2jwweBWwRG2bPA==/com.tapshare.tapshare-yZKO9G9JDijQh04M4ogQWw==/base.apk!/lib/arm64-v8a'
+[10MF3TFLAH002AM] 08-02 23:11:49.340 10764 10860 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+[10MF3TFLAH002AM] 08-02 23:11:50.076 10764 10764 D FlutterRenderer: Width is zero. 0,0
+[10MF3TFLAH002AM] 08-02 23:11:50.128 10764 10764 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-02 23:11:50.145 10764 10764 D BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:0,a:0) constructor()
+[10MF3TFLAH002AM] 08-02 23:11:50.145 10764 10764 D BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:0,a:0) update width=720 height=1612 format=4 mTransformHint=0
+[10MF3TFLAH002AM] 08-02 23:11:50.164 10764 10771 I pshare.tapshare: Compiler allocated 8111KB to compile void android.view.ViewRootImpl.performTraversals()
+[10MF3TFLAH002AM] 08-02 23:11:50.165 10764 10828 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x38
+[10MF3TFLAH002AM] 08-02 23:11:50.165 10764 10828 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x3b
+[10MF3TFLAH002AM] 08-02 23:11:50.165 10764 10828 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x38
+[10MF3TFLAH002AM] 08-02 23:11:50.165 10764 10828 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x3b
+[10MF3TFLAH002AM] 08-02 23:11:50.489  1619  8740 D BatteryStatsService: noteVideoSurfaceChanged  noteWhich: 49,arg1: 720, arg2: 1612, arg3: 10764, arg4: 1, name: com.tapshare.tapshare
+[10MF3TFLAH002AM] 08-02 23:11:51.746 10764 10828 D BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:0,a:1) acquireNextBufferLocked size=720x1612 mFrameNumber=1 applyTransaction=true mTimestamp=588249822660292(auto) mPendingTransactions.size=0 graphicBufferId=46231027974154 transform=0
+[10MF3TFLAH002AM] 08-02 23:11:51.823  1619  2374 D BatteryStatsService: noteVideoSurfaceChanged  noteWhich: 49,arg1: 720, arg2: 1612, arg3: 10764, arg4: 1, name: com.tapshare.tapshare
+[10MF3TFLAH002AM] 08-02 23:11:52.181  1619  1643 I ActivityTaskManager: Displayed com.tapshare.tapshare/.MainActivity for user 0: +5s654ms
+[10MF3TFLAH002AM] 08-02 23:11:52.185  1619  1643 I ActivityTaskManager: Fully drawn com.tapshare.tapshare/.MainActivity: +5s654ms
+[10MF3TFLAH002AM] 08-02 23:11:52.206 10764 10764 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-02 23:11:52.253 26093 26093 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+[10MF3TFLAH002AM] 08-02 23:11:55.512 10764 10944 D ProfileInstaller: Installing profile for com.tapshare.tapshare

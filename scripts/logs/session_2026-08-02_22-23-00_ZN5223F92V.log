@@ -1,0 +1,485 @@
+[ZN5223F92V] 08-02 22:23:02.066 26835 26854 D vulkan  : searching for layers in '/data/app/~~-LhgCkLCvlUBQ1Rjbzk8SQ==/com.tapshare.tapshare-K_HyV2SwsWdPrxeBjNoicg==/lib/arm64'
+[ZN5223F92V] 08-02 22:23:02.066 26835 26854 D vulkan  : searching for layers in '/data/app/~~-LhgCkLCvlUBQ1Rjbzk8SQ==/com.tapshare.tapshare-K_HyV2SwsWdPrxeBjNoicg==/base.apk!/lib/arm64-v8a'
+[ZN5223F92V] 08-02 22:23:02.071 26835 26854 D vulkan  : added global layer 'VK_LAYER_KHRONOS_validation' from library '/data/app/~~-LhgCkLCvlUBQ1Rjbzk8SQ==/com.tapshare.tapshare-K_HyV2SwsWdPrxeBjNoicg==/base.apk!/lib/arm64-v8a/libVkLayer_khronos_validation.so'
+[ZN5223F92V] 08-02 22:23:02.141 26835 26856 D FlutterJNI: Beginning load of flutter...
+[ZN5223F92V] 08-02 22:23:02.196 26835 26854 I AdrenoVK-0: Process Name        : com.tapshare.tapshare
+[ZN5223F92V] 08-02 22:23:02.216 26835 26856 D nativeloader: Load /data/app/~~-LhgCkLCvlUBQ1Rjbzk8SQ==/com.tapshare.tapshare-K_HyV2SwsWdPrxeBjNoicg==/base.apk!/lib/arm64-v8a/libflutter.so using class loader ns clns-9 (caller=/data/app/~~-LhgCkLCvlUBQ1Rjbzk8SQ==/com.tapshare.tapshare-K_HyV2SwsWdPrxeBjNoicg==/base.apk): ok
+[ZN5223F92V] 08-02 22:23:02.217 26835 26856 D FlutterJNI: flutter (null) was loaded normally!
+[ZN5223F92V] 08-02 22:23:03.009 26835 26857 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/kernel_blob.bin
+[ZN5223F92V] 08-02 22:23:03.010 26835 26857 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/vm_snapshot_data
+[ZN5223F92V] 08-02 22:23:03.083 26835 26857 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/isolate_snapshot_data
+[ZN5223F92V] 08-02 22:23:03.098 26835 26835 W pshare.tapshare: type=1400 audit(0.0:130195): avc:  denied  { read } for  name="max_map_count" dev="proc" ino=25362446 scontext=u:r:untrusted_app:s0:c1,c258,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.tapshare.tapshare
+[ZN5223F92V] 08-02 22:23:03.113 26835 26869 I AdrenoVK-0: Process Name        : com.tapshare.tapshare
+[ZN5223F92V] 08-02 22:23:03.127 26835 26869 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+[ZN5223F92V] 08-02 22:23:03.239 26835 26881 I flutter : The Dart VM service is listening on http://127.0.0.1:35141/NAnjQJNfJpY=/
+[ZN5223F92V] 08-02 22:23:03.502 26835 26835 D nativeloader: Load /data/app/~~-LhgCkLCvlUBQ1Rjbzk8SQ==/com.tapshare.tapshare-K_HyV2SwsWdPrxeBjNoicg==/base.apk!/lib/arm64-v8a/libdartjni.so using class loader ns clns-9 (caller=/data/app/~~-LhgCkLCvlUBQ1Rjbzk8SQ==/com.tapshare.tapshare-K_HyV2SwsWdPrxeBjNoicg==/base.apk!classes9.dex): ok
+[ZN5223F92V] 08-02 22:23:03.566 26835 26835 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[ZN5223F92V] 08-02 22:23:03.566 26835 26835 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[ZN5223F92V] 08-02 22:23:03.566 26835 26835 I pshare.tapshare: hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[ZN5223F92V] 08-02 22:23:03.566 26835 26835 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[ZN5223F92V] 08-02 22:23:03.588 26835 26835 D FlutterRenderer: Width is zero. 0,0
+[ZN5223F92V] 08-02 22:23:03.916  1905  2010 D CoreBackPreview: Window{fc9a932 u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2bcac2c, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+[ZN5223F92V] 08-02 22:23:03.935 26835 26835 D FlutterRenderer: Width is zero. 0,0
+[ZN5223F92V] 08-02 22:23:03.959 26835 26841 I pshare.tapshare: Compiler allocated 5489KB to compile void android.view.ViewRootImpl.performTraversals()
+[ZN5223F92V] 08-02 22:23:03.963 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:23:03.965  2074  2271 D SurfaceFlinger: updateWinowInfo=1, setFocusedWindow timestamp=301030975359330, windowName=fc9a932 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity
+[ZN5223F92V] 08-02 22:23:05.080  1905  2248 I ActivityTaskManager: Displayed com.tapshare.tapshare/.MainActivity for user 0: +3s415ms
+[ZN5223F92V] 08-02 22:23:05.080  1905  2248 I ActivityTaskManager: Fully drawn com.tapshare.tapshare/.MainActivity: +3s415ms
+[ZN5223F92V] 08-02 22:23:05.093 26835 26835 D WindowLayoutComponentImpl: Register WindowLayoutInfoListener on Context=com.tapshare.tapshare.MainActivity@e9fd226, of which baseContext=android.app.ContextImpl@45eba44
+[ZN5223F92V] 08-02 22:23:05.096 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:23:05.106  1905  2301 W MotoBatteryCareService: uid: 10513 pkgName:com.tapshare.tapshare come to foreground
+[ZN5223F92V] 08-02 22:23:05.116  1905  3528 I ImeTracker: com.tapshare.tapshare:49e0a493: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+[ZN5223F92V] 08-02 22:23:05.118 26835 26835 I ImeTracker: com.tapshare.tapshare:49e0a493: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+[ZN5223F92V] 08-02 22:23:05.136  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+[ZN5223F92V] 08-02 22:23:05.140  1905  2010 W PackageConfigPersister: App-specific configuration not found for packageName: com.tapshare.tapshare and userId: 0
+[ZN5223F92V] 08-02 22:23:05.226  3890  4060 D BufferQueueProducer: [Splash Screen com.tapshare.tapshare#88206(BLAST Consumer)pid:3890](id:f3200001df4,api:1,p:3890,c:3890) disconnect: api 1
+[ZN5223F92V] 08-02 22:23:09.385 26835 26835 W pshare.tapshare: Unable to open libdolphin.so: dlopen failed: library "libdolphin.so" not found.
+[ZN5223F92V] 08-02 22:23:09.520 26835 26835 D [FBP-Android]: [FBP] onMethodCall: flutterRestart
+[ZN5223F92V] 08-02 22:23:09.534 26835 26835 D [FBP-Android]: [FBP] disconnectAllDevices(flutterRestart)
+[ZN5223F92V] 08-02 22:23:09.579  1905  5564 I ActivityManager: Background started FGS: Allowed [callingPackage: com.tapshare.tapshare; callingUid: 10513; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=com.tapshare.tapshare/com.pravera.flutter_foreground_task.service.ForegroundService }; code:PROC_STATE_TOP; tempAllowListReason:<null>; allowWiu:12; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+[ZN5223F92V] 08-02 22:23:09.594  1905  5564 I ActivityManager: Background started FGS: Allowed [callingPackage: com.tapshare.tapshare; callingUid: 10513; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=com.tapshare.tapshare/com.pravera.flutter_foreground_task.service.ForegroundService }; code:PROC_STATE_TOP; tempAllowListReason:<null>; allowWiu:12; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+[ZN5223F92V] 08-02 22:23:09.598  1905  6656 I WifiService: acquireWifiLock uid=10513 lockMode=3 packageName=com.tapshare.tapshare
+[ZN5223F92V] 08-02 22:23:09.608 26835 26918 I AdrenoVK-0: Process Name        : com.tapshare.tapshare
+[ZN5223F92V] 08-02 22:23:09.617 26835 26918 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+[ZN5223F92V] 08-02 22:23:09.804 32223 32223 D NotificationListener: onNotificationPosted carry out sbn = StatusBarNotification(pkg=com.tapshare.tapshare user=UserHandle{0} id=1000 tag=null key=0|com.tapshare.tapshare|1000|null|10513: Notification(channel=tapshare_service_channel shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE color=0x00000000 vis=PUBLIC))
+[ZN5223F92V] 08-02 22:23:09.821 26631 26631 I MotoDesktopLog: [ NotificationMonitorService ] - onNotificationPosted: Notification(channel=tapshare_service_channel shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE color=0x00000000 vis=PUBLIC)
+[ZN5223F92V] 08-02 22:23:10.140 26835 26835 I flutter : [TapShare-RT] [RECEIVER] Listening for incoming tap events...
+[ZN5223F92V] 08-02 22:23:10.144 26835 26938 D ProfileInstaller: Installing profile for com.tapshare.tapshare
+[ZN5223F92V] 08-02 22:23:10.237 26835 26835 I flutter : [TapShare-RT] [RECEIVER-LAN] Broadcasting local IP: 192.0.0.2
+[ZN5223F92V] 08-02 22:23:10.414 26835 26835 I flutter : [TapShare-RT] [BLE] Started native BLE advertising (with data: true)
+[ZN5223F92V] 08-02 22:23:10.448 26835 26835 I flutter : [TapShare-RT] [BLE] Started scanning for TapShare devices...
+[ZN5223F92V] 08-02 22:23:10.574 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -58 dBm | Smoothed: -58.0 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:12.118 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -58 dBm | Smoothed: -58.918247164890985 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:12.185  1905  6652 I InputDispatcher: Channel [Gesture Monitor] swipe-up is stealing input gesture for device 5 from [fc9a932 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity, [Gesture Monitor] moto_actions_input_channel, [Gesture Monitor] sysui_input_dispatcher]
+[ZN5223F92V] 08-02 22:23:12.219  1905  4082 I ModeMonitor: TOP: Uid:10513, Name:com.tapshare.tapshare, Top:false , App is top:false
+[ZN5223F92V] 08-02 22:23:12.311  1905  2248 V WindowManager:         {WCT{RemoteToken{edcf881 Task{6e0bc24 #763 type=standard I=com.tapshare.tapshare/.MainActivity}}} m=TO_BACK f=NONE pTaskId=-1 leash=Surface(name=Task=763)/@0xedb438d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+[ZN5223F92V] 08-02 22:23:12.348  1905  2301 D addPss  : tracker=ProcessState{62e0220 com.tapshare.tapshare/10513 pkg=com.tapshare.tapshare}
+[ZN5223F92V] 08-02 22:23:12.902 26835 26869 D BufferQueueProducer: [8e47181 SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity](BLAST)#88219(BLAST Consumer)pid:26835](id:68d300000001,api:1,p:26835,c:26835) disconnect: api 1
+[ZN5223F92V] 08-02 22:23:12.903 26835 26835 D BufferQueueProducer: [8e47181 SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity](BLAST)#88219(BLAST Consumer)pid:26835](id:68d300000001,api:0,p:-1,c:26835) disconnect: api -1
+[ZN5223F92V] 08-02 22:23:12.930 26835 26854 D BufferQueueProducer: [com.tapshare.tapshare/com.tapshare.tapshare.MainActivity#88214(BLAST Consumer)pid:26835](id:68d300000000,api:1,p:26835,c:26835) disconnect: api 1
+[ZN5223F92V] 08-02 22:23:13.641 19334 19406 D d       : component is ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.LauncherActivity} UserHandle{0}
+[ZN5223F92V] 08-02 22:23:13.674 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -62 dBm | Smoothed: -60.59391690650841 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:15.247 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -61 dBm | Smoothed: -60.07161202254723 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:16.806 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -56 dBm | Smoothed: -55.68101087252974 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:18.394 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -56 dBm | Smoothed: -56.402351610219796 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:20.064 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -57 dBm | Smoothed: -56.974389435012185 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:21.644 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -59 dBm | Smoothed: -58.1008603394194 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:22.491  1905  2301 D addPss  : tracker=ProcessState{62e0220 com.tapshare.tapshare/10513 pkg=com.tapshare.tapshare}
+[ZN5223F92V] 08-02 22:23:23.022 19334 19406 D d       : component is ComponentInfo{com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.LauncherActivity} UserHandle{0}
+[ZN5223F92V] 08-02 22:23:23.204 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -58 dBm | Smoothed: -58.52630112085527 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:24.753 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -58 dBm | Smoothed: -58.453395829281945 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:26.328 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -58 dBm | Smoothed: -57.95390336646035 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:27.887 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -59 dBm | Smoothed: -58.107835132994985 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:29.462 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -58 dBm | Smoothed: -57.35280911591076 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:31.029 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -56 dBm | Smoothed: -56.678108629220134 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:32.585 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -57 dBm | Smoothed: -57.82162016980698 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:34.161 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -57 dBm | Smoothed: -57.35182487147611 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:35.730 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -60 dBm | Smoothed: -59.530008025931316 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:37.304 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -56 dBm | Smoothed: -57.735806581769594 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:38.853 27913 27967 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #6: ComponentInfo{com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}
+[ZN5223F92V] 08-02 22:23:38.853 27913 27967 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #21: ComponentInfo{com.google.android.apps.classroom/com.google.android.apps.classroom.classroomflutter.share.ShareIntentHandlerActivity}
+[ZN5223F92V] 08-02 22:23:38.871 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -58 dBm | Smoothed: -57.390323155978855 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:38.954 27913 27913 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}, intent component: ComponentInfo{com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}
+[ZN5223F92V] 08-02 22:23:38.955 27913 27913 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.google.android.apps.classroom/com.google.android.apps.classroom.classroomflutter.share.ShareIntentHandlerActivity}, intent component: ComponentInfo{com.google.android.apps.classroom/com.google.android.apps.classroom.classroomflutter.share.ShareIntentHandlerActivity}
+[ZN5223F92V] 08-02 22:23:40.453 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -60 dBm | Smoothed: -60.1958660303348 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:42.010 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -61 dBm | Smoothed: -59.91779179887088 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:42.249 27913 27913 D ChooserActivity: ResolveInfo Package is com.tapshare.tapshare
+[ZN5223F92V] 08-02 22:23:42.263  1905  1998 I ActivityTaskManager: START u0 {act=android.intent.action.SEND typ=video/mp4 flg=0x1b088001 xflg=0x4 cmp=com.tapshare.tapshare/.MainActivity clip={video/mp4 {U(content)}} (has extras)} with LAUNCH_SINGLE_TOP from uid 10180 (realCallingUid=10127) (startActivityAsCaller) (sr=141118783) (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+[ZN5223F92V] 08-02 22:23:42.264 27913 27913 I ShareResultSender: onComponentSelected: ComponentInfo{com.tapshare.tapshare/com.tapshare.tapshare.MainActivity} directShare=false cross=false
+[ZN5223F92V] 08-02 22:23:42.268 32223 32223 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=767, baseIntent=Intent { act=android.intent.action.SEND typ=video/mp4 flg=0x1b088001 cmp=com.tapshare.tapshare/.MainActivity }
+[ZN5223F92V] 08-02 22:23:42.270  3890  3974 V WindowManagerShell: Transition requested (#5950): android.os.BinderProxy@cf18937 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=767 effectiveUid=10513 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.SEND typ=video/mp4 flg=0x1b088001 cmp=com.tapshare.tapshare/.MainActivity } baseActivity=ComponentInfo{com.tapshare.tapshare/com.tapshare.tapshare.MainActivity} topActivity=ComponentInfo{com.tapshare.tapshare/com.tapshare.tapshare.MainActivity} origActivity=null realActivity=ComponentInfo{com.tapshare.tapshare/com.tapshare.tapshare.MainActivity} numActivities=1 lastActiveTime=470262881 supportsMultiWindow=true supportsGlobalFreeform=true resizeMode=1 isResizeable=true isAppLocked=false isShowDecorCaptionWindowRequest=false canKillAndRestart=true minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@2305ea4} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 94 - 0, 0) topActivityInfo=ActivityInfo{246740d com.tapshare.tapshare.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(281, 677 - 800, 1757) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null lastDisplayId=0 callingUid=10180}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 5950 }
+[ZN5223F92V] 08-02 22:23:42.274  1905  2301 W MotoBatteryCareService: uid: 10513 pkgName:com.tapshare.tapshare come to foreground
+[ZN5223F92V] 08-02 22:23:42.294  1905  4082 I ModeMonitor: TOP: Uid:10513, Name:com.tapshare.tapshare, Top:true , App is top:true
+[ZN5223F92V] 08-02 22:23:42.296  6973  3877 W DynamicVolume: DynamicVolumeService: onForegroundActivitiesChanged, record latest volume: AppStartVolume(packageUid=10513, packageName=com.tapshare.tapshare, timeInMillis=1785689622295, date=Sun Aug 02 22:23:42 GMT+05:30 2026, startVolume=4, deviceType=2)
+[ZN5223F92V] 08-02 22:23:42.329  1905  2248 V WindowManager: Sent Transition (#5950) createdAt=08-02 22:23:42.256 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=767 effectiveUid=10513 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.SEND typ=video/mp4 flg=0x1b088001 cmp=com.tapshare.tapshare/.MainActivity } baseActivity=ComponentInfo{com.tapshare.tapshare/com.tapshare.tapshare.MainActivity} topActivity=ComponentInfo{com.tapshare.tapshare/com.tapshare.tapshare.MainActivity} origActivity=null realActivity=ComponentInfo{com.tapshare.tapshare/com.tapshare.tapshare.MainActivity} numActivities=1 lastActiveTime=470262881 supportsMultiWindow=true supportsGlobalFreeform=true resizeMode=1 isResizeable=true isAppLocked=false isShowDecorCaptionWindowRequest=false canKillAndRestart=true minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{RemoteToken{30a1f6f Task{146ad8f #767 type=standard I=com.tapshare.tapshare/.MainActivity}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 94 - 0, 0) topActivityInfo=ActivityInfo{fbd647c com.tapshare.tapshare.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(281, 677 - 800, 1757) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1080, 2400) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null lastDisplayId=0 callingUid=10180}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 5950 }
+[ZN5223F92V] 08-02 22:23:42.329  1905  2248 V WindowManager:         {WCT{RemoteToken{30a1f6f Task{146ad8f #767 type=standard I=com.tapshare.tapshare/.MainActivity}}} m=OPEN f=NONE pTaskId=-1 leash=Surface(name=Task=767)/@0xf93a81c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+[ZN5223F92V] 08-02 22:23:42.353 26835 28003 I AdrenoVK-0: Process Name        : com.tapshare.tapshare
+[ZN5223F92V] 08-02 22:23:42.371 26835 28003 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+[ZN5223F92V] 08-02 22:23:42.934 26835 26835 D FlutterRenderer: Width is zero. 0,0
+[ZN5223F92V] 08-02 22:23:43.214  1905  3431 D CoreBackPreview: Window{e9eafae u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6a70512, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+[ZN5223F92V] 08-02 22:23:43.218 26835 26835 D FlutterRenderer: Width is zero. 0,0
+[ZN5223F92V] 08-02 22:23:43.225 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:23:43.243  2074  2271 D SurfaceFlinger: updateWinowInfo=1, setFocusedWindow timestamp=301070257405097, windowName=e9eafae com.tapshare.tapshare/com.tapshare.tapshare.MainActivity
+[ZN5223F92V] 08-02 22:23:44.080 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -60 dBm | Smoothed: -59.681673572764915 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:44.108  1905  2248 I ActivityTaskManager: Displayed com.tapshare.tapshare/.MainActivity for user 0: +1s853ms
+[ZN5223F92V] 08-02 22:23:44.111  1905  2248 I ActivityTaskManager: Fully drawn com.tapshare.tapshare/.MainActivity: +1s853ms
+[ZN5223F92V] 08-02 22:23:44.126 26835 26835 D WindowLayoutComponentImpl: Register WindowLayoutInfoListener on Context=com.tapshare.tapshare.MainActivity@b8842e8, of which baseContext=android.app.ContextImpl@788c1f5
+[ZN5223F92V] 08-02 22:23:44.134 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:23:44.140  1905  3528 I ImeTracker: com.tapshare.tapshare:c0598579: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+[ZN5223F92V] 08-02 22:23:44.141 26835 26835 I ImeTracker: com.tapshare.tapshare:c0598579: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+[ZN5223F92V] 08-02 22:23:44.144  1905  2301 W MotoBatteryCareService: uid: 10513 pkgName:com.tapshare.tapshare come to foreground
+[ZN5223F92V] 08-02 22:23:44.146  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+[ZN5223F92V] 08-02 22:23:44.147  1905  3976 W PackageConfigPersister: App-specific configuration not found for packageName: com.tapshare.tapshare and userId: 0
+[ZN5223F92V] 08-02 22:23:44.156  3890  4060 D BufferQueueProducer: [Splash Screen com.tapshare.tapshare#88432(BLAST Consumer)pid:3890](id:f3200001e08,api:1,p:3890,c:3890) disconnect: api 1
+[ZN5223F92V] 08-02 22:23:44.540 26835 26835 I flutter : [TapShare-RT] [ZERO-COPY] Prepared shared file from URI: content://com.google.android.apps.nbu.files.provider/2/1000007826 (VID20241004235915.mp4, 764590092 bytes)
+[ZN5223F92V] 08-02 22:23:44.542 26835 26835 I flutter : [TapShare-RT] [SENDER-READY] Prepared to send file "VID20241004235915.mp4" (764590092 bytes)
+[ZN5223F92V] 08-02 22:23:44.790 26835 26835 D [FBP-Android]: [FBP] onMethodCall: flutterRestart
+[ZN5223F92V] 08-02 22:23:44.790 26835 26835 D [FBP-Android]: [FBP] disconnectAllDevices(flutterRestart)
+[ZN5223F92V] 08-02 22:23:44.899 26835 26835 I flutter : [TapShare-RT] [BLE] Started native BLE advertising (with data: true)
+[ZN5223F92V] 08-02 22:23:44.964 26835 26835 I flutter : [TapShare-RT] [BLE] Started scanning for TapShare devices...
+[ZN5223F92V] 08-02 22:23:44.964 26835 26835 I flutter : [TapShare-RT] [SENDER-BLE] BLE discovery + advertising started with file metadata (VID20241004235915.mp4)
+[ZN5223F92V] 08-02 22:23:45.042 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -62 dBm | Smoothed: -62.0 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:45.612 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -64 dBm | Smoothed: -61.89146687219443 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:46.563 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -58 dBm | Smoothed: -59.21007125486787 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:47.170 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -53 dBm | Smoothed: -57.240962929793916 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:23:47.635 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -42 dBm | Smoothed: -47.97142444459466 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:47.636 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -42 dBm | Smoothed: -47.97172732536933 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:47.757 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -38 dBm | Smoothed: -44.48142588898653 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:47.758 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -38 dBm | Smoothed: -44.481622761490065 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:47.883 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -37 dBm | Smoothed: -41.86305479496855 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:47.884 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -37 dBm | Smoothed: -41.86292682784124 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:48.000 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -31 dBm | Smoothed: -38.06090243809681 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.001 26835 26835 I flutter : [TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold (-40 dBm) crossed for "TapShare Device" (-38.06090243809681 dBm)! Triggering handshake...
+[ZN5223F92V] 08-02 22:23:48.003 26835 26835 I flutter : [TapShare-RT] [TAP-EVENT] Firing tap event for "TapShare Device" (RSSI: -38.06090243809681 dBm)
+[ZN5223F92V] 08-02 22:23:48.011 26835 26835 I flutter : [TapShare-RT] [TAP-DETECTED-RECEIVER] 🔥 Tap from "TapShare Device" (RSSI: -31 dBm)
+[ZN5223F92V] 08-02 22:23:48.011 26835 26835 I flutter : [TapShare-RT] [RECEIVER] Tap detected from peer "TapShare Device" without file metadata; ignoring.
+[ZN5223F92V] 08-02 22:23:48.013 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -31 dBm | Smoothed: -38.06098561672955 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.013 26835 26835 I flutter : [TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold (-40 dBm) crossed for "TapShare Device" (-38.06098561672955 dBm)! Triggering handshake...
+[ZN5223F92V] 08-02 22:23:48.013 26835 26835 I flutter : [TapShare-RT] [TAP-EVENT] Firing tap event for "TapShare Device" (RSSI: -38.06098561672955 dBm)
+[ZN5223F92V] 08-02 22:23:48.014 26835 26835 I flutter : [TapShare-RT] [TAP-DETECTED-SENDER] 🔥 Tap with "TapShare Device" (RSSI: -31 dBm)
+[ZN5223F92V] 08-02 22:23:48.018 26835 26835 I flutter : [TapShare-RT] [SENDER] Extracted Receiver LAN IP: 10.155.197.130
+[ZN5223F92V] 08-02 22:23:48.125 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -30 dBm | Smoothed: -35.23964065087421 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.127 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -30 dBm | Smoothed: -35.23958658476293 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.243 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -34 dBm | Smoothed: -34.805766423068235 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.244 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -34 dBm | Smoothed: -34.805731280095905 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.351 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -31 dBm | Smoothed: -33.47372533206234 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.352 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -31 dBm | Smoothed: -33.473748174994356 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.470 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -34 dBm | Smoothed: -33.657921465840516 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.471 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -34 dBm | Smoothed: -33.65793631374633 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.716 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -46 dBm | Smoothed: -37.97765860393511 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.717 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -46 dBm | Smoothed: -37.97764895279633 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:48.845 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -49 dBm | Smoothed: -41.83547809255782 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:48.846 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -49 dBm | Smoothed: -41.83547181931762 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:48.952 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -52 dBm | Smoothed: -45.39305668255645 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:48.953 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (60:B8:49:31:CD:88) | Raw: -52 dBm | Smoothed: -45.393060760162584 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:49.529 26835 26835 I flutter : [TapShare-RT] [BLE] Waiting for ACK from 60:B8:49:31:CD:88...
+[ZN5223F92V] 08-02 22:23:55.975 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -40.0 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:55.976 26835 26835 I flutter : [TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold (-40 dBm) crossed for "TapShare Device" (-40.0 dBm)! Triggering handshake...
+[ZN5223F92V] 08-02 22:23:55.976 26835 26835 I flutter : [TapShare-RT] [TAP-EVENT] Firing tap event for "TapShare Device" (RSSI: -40.0 dBm)
+[ZN5223F92V] 08-02 22:23:55.976 26835 26835 I flutter : [TapShare-RT] [TAP-DETECTED-RECEIVER] 🔥 Tap from "TapShare Device" (RSSI: -40 dBm)
+[ZN5223F92V] 08-02 22:23:55.976 26835 26835 I flutter : [TapShare-RT] [RECEIVER] Tap detected from peer "TapShare Device" without file metadata; ignoring.
+[ZN5223F92V] 08-02 22:23:55.977 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -40.0 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:55.977 26835 26835 I flutter : [TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold (-40 dBm) crossed for "TapShare Device" (-40.0 dBm)! Triggering handshake...
+[ZN5223F92V] 08-02 22:23:55.977 26835 26835 I flutter : [TapShare-RT] [TAP-EVENT] Firing tap event for "TapShare Device" (RSSI: -40.0 dBm)
+[ZN5223F92V] 08-02 22:23:55.982 26835 26835 I flutter : [TapShare-RT] [BLE] Received ACCEPT ACK (0x03) from 51:02:B6:F7:29:54 (previously expected 60:B8:49:31:CD:88)
+[ZN5223F92V] 08-02 22:23:56.005 26835 26835 I flutter : [TapShare-RT] [BLE] Stopped native BLE advertising
+[ZN5223F92V] 08-02 22:23:56.007 26835 26835 I flutter : [TapShare-RT] [SENDER-P2P] Connecting to receiver WiFi Direct group for "VID20241004235915.mp4"...
+[ZN5223F92V] 08-02 22:23:56.018 26835 26835 I flutter : [TapShare-RT] [TRANSFER] Evaluating strategy: LOCAL LAN
+[ZN5223F92V] 08-02 22:23:56.019 26835 26835 I flutter : [TapShare-RT] [LOCAL-LAN] Attempting LAN transfer to 10.155.197.130:8888 (Attempt 1/4)...
+[ZN5223F92V] 08-02 22:23:56.027 26835 26835 I flutter : [FBP] stopScan: already stopped
+[ZN5223F92V] 08-02 22:23:56.033 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 0 B/s | 0%
+[ZN5223F92V] 08-02 22:23:56.049 26835 26835 I flutter : [TapShare-RT] [LOCAL-LAN] Retrying in 2 seconds...
+[ZN5223F92V] 08-02 22:23:56.050 26835 26835 I flutter : [TapShare-RT] [ERROR-FAILED] Transfer failed for "": Send failed: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = 10.155.197.130, port = 46598
+[ZN5223F92V] 08-02 22:23:56.059 26835 26835 I flutter : [TapShare-RT] [BLE] Stopped native BLE advertising
+[ZN5223F92V] 08-02 22:23:56.383 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -40.0 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:56.386 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -39.65 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:56.388 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -42 dBm | Smoothed: -40.4725 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:56.459 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -40.307125 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:56.571 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -39.84963125 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:56.672 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -39.902260312500005 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:56.801 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -39.586469203125006 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:56.935 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -42 dBm | Smoothed: -40.431204982031254 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:57.031 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -39.930283238320314 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:57.161 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -39.6046841049082 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:57.294 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -39.743044668190336 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:57.398 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -39.83297903432372 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:57.527 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -42 dBm | Smoothed: -40.59143637231042 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:57.659 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -40.384433642001774 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:57.760 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -40.249881867301156 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:57.892 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -40.162423213745754 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:58.003 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -39.75557508893474 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:58.055 26835 26835 I flutter : [TapShare-RT] [LOCAL-LAN] Attempting LAN transfer to 10.155.197.130:8888 (Attempt 2/4)...
+[ZN5223F92V] 08-02 22:23:58.055 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 0 B/s | 0%
+[ZN5223F92V] 08-02 22:23:58.101 26835 26835 I flutter : [TapShare-RT] [LOCAL-LAN] Retrying in 2 seconds...
+[ZN5223F92V] 08-02 22:23:58.101 26835 26835 I flutter : [TapShare-RT] [ERROR-FAILED] Transfer failed for "": Send failed: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = 10.155.197.130, port = 46606
+[ZN5223F92V] 08-02 22:23:58.133 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -42 dBm | Smoothed: -40.54112380780758 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:58.258 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -40.00173047507492 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:58.375 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -42 dBm | Smoothed: -40.701124808798696 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:58.507 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -40.455731125719154 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:58.612 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -39.94622523171745 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:58.728 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -42 dBm | Smoothed: -40.66504640061634 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:58.856 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -40.43228016040062 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:58.972 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -42 dBm | Smoothed: -40.980982104260406 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:59.092 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -40 dBm | Smoothed: -40.63763836776926 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:59.221 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -40.06446493905002 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:59.354 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -42 dBm | Smoothed: -40.74190221038251 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:59.454 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -40.132236436748634 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:59.585 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -42 dBm | Smoothed: -40.78595368388662 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:59.692 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -40.1608698945263 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:59.815 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -39 dBm | Smoothed: -39.754565431442096 dBm | 🔥 TOUCHING (< 5 cm) — READY TO TAP!
+[ZN5223F92V] 08-02 22:23:59.815 26835 26835 I flutter : [TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold (-40 dBm) crossed for "TapShare Device" (-39.754565431442096 dBm)! Triggering handshake...
+[ZN5223F92V] 08-02 22:23:59.815 26835 26835 I flutter : [TapShare-RT] [TAP-EVENT] Firing tap event for "TapShare Device" (RSSI: -39.754565431442096 dBm)
+[ZN5223F92V] 08-02 22:23:59.815 26835 26835 I flutter : [TapShare-RT] [TAP-DETECTED-RECEIVER] 🔥 Tap from "TapShare Device" (RSSI: -39 dBm)
+[ZN5223F92V] 08-02 22:23:59.815 26835 26835 I flutter : [TapShare-RT] [RECEIVER] Tap detected from peer "TapShare Device" without file metadata; ignoring.
+[ZN5223F92V] 08-02 22:23:59.931 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (51:02:B6:F7:29:54) | Raw: -42 dBm | Smoothed: -40.54046753043736 dBm | 🟢 VERY CLOSE (~10-30 cm)
+[ZN5223F92V] 08-02 22:23:59.982 26835 26835 I flutter : [TapShare-RT] [RECEIVER] Listening for incoming tap events...
+[ZN5223F92V] 08-02 22:23:59.984 26835 26835 I flutter : [FBP] stopScan: already stopped
+[ZN5223F92V] 08-02 22:23:59.987 26835 26835 I flutter : [TapShare-RT] [RECEIVER-LAN] Broadcasting local IP: 192.0.0.2
+[ZN5223F92V] 08-02 22:23:59.987 26835 26835 I flutter : [TapShare-RT] [BLE] Stopped native BLE advertising
+[ZN5223F92V] 08-02 22:23:59.996 26835 26835 I flutter : [TapShare-RT] [BLE] Started native BLE advertising (with data: true)
+[ZN5223F92V] 08-02 22:24:00.005 26835 26835 I flutter : [TapShare-RT] [BLE] Started scanning for TapShare devices...
+[ZN5223F92V] 08-02 22:24:00.102 26835 26835 I flutter : [TapShare-RT] [LOCAL-LAN] Attempting LAN transfer to 10.155.197.130:8888 (Attempt 3/4)...
+[ZN5223F92V] 08-02 22:24:00.103 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 0 B/s | 0%
+[ZN5223F92V] 08-02 22:24:02.460 26835 26835 I flutter : [TapShare-RT] [LOCAL-LAN] Retrying in 2 seconds...
+[ZN5223F92V] 08-02 22:24:02.460 26835 26835 I flutter : [TapShare-RT] [ERROR-FAILED] Transfer failed for "": Send failed: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = 10.155.197.130, port = 46608
+[ZN5223F92V] 08-02 22:24:04.461 26835 26835 I flutter : [TapShare-RT] [LOCAL-LAN] Attempting LAN transfer to 10.155.197.130:8888 (Attempt 4/4)...
+[ZN5223F92V] 08-02 22:24:04.462 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 0 B/s | 0%
+[ZN5223F92V] 08-02 22:24:04.701 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 52.1 MB/s | 0%
+[ZN5223F92V] 08-02 22:24:05.420 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 12.3 MB/s | 1%
+[ZN5223F92V] 08-02 22:24:07.948 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 4.5 MB/s | 2%
+[ZN5223F92V] 08-02 22:24:11.056 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 3.1 MB/s | 2%
+[ZN5223F92V] 08-02 22:24:13.326 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.9 MB/s | 3%
+[ZN5223F92V] 08-02 22:24:15.958 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.6 MB/s | 4%
+[ZN5223F92V] 08-02 22:24:16.945 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:24:16.946 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:24:16.954 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:24:16.955 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:24:16.955 26835 26854 D BufferQueueProducer: [com.tapshare.tapshare/com.tapshare.tapshare.MainActivity#88439(BLAST Consumer)pid:26835](id:68d300000002,api:1,p:26835,c:26835) disconnect: api 1
+[ZN5223F92V] 08-02 22:24:16.981  1905  6655 I WindowManager: finishDrawing of orientation change: Window{e9eafae u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity} 113ms
+[ZN5223F92V] 08-02 22:24:16.991  1905  2248 V WindowManager:         {WCT{RemoteToken{30a1f6f Task{146ad8f #767 type=standard I=com.tapshare.tapshare/.MainActivity}}} m=CHANGE f=NONE p=WCT{RemoteToken{a080d51 DefaultTaskDisplayArea@160622483(displayId=0)}} pTaskId=-1 leash=Surface(name=Task=767)/@0xf93a81c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 2400, 1080) epz=Point(2400, 1080) d=0 r=0->3:0 taskParent=-1},
+[ZN5223F92V] 08-02 22:24:17.032 26835 28003 D BufferQueueProducer: [84d040b SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity](BLAST)#88444(BLAST Consumer)pid:26835](id:68d300000003,api:1,p:26835,c:26835) disconnect: api 1
+[ZN5223F92V] 08-02 22:24:17.175  1905  3528 I ImeTracker: com.tapshare.tapshare:74eda2ac: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+[ZN5223F92V] 08-02 22:24:17.176 26835 26835 I ImeTracker: com.tapshare.tapshare:74eda2ac: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+[ZN5223F92V] 08-02 22:24:17.177  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+[ZN5223F92V] 08-02 22:24:17.180  1905  6651 W PackageConfigPersister: App-specific configuration not found for packageName: com.tapshare.tapshare and userId: 0
+[ZN5223F92V] 08-02 22:24:17.189  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+[ZN5223F92V] 08-02 22:24:17.190  1905  6655 W PackageConfigPersister: App-specific configuration not found for packageName: com.tapshare.tapshare and userId: 0
+[ZN5223F92V] 08-02 22:24:17.251 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:24:17.417 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:24:19.525 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 4%
+[ZN5223F92V] 08-02 22:24:23.485 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.1 MB/s | 5%
+[ZN5223F92V] 08-02 22:24:25.357  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+[ZN5223F92V] 08-02 22:24:25.358 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:24:25.362 26835 26854 D BufferQueueProducer: [com.tapshare.tapshare/com.tapshare.tapshare.MainActivity#88439(BLAST Consumer)pid:26835](id:68d300000002,api:1,p:26835,c:26835) disconnect: api 1
+[ZN5223F92V] 08-02 22:24:25.362 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:24:25.368  1905  6656 I WindowManager: finishDrawing of orientation change: Window{e9eafae u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity} 48ms
+[ZN5223F92V] 08-02 22:24:25.373  1905  2248 V WindowManager:         {WCT{RemoteToken{30a1f6f Task{146ad8f #767 type=standard I=com.tapshare.tapshare/.MainActivity}}} m=CHANGE f=NONE p=WCT{RemoteToken{a080d51 DefaultTaskDisplayArea@160622483(displayId=0)}} pTaskId=-1 leash=Surface(name=Task=767)/@0xf93a81c sb=Rect(0, 0 - 2400, 1080) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 r=3->0:0 taskParent=-1},
+[ZN5223F92V] 08-02 22:24:25.407 26835 28003 D BufferQueueProducer: [84d040b SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity](BLAST)#88444(BLAST Consumer)pid:26835](id:68d300000003,api:1,p:26835,c:26835) disconnect: api 1
+[ZN5223F92V] 08-02 22:24:25.439  1905  6656 W PackageConfigPersister: App-specific configuration not found for packageName: com.tapshare.tapshare and userId: 0
+[ZN5223F92V] 08-02 22:24:25.454 26835 26835 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-02 22:24:25.481 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 6%
+[ZN5223F92V] 08-02 22:24:25.524  1905  3528 I ImeTracker: com.tapshare.tapshare:f0317001: onRequestHide at ORIGIN_SERVER reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR fromUser false
+[ZN5223F92V] 08-02 22:24:25.527  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+[ZN5223F92V] 08-02 22:24:25.529  1905  3936 W PackageConfigPersister: App-specific configuration not found for packageName: com.tapshare.tapshare and userId: 0
+[ZN5223F92V] 08-02 22:24:25.535 26835 26835 I ImeTracker: com.tapshare.tapshare:f0317001: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+[ZN5223F92V] 08-02 22:24:27.649 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 6%
+[ZN5223F92V] 08-02 22:24:30.667 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.1 MB/s | 7%
+[ZN5223F92V] 08-02 22:24:32.647 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.1 MB/s | 8%
+[ZN5223F92V] 08-02 22:24:34.773 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 8%
+[ZN5223F92V] 08-02 22:24:42.227 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 1.9 MB/s | 9%
+[ZN5223F92V] 08-02 22:24:44.586 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 1.9 MB/s | 10%
+[ZN5223F92V] 08-02 22:24:45.491 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.0 MB/s | 10%
+[ZN5223F92V] 08-02 22:24:47.742 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.0 MB/s | 11%
+[ZN5223F92V] 08-02 22:24:50.718 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.0 MB/s | 12%
+[ZN5223F92V] 08-02 22:24:51.842 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.0 MB/s | 13%
+[ZN5223F92V] 08-02 22:24:53.717 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.0 MB/s | 13%
+[ZN5223F92V] 08-02 22:24:55.594 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.1 MB/s | 14%
+[ZN5223F92V] 08-02 22:24:57.770 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.1 MB/s | 15%
+[ZN5223F92V] 08-02 22:24:59.780 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.1 MB/s | 15%
+[ZN5223F92V] 08-02 22:25:01.903 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.1 MB/s | 16%
+[ZN5223F92V] 08-02 22:25:04.048 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.1 MB/s | 17%
+[ZN5223F92V] 08-02 22:25:05.990 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.1 MB/s | 17%
+[ZN5223F92V] 08-02 22:25:07.285 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 18%
+[ZN5223F92V] 08-02 22:25:09.144 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 19%
+[ZN5223F92V] 08-02 22:25:11.520 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 19%
+[ZN5223F92V] 08-02 22:25:13.897 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 20%
+[ZN5223F92V] 08-02 22:25:15.887 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 21%
+[ZN5223F92V] 08-02 22:25:17.930 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 21%
+[ZN5223F92V] 08-02 22:25:19.887 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 22%
+[ZN5223F92V] 08-02 22:25:22.030 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 23%
+[ZN5223F92V] 08-02 22:25:24.075 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 23%
+[ZN5223F92V] 08-02 22:25:26.083 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 24%
+[ZN5223F92V] 08-02 22:25:28.341 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 25%
+[ZN5223F92V] 08-02 22:25:30.452 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 26%
+[ZN5223F92V] 08-02 22:25:32.726 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 26%
+[ZN5223F92V] 08-02 22:25:34.521 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 27%
+[ZN5223F92V] 08-02 22:25:39.086 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 28%
+[ZN5223F92V] 08-02 22:25:40.017 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 28%
+[ZN5223F92V] 08-02 22:25:41.096 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 29%
+[ZN5223F92V] 08-02 22:25:42.873 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 30%
+[ZN5223F92V] 08-02 22:25:45.213 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 30%
+[ZN5223F92V] 08-02 22:25:47.075 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 31%
+[ZN5223F92V] 08-02 22:25:49.101 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.2 MB/s | 32%
+[ZN5223F92V] 08-02 22:25:50.893 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 32%
+[ZN5223F92V] 08-02 22:25:52.672 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 33%
+[ZN5223F92V] 08-02 22:25:54.631 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 34%
+[ZN5223F92V] 08-02 22:25:56.625 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 34%
+[ZN5223F92V] 08-02 22:25:58.763 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 35%
+[ZN5223F92V] 08-02 22:26:00.826 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 36%
+[ZN5223F92V] 08-02 22:26:02.834 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 37%
+[ZN5223F92V] 08-02 22:26:04.694 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 37%
+[ZN5223F92V] 08-02 22:26:06.752 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 38%
+[ZN5223F92V] 08-02 22:26:08.412 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 39%
+[ZN5223F92V] 08-02 22:26:10.439 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 39%
+[ZN5223F92V] 08-02 22:26:12.366 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 40%
+[ZN5223F92V] 08-02 22:26:14.286 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 41%
+[ZN5223F92V] 08-02 22:26:16.262 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 41%
+[ZN5223F92V] 08-02 22:26:18.175 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 42%
+[ZN5223F92V] 08-02 22:26:20.203 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 43%
+[ZN5223F92V] 08-02 22:26:22.062 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 43%
+[ZN5223F92V] 08-02 22:26:24.136 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 44%
+[ZN5223F92V] 08-02 22:26:26.064 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 45%
+[ZN5223F92V] 08-02 22:26:27.920 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 45%
+[ZN5223F92V] 08-02 22:26:29.801 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 46%
+[ZN5223F92V] 08-02 22:26:31.692 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 47%
+[ZN5223F92V] 08-02 22:26:33.718 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 47%
+[ZN5223F92V] 08-02 22:26:35.526 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 48%
+[ZN5223F92V] 08-02 22:26:37.970 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.3 MB/s | 49%
+[ZN5223F92V] 08-02 22:26:39.746 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 50%
+[ZN5223F92V] 08-02 22:26:41.970 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 50%
+[ZN5223F92V] 08-02 22:26:43.731 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 51%
+[ZN5223F92V] 08-02 22:26:45.607 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 52%
+[ZN5223F92V] 08-02 22:26:47.301 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 52%
+[ZN5223F92V] 08-02 22:26:48.811 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 53%
+[ZN5223F92V] 08-02 22:26:51.022 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 54%
+[ZN5223F92V] 08-02 22:26:51.919 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 54%
+[ZN5223F92V] 08-02 22:26:55.172 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 55%
+[ZN5223F92V] 08-02 22:26:56.966 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 56%
+[ZN5223F92V] 08-02 22:26:58.724 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 56%
+[ZN5223F92V] 08-02 22:26:59.505 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 57%
+[ZN5223F92V] 08-02 22:27:01.697 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 58%
+[ZN5223F92V] 08-02 22:27:03.507 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 58%
+[ZN5223F92V] 08-02 22:27:05.086 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 59%
+[ZN5223F92V] 08-02 22:27:06.778 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 60%
+[ZN5223F92V] 08-02 22:27:08.737 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 61%
+[ZN5223F92V] 08-02 22:27:10.466 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 61%
+[ZN5223F92V] 08-02 22:27:12.641 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 62%
+[ZN5223F92V] 08-02 22:27:14.514 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 63%
+[ZN5223F92V] 08-02 22:27:16.641 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 63%
+[ZN5223F92V] 08-02 22:27:18.668 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 64%
+[ZN5223F92V] 08-02 22:27:20.544 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 65%
+[ZN5223F92V] 08-02 22:27:21.441 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 65%
+[ZN5223F92V] 08-02 22:27:23.931 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 66%
+[ZN5223F92V] 08-02 22:27:25.673 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 67%
+[ZN5223F92V] 08-02 22:27:27.565 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 67%
+[ZN5223F92V] 08-02 22:27:29.410 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 68%
+[ZN5223F92V] 08-02 22:27:31.751 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.4 MB/s | 69%
+[ZN5223F92V] 08-02 22:27:32.516 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 69%
+[ZN5223F92V] 08-02 22:27:32.622 26835 26842 I pshare.tapshare: Background concurrent mark compact GC freed 132KB AllocSpace bytes, 15(95MB) LOS objects, 71% free, 37MB/133MB, paused 3.022ms,5.290ms total 61.261ms
+[ZN5223F92V] 08-02 22:27:34.509 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 70%
+[ZN5223F92V] 08-02 22:27:35.852 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 71%
+[ZN5223F92V] 08-02 22:27:37.580 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 71%
+[ZN5223F92V] 08-02 22:27:39.455 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 72%
+[ZN5223F92V] 08-02 22:27:41.284 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 73%
+[ZN5223F92V] 08-02 22:27:43.409 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 74%
+[ZN5223F92V] 08-02 22:27:45.086 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 74%
+[ZN5223F92V] 08-02 22:27:46.597 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 75%
+[ZN5223F92V] 08-02 22:27:48.507 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 76%
+[ZN5223F92V] 08-02 22:27:50.250 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 76%
+[ZN5223F92V] 08-02 22:27:52.109 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 77%
+[ZN5223F92V] 08-02 22:27:52.940 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 78%
+[ZN5223F92V] 08-02 22:27:54.550 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 78%
+[ZN5223F92V] 08-02 22:27:56.178 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 79%
+[ZN5223F92V] 08-02 22:27:58.155 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 80%
+[ZN5223F92V] 08-02 22:28:00.098 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 80%
+[ZN5223F92V] 08-02 22:28:01.991 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 81%
+[ZN5223F92V] 08-02 22:28:03.918 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 82%
+[ZN5223F92V] 08-02 22:28:05.562 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 82%
+[ZN5223F92V] 08-02 22:28:07.455 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 83%
+[ZN5223F92V] 08-02 22:28:09.312 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 84%
+[ZN5223F92V] 08-02 22:28:11.140 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 85%
+[ZN5223F92V] 08-02 22:28:13.549 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 85%
+[ZN5223F92V] 08-02 22:28:15.530 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 86%
+[ZN5223F92V] 08-02 22:28:16.396 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 87%
+[ZN5223F92V] 08-02 22:28:18.135 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 87%
+[ZN5223F92V] 08-02 22:28:19.929 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 88%
+[ZN5223F92V] 08-02 22:28:20.958 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 89%
+[ZN5223F92V] 08-02 22:28:22.874 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 89%
+[ZN5223F92V] 08-02 22:28:25.257 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 90%
+[ZN5223F92V] 08-02 22:28:26.784 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 91%
+[ZN5223F92V] 08-02 22:28:29.161 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 91%
+[ZN5223F92V] 08-02 22:28:30.222 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 92%
+[ZN5223F92V] 08-02 22:28:31.660 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 93%
+[ZN5223F92V] 08-02 22:28:33.923 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 93%
+[ZN5223F92V] 08-02 22:28:36.266 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 94%
+[ZN5223F92V] 08-02 22:28:37.463 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.5 MB/s | 95%
+[ZN5223F92V] 08-02 22:28:38.858 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.6 MB/s | 95%
+[ZN5223F92V] 08-02 22:28:40.213 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.6 MB/s | 96%
+[ZN5223F92V] 08-02 22:28:41.081 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.6 MB/s | 97%
+[ZN5223F92V] 08-02 22:28:43.654 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.6 MB/s | 98%
+[ZN5223F92V] 08-02 22:28:45.451 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.6 MB/s | 98%
+[ZN5223F92V] 08-02 22:28:47.426 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.6 MB/s | 99%
+[ZN5223F92V] 08-02 22:28:49.209 26835 26835 I flutter : [TapShare-RT] [STREAMING] VID20241004235915.mp4 | 2.6 MB/s | 100%
+[ZN5223F92V] 08-02 22:28:51.024 26835 26835 I flutter : [TapShare-RT] [LOCAL-LAN] LAN Transfer successful!
+[ZN5223F92V] 08-02 22:28:51.026 26835 26835 I flutter : [TapShare-RT] [SUCCESS-COMPLETE] Transferred "VID20241004235915.mp4" successfully (764590092 bytes). Saved to content://com.google.android.apps.nbu.files.provider/2/1000007826
+[ZN5223F92V] 08-02 22:28:54.564 26835 26835 I flutter : [TapShare-RT] [RECEIVER] Listening for incoming tap events...
+[ZN5223F92V] 08-02 22:28:54.574 26835 26835 I flutter : [TapShare-RT] [RECEIVER-LAN] Broadcasting local IP: 192.0.0.2
+[ZN5223F92V] 08-02 22:28:54.611 26835 26835 I flutter : [TapShare-RT] [BLE] Stopped native BLE advertising
+[ZN5223F92V] 08-02 22:28:54.665 26835 26835 I flutter : [TapShare-RT] [BLE] Started native BLE advertising (with data: true)
+[ZN5223F92V] 08-02 22:28:54.676 26835 26835 I flutter : [TapShare-RT] [BLE] Started scanning for TapShare devices...
+[ZN5223F92V] 08-02 22:28:58.535 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -64 dBm | Smoothed: -64.0 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:28:58.541 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -64 dBm | Smoothed: -64.0 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:00.077 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -62.60686063480529 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:00.078 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -62.60686063480529 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:01.642 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -64 dBm | Smoothed: -63.4652165072948 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:01.643 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -64 dBm | Smoothed: -63.4652165072948 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:03.318 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -62.93489221650538 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:03.319 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -62.93489221650538 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:04.874 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -62.50308521423069 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:04.875 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -62.50308521423069 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:06.438 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -63.44497859706889 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:06.439 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -63.44497859706889 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:08.009 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -63.34677375240929 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:08.011 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -63.34677375240929 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:09.563 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -63.46318188120293 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:09.564 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -63.46318188120293 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:11.135 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -62 dBm | Smoothed: -62.832404589413514 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:11.136 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -62 dBm | Smoothed: -62.832404589413514 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:12.680 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -63.57101315861654 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:12.683 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -63.57101315861654 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:14.244 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -64 dBm | Smoothed: -63.41523080183717 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:14.245 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -64 dBm | Smoothed: -63.41523080183717 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:15.819 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -65 dBm | Smoothed: -64.53366857234185 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:15.820 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -65 dBm | Smoothed: -64.53366857234185 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:17.374 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -63.5211116309726 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:17.376 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -63.5211116309726 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:18.932 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -59 dBm | Smoothed: -59.66869914892561 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:18.933 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -59 dBm | Smoothed: -59.66869914892561 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:20.500 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -61 dBm | Smoothed: -63.04256593549731 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:20.501 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -61 dBm | Smoothed: -63.04256593549731 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:22.063 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -67 dBm | Smoothed: -63.48635819130281 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:22.064 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -67 dBm | Smoothed: -63.48635819130281 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:23.639 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -66 dBm | Smoothed: -66.97578199732523 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:23.640 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -66 dBm | Smoothed: -66.97578199732523 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:25.208 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -62 dBm | Smoothed: -66.21538623240747 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:25.209 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -62 dBm | Smoothed: -66.21538623240747 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:26.774 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -62 dBm | Smoothed: -64.862080298875 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:26.775 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -62 dBm | Smoothed: -64.862080298875 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:28.336 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -75 dBm | Smoothed: -69.75911307746618 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:28.337 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -75 dBm | Smoothed: -69.75911307746618 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:29.897 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -76 dBm | Smoothed: -67.93090284718411 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:29.899 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -76 dBm | Smoothed: -67.93090284718411 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:31.465 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -66 dBm | Smoothed: -72.44702575170112 dBm | 🔴 FAR (> 3 meters)
+[ZN5223F92V] 08-02 22:29:31.466 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -66 dBm | Smoothed: -72.44702575170112 dBm | 🔴 FAR (> 3 meters)
+[ZN5223F92V] 08-02 22:29:33.022 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -61 dBm | Smoothed: -64.68896839498797 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:33.023 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -61 dBm | Smoothed: -64.68896839498797 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:34.735 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -64 dBm | Smoothed: -67.83201921571673 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:34.736 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -64 dBm | Smoothed: -67.83201921571673 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:36.293 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -58 dBm | Smoothed: -59.760394206469826 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:36.294 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -58 dBm | Smoothed: -59.760394206469826 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:37.328  1905  6651 I InputDispatcher: Channel [Gesture Monitor] swipe-up is stealing input gesture for device 5 from [e9eafae com.tapshare.tapshare/com.tapshare.tapshare.MainActivity, [Gesture Monitor] moto_actions_input_channel, [Gesture Monitor] sysui_input_dispatcher]
+[ZN5223F92V] 08-02 22:29:37.355  1905  4082 I ModeMonitor: TOP: Uid:10513, Name:com.tapshare.tapshare, Top:false , App is top:false
+[ZN5223F92V] 08-02 22:29:37.498  1905  2248 V WindowManager:         {WCT{RemoteToken{30a1f6f Task{146ad8f #767 type=standard I=com.tapshare.tapshare/.MainActivity}}} m=TO_BACK f=NONE pTaskId=-1 leash=Surface(name=Task=767)/@0xf93a81c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+[ZN5223F92V] 08-02 22:29:37.862  1905  2301 D addPss  : tracker=ProcessState{62e0220 com.tapshare.tapshare/10513 pkg=com.tapshare.tapshare}
+[ZN5223F92V] 08-02 22:29:37.946  1905  2248 V WindowManager:         {WCT{RemoteToken{30a1f6f Task{146ad8f #767 type=standard I=com.tapshare.tapshare/.MainActivity}}} m=TO_BACK f=NONE pTaskId=-1 leash=Surface(name=Task=767)/@0xf93a81c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1 opt={t=CUSTOM overrideTask=true enterResId=0 changeResId=0 exitResId=0 mUserId=0}},
+[ZN5223F92V] 08-02 22:29:37.950 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -56 dBm | Smoothed: -57.15341004313473 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:37.985 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -56 dBm | Smoothed: -57.15341004313473 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:38.072 26835 28003 D BufferQueueProducer: [84d040b SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity](BLAST)#88444(BLAST Consumer)pid:26835](id:68d300000003,api:1,p:26835,c:26835) disconnect: api 1
+[ZN5223F92V] 08-02 22:29:38.083 26835 26835 D BufferQueueProducer: [84d040b SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity](BLAST)#88444(BLAST Consumer)pid:26835](id:68d300000003,api:0,p:-1,c:26835) disconnect: api -1
+[ZN5223F92V] 08-02 22:29:38.100 26835 26854 D BufferQueueProducer: [com.tapshare.tapshare/com.tapshare.tapshare.MainActivity#88439(BLAST Consumer)pid:26835](id:68d300000002,api:1,p:26835,c:26835) disconnect: api 1
+[ZN5223F92V] 08-02 22:29:38.244 26835 26852 I pshare.tapshare: Waiting for a blocking GC ProfileSaver
+[ZN5223F92V] 08-02 22:29:38.263 26835 26852 I pshare.tapshare: WaitForGcToComplete blocked ProfileSaver on CollectorTransition for 18.762ms
+[ZN5223F92V] 08-02 22:29:39.565 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -62.32574290921627 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:39.568 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -63 dBm | Smoothed: -62.32574290921627 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:41.144 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -59 dBm | Smoothed: -61.26743641305206 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:41.145 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -59 dBm | Smoothed: -61.26743641305206 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:42.719 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -61 dBm | Smoothed: -59.473801460382674 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:42.720 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -61 dBm | Smoothed: -59.473801460382674 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:44.282 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -70 dBm | Smoothed: -64.36920054463172 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:44.283 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -70 dBm | Smoothed: -64.36920054463172 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:45.843 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -65 dBm | Smoothed: -63.39288207409387 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:45.845 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -65 dBm | Smoothed: -63.39288207409387 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:47.413 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -60 dBm | Smoothed: -62.946062224357625 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:47.415 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -60 dBm | Smoothed: -62.946062224357625 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:48.976 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -59 dBm | Smoothed: -60.750854855037815 dBm | 🟡 NEAR (~1-2 meters)
+[ZN5223F92V] 08-02 22:29:48.977 26835 26835 I flutter : [TapShare-RT] [BLE-DISCOVERY] Peer "TapShare Device" (5B:62:0C:39:CC:32) | Raw: -59 dBm | Smoothed: -60.750854855037815 dBm | 🟡 NEAR (~1-2 meters)
