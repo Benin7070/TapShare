@@ -1,0 +1,80 @@
+[10MF3TFLAH002AM] 08-03 01:20:18.157 13064 13122 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/kernel_blob.bin
+[10MF3TFLAH002AM] 08-03 01:20:18.158 13064 13122 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/vm_snapshot_data
+[10MF3TFLAH002AM] 08-03 01:20:18.536 13064 13122 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/isolate_snapshot_data
+[10MF3TFLAH002AM] 08-03 01:20:18.655 13064 13211 D vulkan  : searching for layers in '/data/app/~~jOPmJ6XlKpblMmcRVDuf8A==/com.tapshare.tapshare-t96aYQPTr8guxaRG-ScMtg==/lib/arm64'
+[10MF3TFLAH002AM] 08-03 01:20:18.655 13064 13211 D vulkan  : searching for layers in '/data/app/~~jOPmJ6XlKpblMmcRVDuf8A==/com.tapshare.tapshare-t96aYQPTr8guxaRG-ScMtg==/base.apk!/lib/arm64-v8a'
+[10MF3TFLAH002AM] 08-03 01:20:18.985 13064 13211 D vulkan  : added global layer 'VK_LAYER_KHRONOS_validation' from library '/data/app/~~jOPmJ6XlKpblMmcRVDuf8A==/com.tapshare.tapshare-t96aYQPTr8guxaRG-ScMtg==/base.apk!/lib/arm64-v8a/libVkLayer_khronos_validation.so'
+[10MF3TFLAH002AM] 08-03 01:20:18.989 13064 13211 D vulkan  : searching for layers in '/data/app/~~jOPmJ6XlKpblMmcRVDuf8A==/com.tapshare.tapshare-t96aYQPTr8guxaRG-ScMtg==/lib/arm64'
+[10MF3TFLAH002AM] 08-03 01:20:18.989 13064 13211 D vulkan  : searching for layers in '/data/app/~~jOPmJ6XlKpblMmcRVDuf8A==/com.tapshare.tapshare-t96aYQPTr8guxaRG-ScMtg==/base.apk!/lib/arm64-v8a'
+[10MF3TFLAH002AM] 08-03 01:20:19.057 13064 13211 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+[10MF3TFLAH002AM] 08-03 01:20:19.275 13064 13233 I flutter : The Dart VM service is listening on http://127.0.0.1:35733/_OhELlHbb2Q=/
+[10MF3TFLAH002AM] 08-03 01:20:19.751 13064 13064 D nativeloader: Load /data/app/~~jOPmJ6XlKpblMmcRVDuf8A==/com.tapshare.tapshare-t96aYQPTr8guxaRG-ScMtg==/base.apk!/lib/arm64-v8a/libdartjni.so using class loader ns clns-7 (caller=/data/app/~~jOPmJ6XlKpblMmcRVDuf8A==/com.tapshare.tapshare-t96aYQPTr8guxaRG-ScMtg==/base.apk!classes9.dex): ok
+[10MF3TFLAH002AM] 08-03 01:20:19.960 13064 13064 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-03 01:20:19.960 13064 13064 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-03 01:20:19.960 13064 13064 I pshare.tapshare: hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-03 01:20:19.960 13064 13064 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[10MF3TFLAH002AM] 08-03 01:20:19.988 13064 13064 D FlutterRenderer: Width is zero. 0,0
+[10MF3TFLAH002AM] 08-03 01:20:20.581 13064 13064 D FlutterRenderer: Width is zero. 0,0
+[10MF3TFLAH002AM] 08-03 01:20:20.626 13064 13070 I pshare.tapshare: Compiler allocated 8111KB to compile void android.view.ViewRootImpl.performTraversals()
+[10MF3TFLAH002AM] 08-03 01:20:20.677 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:20.694 13064 13064 D BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:0,a:0) constructor()
+[10MF3TFLAH002AM] 08-03 01:20:20.694 13064 13064 D BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:0,a:0) update width=720 height=1612 format=4 mTransformHint=0
+[10MF3TFLAH002AM] 08-03 01:20:20.744 13064 13211 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x38
+[10MF3TFLAH002AM] 08-03 01:20:20.744 13064 13211 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x3b
+[10MF3TFLAH002AM] 08-03 01:20:20.747 13064 13211 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x38
+[10MF3TFLAH002AM] 08-03 01:20:20.747 13064 13211 E pshare.tapshare: Invalid base format! req_base_format = 0x0, req_format = 0x3b
+[10MF3TFLAH002AM] 08-03 01:20:21.439  1619  8725 D BatteryStatsService: noteVideoSurfaceChanged  noteWhich: 49,arg1: 720, arg2: 1612, arg3: 13064, arg4: 1, name: com.tapshare.tapshare
+[10MF3TFLAH002AM] 08-03 01:20:23.290 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:23.294 13064 13211 D BLASTBufferQueue: [SurfaceView[com.tapshare.tapshare/com.tapshare.tapshare.MainActivity]#1](f:0,a:1) acquireNextBufferLocked size=720x1612 mFrameNumber=1 applyTransaction=true mTimestamp=595361414339409(auto) mPendingTransactions.size=0 graphicBufferId=56109452754954 transform=0
+[10MF3TFLAH002AM] 08-03 01:20:23.319 13064 13529 D ProfileInstaller: Installing profile for com.tapshare.tapshare
+[10MF3TFLAH002AM] 08-03 01:20:23.352  1619  2531 D BatteryStatsService: noteVideoSurfaceChanged  noteWhich: 49,arg1: 720, arg2: 1612, arg3: 13064, arg4: 1, name: com.tapshare.tapshare
+[10MF3TFLAH002AM] 08-03 01:20:24.016  1619  1643 I ActivityTaskManager: Displayed com.tapshare.tapshare/.MainActivity for user 0: +8s587ms
+[10MF3TFLAH002AM] 08-03 01:20:24.023  1619  1643 I ActivityTaskManager: Fully drawn com.tapshare.tapshare/.MainActivity: +8s587ms
+[10MF3TFLAH002AM] 08-03 01:20:24.856 26093 26093 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+[10MF3TFLAH002AM] 08-03 01:20:28.325  9496  9505 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~jOPmJ6XlKpblMmcRVDuf8A==/com.tapshare.tapshare-t96aYQPTr8guxaRG-ScMtg==/base.apk' with 1 weak references
+[10MF3TFLAH002AM] 08-03 01:20:29.983 13064 13064 I ImeTracker: com.tapshare.tapshare:fbc1ac4a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+[10MF3TFLAH002AM] 08-03 01:20:30.019 26093 26093 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=8001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=1, fieldName=null, extras=Bundle[mParcelledData.dataSize=168], hintText=null, hintLocales=[]}}, false)
+[10MF3TFLAH002AM] 08-03 01:20:30.306 26093 26093 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1546 onStartInputView(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=8001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=1, fieldName=null, extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true}], hintText=null, hintLocales=[]}}, false)
+[10MF3TFLAH002AM] 08-03 01:20:30.438 26093 26093 I AbstractIme: AbstractIme.onActivate():94 LatinIme.onActivate() : EditorInfo = EditorInfo{packageName=com.tapshare.tapshare, inputType=8001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=1, fieldName=null, extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true}], hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+[10MF3TFLAH002AM] 08-03 01:20:31.257 13064 13064 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.tapshare.tapshare
+[10MF3TFLAH002AM] 08-03 01:20:31.266 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:31.272 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:31.280 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:31.331 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:31.382 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:31.391 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:31.673 13064 13064 I ImeTracker: com.tapshare.tapshare:fbc1ac4a: onShown
+[10MF3TFLAH002AM] 08-03 01:20:31.674 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:31.675 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.679 13064 13064 I ImeTracker: com.tapshare.tapshare:8da8a48f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+[10MF3TFLAH002AM] 08-03 01:20:36.733 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.739 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.750 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.761 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.783 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.794 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.808 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.816 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.833 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.837 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.851 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.860 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.875 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.882 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.895 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.904 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.919 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.926 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.940 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.948 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.961 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.971 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.984 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:36.993 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:37.005 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:37.015 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:37.029 13064 13064 I ImeTracker: com.tapshare.tapshare:a640d5d1: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+[10MF3TFLAH002AM] 08-03 01:20:37.030 13064 13064 I ImeTracker: com.tapshare.tapshare:8da8a48f: onHidden
+[10MF3TFLAH002AM] 08-03 01:20:37.031 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:37.032 13064 13064 D FlutterJNI: Sending viewport metrics to the engine.
+[10MF3TFLAH002AM] 08-03 01:20:37.040 26093 26093 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)

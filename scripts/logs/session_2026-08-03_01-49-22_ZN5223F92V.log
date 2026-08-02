@@ -1,0 +1,132 @@
+[ZN5223F92V] 08-03 01:49:24.202  5131  5131 D nativeloader: Configuring clns-9 for other apk /data/app/~~vsoUwRqdbMazFG3mmFPqWA==/com.tapshare.tapshare-0bv1dyV9av6g78ZsFfZTqA==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~vsoUwRqdbMazFG3mmFPqWA==/com.tapshare.tapshare-0bv1dyV9av6g78ZsFfZTqA==/lib/arm64:/data/app/~~vsoUwRqdbMazFG3mmFPqWA==/com.tapshare.tapshare-0bv1dyV9av6g78ZsFfZTqA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.tapshare.tapshare
+[ZN5223F92V] 08-03 01:49:24.222  5131  5131 V GraphicsEnvironment: com.tapshare.tapshare is not listed in per-application setting
+[ZN5223F92V] 08-03 01:49:24.223  5131  5131 V GraphicsEnvironment: com.tapshare.tapshare is not listed in ANGLE allowlist or settings, returning default
+[ZN5223F92V] 08-03 01:49:24.264  5131  5151 D vulkan  : searching for layers in '/data/app/~~vsoUwRqdbMazFG3mmFPqWA==/com.tapshare.tapshare-0bv1dyV9av6g78ZsFfZTqA==/lib/arm64'
+[ZN5223F92V] 08-03 01:49:24.264  5131  5151 D vulkan  : searching for layers in '/data/app/~~vsoUwRqdbMazFG3mmFPqWA==/com.tapshare.tapshare-0bv1dyV9av6g78ZsFfZTqA==/base.apk!/lib/arm64-v8a'
+[ZN5223F92V] 08-03 01:49:24.270  5131  5151 D vulkan  : added global layer 'VK_LAYER_KHRONOS_validation' from library '/data/app/~~vsoUwRqdbMazFG3mmFPqWA==/com.tapshare.tapshare-0bv1dyV9av6g78ZsFfZTqA==/base.apk!/lib/arm64-v8a/libVkLayer_khronos_validation.so'
+[ZN5223F92V] 08-03 01:49:24.309  5131  5180 D FlutterJNI: Beginning load of flutter...
+[ZN5223F92V] 08-03 01:49:24.347  5131  5151 I AdrenoVK-0: Process Name        : com.tapshare.tapshare
+[ZN5223F92V] 08-03 01:49:24.388  5131  5180 D nativeloader: Load /data/app/~~vsoUwRqdbMazFG3mmFPqWA==/com.tapshare.tapshare-0bv1dyV9av6g78ZsFfZTqA==/base.apk!/lib/arm64-v8a/libflutter.so using class loader ns clns-9 (caller=/data/app/~~vsoUwRqdbMazFG3mmFPqWA==/com.tapshare.tapshare-0bv1dyV9av6g78ZsFfZTqA==/base.apk): ok
+[ZN5223F92V] 08-03 01:49:24.389  5131  5180 D FlutterJNI: flutter (null) was loaded normally!
+[ZN5223F92V] 08-03 01:49:24.867  5131  5181 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/kernel_blob.bin
+[ZN5223F92V] 08-03 01:49:24.870  5131  5181 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/vm_snapshot_data
+[ZN5223F92V] 08-03 01:49:24.949  5131  5181 I ResourceExtractor: Extracted baseline resource assets/flutter_assets/isolate_snapshot_data
+[ZN5223F92V] 08-03 01:49:24.966  5131  5131 W pshare.tapshare: type=1400 audit(0.0:132554): avc:  denied  { read } for  name="max_map_count" dev="proc" ino=25716111 scontext=u:r:untrusted_app:s0:c6,c258,c512,c768 tcontext=u:object_r:proc_max_map_count:s0 tclass=file permissive=0 app=com.tapshare.tapshare
+[ZN5223F92V] 08-03 01:49:24.981  5131  5183 I AdrenoVK-0: Process Name        : com.tapshare.tapshare
+[ZN5223F92V] 08-03 01:49:24.991  5131  5183 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+[ZN5223F92V] 08-03 01:49:25.103  5131  5228 I flutter : The Dart VM service is listening on http://127.0.0.1:46059/dAyNIywra18=/
+[ZN5223F92V] 08-03 01:49:25.357  5131  5131 D nativeloader: Load /data/app/~~vsoUwRqdbMazFG3mmFPqWA==/com.tapshare.tapshare-0bv1dyV9av6g78ZsFfZTqA==/base.apk!/lib/arm64-v8a/libdartjni.so using class loader ns clns-9 (caller=/data/app/~~vsoUwRqdbMazFG3mmFPqWA==/com.tapshare.tapshare-0bv1dyV9av6g78ZsFfZTqA==/base.apk!classes9.dex): ok
+[ZN5223F92V] 08-03 01:49:25.418  5131  5131 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityNodeInfo;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported,test-api) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[ZN5223F92V] 08-03 01:49:25.418  5131  5131 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/view/accessibility/AccessibilityRecord;->getSourceNodeId()J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[ZN5223F92V] 08-03 01:49:25.418  5131  5131 I pshare.tapshare: hiddenapi: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mChildNodeIds:Landroid/util/LongArray; (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[ZN5223F92V] 08-03 01:49:25.418  5131  5131 I pshare.tapshare: hiddenapi: Accessing hidden method Landroid/util/LongArray;->get(I)J (runtime_flags=0, domain=platform, api=unsupported) from Lio/flutter/view/AccessibilityViewEmbedder$ReflectionAccessors; (domain=app, TargetSdkVersion=36) using reflection: allowed
+[ZN5223F92V] 08-03 01:49:25.438  5131  5131 D FlutterRenderer: Width is zero. 0,0
+[ZN5223F92V] 08-03 01:49:25.801  1905  6652 D CoreBackPreview: Window{d8539ed u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@db5785d, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+[ZN5223F92V] 08-03 01:49:25.822  5131  5131 D FlutterRenderer: Width is zero. 0,0
+[ZN5223F92V] 08-03 01:49:25.838  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:25.840  5131  5136 I pshare.tapshare: Compiler allocated 5489KB to compile void android.view.ViewRootImpl.performTraversals()
+[ZN5223F92V] 08-03 01:49:25.853  2074  2271 D SurfaceFlinger: updateWinowInfo=1, setFocusedWindow timestamp=313412861399867, windowName=d8539ed com.tapshare.tapshare/com.tapshare.tapshare.MainActivity
+[ZN5223F92V] 08-03 01:49:26.941  5131  5131 D WindowLayoutComponentImpl: Register WindowLayoutInfoListener on Context=com.tapshare.tapshare.MainActivity@e9fd226, of which baseContext=android.app.ContextImpl@b3d1e0a
+[ZN5223F92V] 08-03 01:49:26.993  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:26.999  1905  2248 I ActivityTaskManager: Displayed com.tapshare.tapshare/.MainActivity for user 0: +3s118ms
+[ZN5223F92V] 08-03 01:49:27.001  1905  2248 I ActivityTaskManager: Fully drawn com.tapshare.tapshare/.MainActivity: +3s118ms
+[ZN5223F92V] 08-03 01:49:27.159  3890  4060 D BufferQueueProducer: [Splash Screen com.tapshare.tapshare#91594(BLAST Consumer)pid:3890](id:f3200001ef5,api:1,p:3890,c:3890) disconnect: api 1
+[ZN5223F92V] 08-03 01:49:27.434  1905  2301 W MotoBatteryCareService: uid: 10518 pkgName:com.tapshare.tapshare come to foreground
+[ZN5223F92V] 08-03 01:49:27.435  1905  3528 I ImeTracker: com.tapshare.tapshare:d2c65e59: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+[ZN5223F92V] 08-03 01:49:27.436  5131  5131 I ImeTracker: com.tapshare.tapshare:d2c65e59: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+[ZN5223F92V] 08-03 01:49:27.456  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+[ZN5223F92V] 08-03 01:49:27.473  1905  6652 W PackageConfigPersister: App-specific configuration not found for packageName: com.tapshare.tapshare and userId: 0
+[ZN5223F92V] 08-03 01:49:29.301  5131  5131 W pshare.tapshare: Unable to open libdolphin.so: dlopen failed: library "libdolphin.so" not found.
+[ZN5223F92V] 08-03 01:49:30.966  5131  5370 D ProfileInstaller: Installing profile for com.tapshare.tapshare
+[ZN5223F92V] 08-03 01:49:31.094  5131  5131 E flutter : [ERROR:flutter/lib/ui/window/platform_configuration.cc(448)] Reported frame time is older than the last one; clamping. 313418140301 < 313418140336 ~= 35
+[ZN5223F92V] 08-03 01:49:33.436  5131  5131 I ImeTracker: com.tapshare.tapshare:8ca52071: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+[ZN5223F92V] 08-03 01:49:33.451  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=8001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=1, fieldName=null, extras=Bundle[mParcelledData.dataSize=168], hintText=null, hintLocales=[]}}, false)
+[ZN5223F92V] 08-03 01:49:33.454  1905  4315 W PackageConfigPersister: App-specific configuration not found for packageName: com.tapshare.tapshare and userId: 0
+[ZN5223F92V] 08-03 01:49:33.457  1905  4925 I AppsFilter: interaction: PackageSetting{cf485b5 com.tapshare.tapshare/10518} -> PackageSetting{6ddd6e4 com.google.android.inputmethod.latin/10236} BLOCKED
+[ZN5223F92V] 08-03 01:49:33.473  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1546 onStartInputView(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=8001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=1, fieldName=null, extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true}], hintText=null, hintLocales=[]}}, false)
+[ZN5223F92V] 08-03 01:49:33.476  1905  4471 D ContentCapturePerUserService: Notified activity assist data for activity: Token{4add5c0 ActivityRecord{178223528 u0 com.tapshare.tapshare/.MainActivity t793}} without a session Id
+[ZN5223F92V] 08-03 01:49:33.496  6346  6346 I AbstractIme: AbstractIme.onActivate():94 LatinIme.onActivate() : EditorInfo = EditorInfo{packageName=com.tapshare.tapshare, inputType=8001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=1, fieldName=null, extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true}], hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+[ZN5223F92V] 08-03 01:49:33.681  1905  6652 D CoreBackPreview: Window{d8539ed u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5dd230a, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+[ZN5223F92V] 08-03 01:49:33.776  5131  5131 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=10, missedFrameThreshold=-1, frameTimeThreshold=-1, package=com.tapshare.tapshare
+[ZN5223F92V] 08-03 01:49:33.777  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.785  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.799  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.807  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.824  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.829  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.843  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.851  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.862  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.873  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.884  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.896  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.907  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.918  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.929  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.940  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.951  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.962  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.973  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.984  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:33.995  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:34.006  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:34.017  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:34.028  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:34.041  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:34.050  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:34.062  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:34.073  5131  5131 I ImeTracker: com.tapshare.tapshare:8ca52071: onShown
+[ZN5223F92V] 08-03 01:49:34.073  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:34.074  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.847  1905  6652 D CoreBackPreview: startBackNavigation currentTask=Task{ac40c66 #793 type=standard I=com.tapshare.tapshare/.MainActivity}, topRunningActivity=ActivityRecord{178223528 u0 com.tapshare.tapshare/.MainActivity t793}, callbackInfo=OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5dd230a, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}, currentFocus=Window{d8539ed u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}
+[ZN5223F92V] 08-03 01:49:36.867  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.874  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.885  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.896  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.908  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.914  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.915  5131  5131 I ImeTracker: com.tapshare.tapshare:d6ae863d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true
+[ZN5223F92V] 08-03 01:49:36.917  1905  4471 D CoreBackPreview: Window{d8539ed u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9845041, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+[ZN5223F92V] 08-03 01:49:36.917  5131  5131 I ImeTracker: com.tapshare.tapshare:d6ae863d: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+[ZN5223F92V] 08-03 01:49:36.919  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.930  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.941  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.952  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.963  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.974  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.985  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:36.996  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.007  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.018  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.029  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.040  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.051  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.062  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.074  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.085  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.096  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.107  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.118  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.129  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.140  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.151  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.162  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.173  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.184  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.196  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.206  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.207  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.208  5131  5131 D FlutterJNI: Sending viewport metrics to the engine.
+[ZN5223F92V] 08-03 01:49:37.229  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=8001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=6, initialSelEnd=6, initialCapsMode=0, label=null, fieldId=1, fieldName=null, extras=Bundle[mParcelledData.dataSize=168], hintText=null, hintLocales=[]}}, true)
+[ZN5223F92V] 08-03 01:49:37.230  1905  3936 W PackageConfigPersister: App-specific configuration not found for packageName: com.tapshare.tapshare and userId: 0
+[ZN5223F92V] 08-03 01:49:39.960  1905  3432 D CoreBackPreview: Window{d8539ed u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e9a1c17, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+[ZN5223F92V] 08-03 01:49:39.962  5131  5131 I ImeTracker: com.tapshare.tapshare:1be1aef3: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+[ZN5223F92V] 08-03 01:49:39.963  5131  5131 I ImeTracker: com.tapshare.tapshare:1be1aef3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+[ZN5223F92V] 08-03 01:49:39.966  6346  6346 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1460 onStartInput(EditorInfo{EditorInfo{packageName=com.tapshare.tapshare, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+[ZN5223F92V] 08-03 01:49:39.967  1905  3432 W PackageConfigPersister: App-specific configuration not found for packageName: com.tapshare.tapshare and userId: 0
+[ZN5223F92V] 08-03 01:49:40.292  5131  5131 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@afed20e
+[ZN5223F92V] 08-03 01:49:40.293  1905  3432 D CoreBackPreview: Window{d8539ed u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@dd5e822, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+[ZN5223F92V] 08-03 01:49:41.808  1905  3432 D CoreBackPreview: Window{d8539ed u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e543fe9, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+[ZN5223F92V] 08-03 01:49:44.160  5131  5131 E flutter : [ERROR:flutter/lib/ui/window/platform_configuration.cc(448)] Reported frame time is older than the last one; clamping. 313431206680 < 313431206718 ~= 38
+[ZN5223F92V] 08-03 01:49:44.290  5131  5131 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@afed20e
+[ZN5223F92V] 08-03 01:49:44.290  1905  3432 D CoreBackPreview: Window{d8539ed u0 com.tapshare.tapshare/com.tapshare.tapshare.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@32771f7, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
