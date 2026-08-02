@@ -215,6 +215,34 @@ class _HistoryScreenState extends State<HistoryScreen> {
                                         fontSize: 11,
                                       ),
                                     ),
+                                    if (item.maxSpeedMBps > 0.0) ...[
+                                      const SizedBox(height: 6),
+                                      Row(
+                                        children: [
+                                          Icon(Icons.speed_rounded, size: 12, color: accentColor.withOpacity(0.7)),
+                                          const SizedBox(width: 4),
+                                          Text(
+                                            'Max: ${item.maxSpeedMBps.toStringAsFixed(1)} MB/s',
+                                            style: TextStyle(
+                                              color: accentColor.withOpacity(0.9),
+                                              fontSize: 11,
+                                              fontWeight: FontWeight.w600,
+                                            ),
+                                          ),
+                                          const SizedBox(width: 12),
+                                          Icon(Icons.analytics_outlined, size: 12, color: Colors.white.withOpacity(0.5)),
+                                          const SizedBox(width: 4),
+                                          Text(
+                                            'Avg: ${item.avgSpeedMBps.toStringAsFixed(1)} MB/s',
+                                            style: TextStyle(
+                                              color: Colors.white.withOpacity(0.6),
+                                              fontSize: 11,
+                                              fontWeight: FontWeight.w500,
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ],
                                   ],
                                 ),
                               ),

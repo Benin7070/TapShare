@@ -74,6 +74,11 @@
             android:foregroundServiceType="connectedDevice|dataSync"
             android:exported="false" />
 
+        <!-- Set custom icon for flutter_foreground_task -->
+        <meta-data
+            android:name="com.pravera.flutter_foreground_task.NOTIFICATION_ICON"
+            android:resource="@drawable/ic_notification" />
+
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
         <meta-data

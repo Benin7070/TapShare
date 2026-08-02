@@ -13,8 +13,10 @@ import '../widgets/pulse_indicator.dart';
 import '../widgets/service_toggle.dart';
 import '../widgets/tap_detected_overlay.dart';
 import '../../data/repositories/transfer_history_repository.dart';
+import '../../data/services/profile_service.dart';
 import 'permission_setup_screen.dart';
 import 'history_screen.dart';
+import 'settings_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   final TransferHistoryRepository? historyRepository;
@@ -305,6 +307,18 @@ class _HomeScreenState extends State<HomeScreen> {
           elevation: 0,
           actions: [
             IconButton(
+              icon: const Icon(Icons.settings, color: Colors.white),
+              tooltip: 'Settings',
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (_) => const SettingsScreen()),
+                ).then((_) {
+                  if (mounted) setState(() {});
+                });
+              },
+            ),
+            IconButton(
               key: const Key('open_history_button'),
               icon: const Icon(Icons.history_rounded, color: Colors.white70),
               tooltip: 'Transfer History',
@@ -390,29 +404,36 @@ class _HomeScreenState extends State<HomeScreen> {
                                 letterSpacing: 0.2,
                               ),
                             ),
-                            const Spacer(), // Pushes PulseIndicator to center
-                            PulseIndicator(
-                              isRunning: _isRunning,
-                              size: 190,
-                              color: activeColor,
+                            Expanded(
+                              child: Center(
+                                child: PulseIndicator(
+                                  isRunning: _isRunning,
+                                  size: 190,
+                                  color: activeColor,
+                                ),
+                              ),
                             ),
-                            const Spacer(), // Pushes status card and bottom content down
-                            // Status Text Card
-                            _buildStatusCard(activeColor),
-                            const SizedBox(height: 20),
-                            // Permission Warning Banner
-                            if (!_hasPermissions) _buildPermissionWarning(),
-                            // Active File Info
-                            _buildActiveFileCard(),
-                            // Transfer Progress
-                            _buildTransferProgress(),
-                            // Service Toggle Switch
-                            ServiceToggle(
-                              isRunning: _isRunning,
-                              isLoading: _isLoading,
-                              onToggle: _toggleService,
+                            // Bottom Controls Group
+                            Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                // Status Text Card
+                                _buildStatusCard(activeColor),
+                                const SizedBox(height: 20),
+                                // Permission Warning Banner
+                                if (!_hasPermissions) _buildPermissionWarning(),
+                                // Active File Info
+                                _buildActiveFileCard(),
+                                // Transfer Progress
+                                _buildTransferProgress(),
+                                // Service Toggle Switch
+                                ServiceToggle(
+                                  isRunning: _isRunning,
+                                  isLoading: _isLoading,
+                                  onToggle: _toggleService,
+                                ),
+                              ],
                             ),
-                            const SizedBox(height: 16),
                           ],
                         ),
                       ),
@@ -756,13 +777,16 @@ class _HomeScreenState extends State<HomeScreen> {
                       children: [
                         Row(
                           children: [
-                            Text(
-                              statusHeader,
-                              style: TextStyle(
-                                color: themeColor,
-                                fontSize: 12,
-                                fontWeight: FontWeight.w700,
-                                letterSpacing: 1.0,
+                            Flexible(
+                              child: Text(
+                                statusHeader,
+                                style: TextStyle(
+                                  color: themeColor,
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w700,
+                                  letterSpacing: 1.0,
+                                ),
+                                overflow: TextOverflow.ellipsis,
                               ),
                             ),
                             if (state.activeTransferMode != null && !isError) ...[
@@ -803,11 +827,11 @@ class _HomeScreenState extends State<HomeScreen> {
                   if (isTransferring) ...[
                     const SizedBox(width: 8),
                     Text(
-                      '${(percentage * 100).toInt()}%',
+                      (state.progress?.totalBytes ?? 0) > 0 ? '${(percentage * 100).toInt()}%' : '...',
                       style: TextStyle(
-                        color: Colors.white.withValues(alpha: 0.9),
-                        fontSize: 16,
-                        fontWeight: FontWeight.w800,
+                        color: themeColor,
+                        fontSize: 12,
+                        fontWeight: FontWeight.w700,
                       ),
                     ),
                   ],
@@ -859,7 +883,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ClipRRect(
                   borderRadius: BorderRadius.circular(4),
                   child: LinearProgressIndicator(
-                    value: percentage,
+                    value: (state.progress?.totalBytes ?? 0) > 0 ? percentage : null,
                     minHeight: 6,
                     backgroundColor: Colors.white.withValues(alpha: 0.1),
                     valueColor: AlwaysStoppedAnimation(themeColor),

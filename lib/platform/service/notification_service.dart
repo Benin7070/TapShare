@@ -28,7 +28,7 @@ class NotificationService {
   static final FlutterLocalNotificationsPlugin _flutterLocalNotificationsPlugin = FlutterLocalNotificationsPlugin();
 
   static Future<void> init() async {
-    const AndroidInitializationSettings initializationSettingsAndroid = AndroidInitializationSettings('@mipmap/ic_launcher');
+    const AndroidInitializationSettings initializationSettingsAndroid = AndroidInitializationSettings('@drawable/ic_notification');
     
     // Request permissions for Android 13+
     _flutterLocalNotificationsPlugin
@@ -88,5 +88,99 @@ class NotificationService {
   
   static Future<void> dismissIncomingTapNotification() async {
     await _flutterLocalNotificationsPlugin.cancel(1001);
+  }
+
+  static Future<void> showTransferProgress({
+    required String fileName,
+    required int progressPercentage,
+    required String speed,
+    required bool isIncoming,
+  }) async {
+    final title = isIncoming ? 'Receiving: $fileName' : 'Sending: $fileName';
+
+    const AndroidNotificationDetails androidPlatformChannelSpecifics = AndroidNotificationDetails(
+      AppConstants.serviceNotificationChannelId + '_transfer',
+      'File Transfers',
+      channelDescription: 'Shows progress of TapShare file transfers',
+      importance: Importance.low,
+      priority: Priority.low,
+      showProgress: true,
+      maxProgress: 100,
+      icon: '@mipmap/ic_launcher',
+      onlyAlertOnce: true,
+      ongoing: true,
+      autoCancel: false,
+    );
+
+    // Dynamic progress is added to the specifics
+    final specificsWithProgress = AndroidNotificationDetails(
+      androidPlatformChannelSpecifics.channelId,
+      androidPlatformChannelSpecifics.channelName,
+      channelDescription: androidPlatformChannelSpecifics.channelDescription,
+      importance: androidPlatformChannelSpecifics.importance,
+      priority: androidPlatformChannelSpecifics.priority,
+      showProgress: androidPlatformChannelSpecifics.showProgress,
+      maxProgress: androidPlatformChannelSpecifics.maxProgress,
+      progress: progressPercentage,
+      icon: androidPlatformChannelSpecifics.icon,
+      onlyAlertOnce: androidPlatformChannelSpecifics.onlyAlertOnce,
+      ongoing: androidPlatformChannelSpecifics.ongoing,
+      autoCancel: androidPlatformChannelSpecifics.autoCancel,
+    );
+
+    final NotificationDetails platformChannelSpecifics = NotificationDetails(android: specificsWithProgress);
+
+    await _flutterLocalNotificationsPlugin.show(
+      888, // Transfer Notification ID
+      title,
+      speed,
+      platformChannelSpecifics,
+    );
+  }
+
+  static Future<void> showTransferComplete({required String fileName}) async {
+    const AndroidNotificationDetails androidPlatformChannelSpecifics = AndroidNotificationDetails(
+      AppConstants.serviceNotificationChannelId + '_transfer',
+      'File Transfers',
+      channelDescription: 'Shows progress of TapShare file transfers',
+      importance: Importance.defaultImportance,
+      priority: Priority.defaultPriority,
+      icon: '@mipmap/ic_launcher',
+      autoCancel: true,
+    );
+
+    const NotificationDetails platformChannelSpecifics = NotificationDetails(android: androidPlatformChannelSpecifics);
+
+    await _flutterLocalNotificationsPlugin.show(
+      888,
+      'Transfer Complete \u2713',
+      'Successfully transferred $fileName',
+      platformChannelSpecifics,
+    );
+  }
+
+  static Future<void> showTransferError({required String fileName, required String errorMsg}) async {
+    const AndroidNotificationDetails androidPlatformChannelSpecifics = AndroidNotificationDetails(
+      AppConstants.serviceNotificationChannelId + '_transfer',
+      'File Transfers',
+      channelDescription: 'Shows progress of TapShare file transfers',
+      importance: Importance.high,
+      priority: Priority.high,
+      icon: '@mipmap/ic_launcher',
+      autoCancel: true,
+    );
+
+    const NotificationDetails platformChannelSpecifics = NotificationDetails(android: androidPlatformChannelSpecifics);
+
+    await _flutterLocalNotificationsPlugin.show(
+      888,
+      'Transfer Failed \u274C',
+      'Failed to transfer $fileName',
+      platformChannelSpecifics,
+    );
+  }
+
+  static Future<void> cancelTransferNotification() async {
+    await _flutterLocalNotificationsPlugin.cancel(888);
   }
 }

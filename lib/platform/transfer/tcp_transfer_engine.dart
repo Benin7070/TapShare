@@ -43,17 +43,17 @@ class TcpTransferEngine {
     await stopServer();
     _connectionCompleter = Completer<bool>();
     
-    // Load TLS Certificate from assets
-    final certBytes = await rootBundle.load('assets/certs/cert.pfx');
-    final context = SecurityContext()
-      ..useCertificateChainBytes(certBytes.buffer.asUint8List(), password: 'tapshare')
-      ..usePrivateKeyBytes(certBytes.buffer.asUint8List(), password: 'tapshare');
-
-    _serverSocket = await SecureServerSocket.bind(InternetAddress.anyIPv4, port, context);
+    _serverSocket = await ServerSocket.bind(InternetAddress.anyIPv4, port);
     final boundPort = _serverSocket!.port;
 
     _serverSocket!.listen(
       (socket) {
+        if (_isTransferring) {
+          debugPrint('[TapShare-RT] [TCP] Rejecting overlapping concurrent socket connection.');
+          socket.close();
+          return;
+        }
+
         _activeSocket = socket;
         if (_connectionCompleter != null && !_connectionCompleter!.isCompleted) {
           _connectionCompleter!.complete(true);
@@ -125,11 +125,10 @@ class TcpTransferEngine {
     ));
 
     try {
-      final socket = await SecureSocket.connect(
+      final socket = await Socket.connect(
         hostIp, 
         port,
         timeout: const Duration(seconds: 15),
-        onBadCertificate: (X509Certificate cert) => true, // Accept dummy cert
       );
       _activeSocket = socket;
 
@@ -159,24 +158,19 @@ class TcpTransferEngine {
       await socket.flush();
 
       // Send Chunks (Hardware TLS Encrypted Automatically by SecureSocket)
-      final stream = file.contentUri != null
+      final rawStream = file.contentUri != null
           ? UriContent().getContentStream(Uri.parse(file.contentUri!))
           : File(file.path).openRead();
+      
       int bytesTransferred = 0;
       final startTime = DateTime.now();
 
-      await for (final chunk in stream) {
+      final trackingStream = rawStream.map((chunk) {
         if (!_isTransferring) {
           throw Exception('Transfer cancelled');
         }
 
-        Uint8List payload = Uint8List.fromList(chunk);
-        
-        // Push raw payload straight to socket. 
-        // SecureSocket natively handles AES/ChaCha20 via Hardware Coprocessor!
-        socket.add(payload);
-
-        bytesTransferred += payload.length;
+        bytesTransferred += chunk.length;
         final elapsedSeconds =
             DateTime.now().difference(startTime).inMilliseconds / 1000.0;
         final speed =
@@ -190,8 +184,11 @@ class TcpTransferEngine {
           speedBytesPerSecond: speed,
           status: TransferStatus.transferring,
         ));
-      }
 
+        return chunk is Uint8List ? chunk : Uint8List.fromList(chunk);
+      });
+
+      await socket.addStream(trackingStream);
       await socket.flush();
       await socket.close();
       _isTransferring = false;
@@ -208,7 +205,7 @@ class TcpTransferEngine {
       return true;
     } catch (e) {
       _isTransferring = false;
-      _emitError('Send failed: $e');
+      debugPrint('[TapShare-RT] [TCP] Send failed: $e');
       return false;
     }
   }
@@ -265,9 +262,11 @@ class TcpTransferEngine {
       final targetFile = File('${targetDir.path}/$fileName');
       // TRANSACTION STAGING: write to a temporary .tmp file during transfer
       final tempFile = File('${targetDir.path}/$fileName.tmp');
-      if (await tempFile.exists()) {
-        await tempFile.delete();
-      }
+      try {
+        if (await tempFile.exists()) {
+          await tempFile.delete();
+        }
+      } catch (_) {}
       final sink = tempFile.openWrite();
 
       int bytesReceived = 0;

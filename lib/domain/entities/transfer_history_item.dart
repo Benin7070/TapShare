@@ -10,6 +10,8 @@ class TransferHistoryItem extends Equatable {
   final bool isIncoming;
   final bool isSuccess;
   final String filePath;
+  final double maxSpeedMBps;
+  final double avgSpeedMBps;
 
   const TransferHistoryItem({
     required this.id,
@@ -20,6 +22,8 @@ class TransferHistoryItem extends Equatable {
     required this.isIncoming,
     required this.isSuccess,
     required this.filePath,
+    this.maxSpeedMBps = 0.0,
+    this.avgSpeedMBps = 0.0,
   });
 
   /// Formats byte count into human-readable MB / KB representation.
@@ -43,6 +47,8 @@ class TransferHistoryItem extends Equatable {
       'isIncoming': isIncoming,
       'isSuccess': isSuccess,
       'filePath': filePath,
+      'maxSpeedMBps': maxSpeedMBps,
+      'avgSpeedMBps': avgSpeedMBps,
     };
   }
 
@@ -56,6 +62,8 @@ class TransferHistoryItem extends Equatable {
       isIncoming: json['isIncoming'] as bool,
       isSuccess: json['isSuccess'] as bool,
       filePath: json['filePath'] as String,
+      maxSpeedMBps: (json['maxSpeedMBps'] as num?)?.toDouble() ?? 0.0,
+      avgSpeedMBps: (json['avgSpeedMBps'] as num?)?.toDouble() ?? 0.0,
     );
   }
 
@@ -68,6 +76,8 @@ class TransferHistoryItem extends Equatable {
     bool? isIncoming,
     bool? isSuccess,
     String? filePath,
+    double? maxSpeedMBps,
+    double? avgSpeedMBps,
   }) {
     return TransferHistoryItem(
       id: id ?? this.id,
@@ -78,6 +88,8 @@ class TransferHistoryItem extends Equatable {
       isIncoming: isIncoming ?? this.isIncoming,
       isSuccess: isSuccess ?? this.isSuccess,
       filePath: filePath ?? this.filePath,
+      maxSpeedMBps: maxSpeedMBps ?? this.maxSpeedMBps,
+      avgSpeedMBps: avgSpeedMBps ?? this.avgSpeedMBps,
     );
   }
 
@@ -91,5 +103,7 @@ class TransferHistoryItem extends Equatable {
         isIncoming,
         isSuccess,
         filePath,
+        maxSpeedMBps,
+        avgSpeedMBps,
       ];
 }

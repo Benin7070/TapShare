@@ -51,6 +51,7 @@ dependencies:
   vibration: ^3.2.0
   flutter_local_notifications: ^17.2.3
   network_info_plus: ^8.2.1
+  basic_utils: ^5.7.0
 
 dev_dependencies:
   flutter_test:
@@ -58,6 +59,13 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   build_runner: ^2.4.11
   injectable_generator: ^2.6.2
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec

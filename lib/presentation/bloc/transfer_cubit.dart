@@ -11,11 +11,13 @@ import '../../data/repositories/transfer_history_repository.dart';
 import '../../domain/entities/shared_file.dart';
 import '../../domain/entities/transfer_history_item.dart';
 import '../../domain/entities/transfer_progress.dart';
+import '../../data/services/profile_service.dart';
 import '../../platform/ble/ble_handshake_service.dart';
 import '../../platform/ble/ble_proximity_service.dart';
 import '../../platform/transfer/file_transfer_service.dart';
 import '../../platform/wifi/wifi_direct_service.dart';
 import '../../platform/service/notification_service.dart';
+import '../../platform/service/tapshare_foreground_service.dart';
 import 'package:flutter/widgets.dart';
 import 'transfer_state.dart';
 
@@ -37,6 +39,10 @@ class TransferCubit extends Cubit<TransferState> {
   StreamSubscription<TransferProgress>? _progressSub;
   StreamSubscription? _tapSub;
   StreamSubscription? _receiverTapSub;
+  double _speedSum = 0.0;
+  int _speedCount = 0;
+  double _currentMaxSpeed = 0.0;
+  bool _wasForegroundServiceRunning = false;
 
   TransferCubit({
     BleProximityService? proximityService,
@@ -58,6 +64,11 @@ class TransferCubit extends Cubit<TransferState> {
       if (progress.status == TransferStatus.completed) {
         debugPrint(
             '[TapShare-RT] [SUCCESS-COMPLETE] Transferred "${progress.fileName}" successfully (${progress.totalBytes} bytes). Saved to ${progress.fileId}');
+        
+        final avgSpeed = _speedCount > 0 ? _speedSum / _speedCount : 0.0;
+        
+        NotificationService.showTransferComplete(fileName: progress.fileName);
+        
         // Record successful transfer to Hive
         await _historyRepository.addHistoryItem(TransferHistoryItem(
           id: '${DateTime.now().millisecondsSinceEpoch}',
@@ -68,7 +79,13 @@ class TransferCubit extends Cubit<TransferState> {
           isIncoming: state.isReceiver,
           isSuccess: true,
           filePath: progress.fileId,
+          maxSpeedMBps: _currentMaxSpeed,
+          avgSpeedMBps: avgSpeed,
         ));
+
+        if (!_wasForegroundServiceRunning) {
+          await TapShareForegroundService.stop();
+        }
 
         emit(state.copyWith(
           status: TransferStateStatus.completed,
@@ -84,6 +101,12 @@ class TransferCubit extends Cubit<TransferState> {
       } else if (progress.status == TransferStatus.failed) {
         debugPrint(
             '[TapShare-RT] [ERROR-FAILED] Transfer failed for "${progress.fileName}": ${progress.error}');
+            
+        final avgSpeed = _speedCount > 0 ? _speedSum / _speedCount : 0.0;
+        
+        NotificationService.showTransferError(
+            fileName: progress.fileName, errorMsg: progress.error ?? 'Unknown error');
+            
         // Record failed transfer to Hive history
         await _historyRepository.addHistoryItem(TransferHistoryItem(
           id: '${DateTime.now().millisecondsSinceEpoch}',
@@ -96,7 +119,13 @@ class TransferCubit extends Cubit<TransferState> {
           isIncoming: state.isReceiver,
           isSuccess: false,
           filePath: '',
+          maxSpeedMBps: _currentMaxSpeed,
+          avgSpeedMBps: avgSpeed,
         ));
+
+        if (!_wasForegroundServiceRunning) {
+          await TapShareForegroundService.stop();
+        }
 
         emit(state.copyWith(
           status: TransferStateStatus.error,
@@ -111,6 +140,20 @@ class TransferCubit extends Cubit<TransferState> {
           }
         });
       } else {
+        if (progress.speedBytesPerSecond > 0) {
+          final speedMBps = progress.speedBytesPerSecond / (1024 * 1024);
+          if (speedMBps > _currentMaxSpeed) _currentMaxSpeed = speedMBps;
+          _speedSum += speedMBps;
+          _speedCount++;
+        }
+
+        NotificationService.showTransferProgress(
+          fileName: progress.fileName,
+          progressPercentage: (progress.progressPercentage * 100).toInt(),
+          speed: progress.formattedSpeed,
+          isIncoming: state.isReceiver,
+        );
+
         debugPrint(
             '[TapShare-RT] [STREAMING] ${progress.fileName} | ${progress.formattedSpeed} | ${(progress.progressPercentage * 100).toInt()}%');
         emit(state.copyWith(
@@ -243,6 +286,11 @@ class TransferCubit extends Cubit<TransferState> {
     if (state.activeFile == null) return;
     final file = state.activeFile!;
 
+    _wasForegroundServiceRunning = await TapShareForegroundService.isRunning();
+    if (!_wasForegroundServiceRunning) {
+      await TapShareForegroundService.start();
+    }
+
     // Stop advertising metadata now that the handshake is fully complete
     _proximityService.stopDiscovery();
 
@@ -285,10 +333,40 @@ class TransferCubit extends Cubit<TransferState> {
       );
 
       if (!success && !isClosed && state.status != TransferStateStatus.completed) {
+        debugPrint('[TapShare-RT] [ERROR-FAILED] All transfer strategies failed.');
+        
+        NotificationService.showTransferError(
+            fileName: file.name, errorMsg: 'All transfer strategies failed.');
+            
+        final avgSpeed = _speedCount > 0 ? _speedSum / _speedCount : 0.0;
+        
+        await _historyRepository.addHistoryItem(TransferHistoryItem(
+          id: '${DateTime.now().millisecondsSinceEpoch}',
+          fileName: file.name,
+          fileSizeBytes: file.size,
+          peerName: state.peerName ?? 'Unknown Device',
+          timestamp: DateTime.now(),
+          isIncoming: false,
+          isSuccess: false,
+          filePath: '',
+          maxSpeedMBps: _currentMaxSpeed,
+          avgSpeedMBps: avgSpeed,
+        ));
+
+        if (!_wasForegroundServiceRunning) {
+          await TapShareForegroundService.stop();
+        }
+
         emit(state.copyWith(
           status: TransferStateStatus.error,
           errorMessage: 'Transfer failed. Please try again.',
         ));
+        
+        Future.delayed(const Duration(milliseconds: 3500), () {
+          if (!isClosed && state.status == TransferStateStatus.error) {
+            reset();
+          }
+        });
       }
     } catch (e) {
       debugPrint('[TapShare-RT] [SENDER-ERROR] $e');
@@ -411,6 +489,11 @@ class TransferCubit extends Cubit<TransferState> {
     await _proximityService.sendAcceptAck();
     NotificationService.dismissIncomingTapNotification();
 
+    _wasForegroundServiceRunning = await TapShareForegroundService.isRunning();
+    if (!_wasForegroundServiceRunning) {
+      await TapShareForegroundService.start();
+    }
+
     emit(state.copyWith(status: TransferStateStatus.handshaking));
 
     try {
@@ -459,32 +542,64 @@ class TransferCubit extends Cubit<TransferState> {
     startReceiverListening();
   }
 
-  // ─── FILE METADATA ENCODING (optional, fits in BLE) ───────────────
+  // ─── FILE METADATA ENCODING (BLE Payload Limit 24 bytes) ───────────────
 
-  /// Encodes file metadata into BLE manufacturer data (type 0x01 + 4 bytes size + UTF-8 name).
+  /// Encodes Type 0x01: Sender broadcasting File Metadata + Username
   Uint8List _encodeFileMetadata(SharedFile file) {
+    final username = ProfileService.username ?? 'TapShare';
+    final userBytes = utf8.encode(username);
     final nameBytes = utf8.encode(file.name);
-    // Clamp to 14 bytes max so (1 + 4 + 14 = 19 bytes payload) safely fits inside 31-byte legacy BLE ads!
-    final maxNameLen = nameBytes.length > 14 ? 14 : nameBytes.length;
-    final buffer = Uint8List(1 + 4 + maxNameLen);
-    buffer[0] = 0x01; // Type 0x01 = File Metadata
+    
+    final maxUserLen = userBytes.length > 9 ? 9 : userBytes.length;
+    final maxFileLen = nameBytes.length > 10 ? 10 : nameBytes.length;
+    
+    // 1(Type) + 4(Size) + 1(UserLen) + userBytes + fileBytes
+    final buffer = Uint8List(1 + 4 + 1 + maxUserLen + maxFileLen);
+    buffer[0] = 0x01;
+    
     final byteData = ByteData.sublistView(buffer, 1, 5);
     byteData.setUint32(0, file.size, Endian.big);
-    buffer.setRange(5, 5 + maxNameLen, nameBytes.sublist(0, maxNameLen));
+    
+    buffer[5] = maxUserLen;
+    buffer.setRange(6, 6 + maxUserLen, userBytes.sublist(0, maxUserLen));
+    buffer.setRange(6 + maxUserLen, 6 + maxUserLen + maxFileLen, nameBytes.sublist(0, maxFileLen));
+    
+    return buffer;
+  }
+
+  /// Encodes Type 0x02: Receiver broadcasting Username while idle
+  Uint8List _encodeIdleUsername() {
+    final username = ProfileService.username ?? 'TapShare';
+    final userBytes = utf8.encode(username);
+    final maxUserLen = userBytes.length > 20 ? 20 : userBytes.length;
+    
+    final buffer = Uint8List(1 + maxUserLen);
+    buffer[0] = 0x02;
+    buffer.setRange(1, 1 + maxUserLen, userBytes.sublist(0, maxUserLen));
+    
     return buffer;
   }
 
   /// Decodes file metadata from BLE manufacturer data (type 0x01).
   Map<String, dynamic> _decodeFileMetadata(Uint8List data) {
-    int offset = 1; // Skip 0x01 prefix
+    if (data[0] != 0x01) return {};
+    int offset = 1; 
+    
     final sizeData = ByteData.sublistView(data, offset, offset + 4);
     final size = sizeData.getUint32(0, Endian.big);
     offset += 4;
 
-    final nameBytes = data.sublist(offset);
-    final name = utf8.decode(nameBytes, allowMalformed: true);
+    final userLen = data[offset];
+    offset += 1;
+    
+    final userBytes = data.sublist(offset, offset + userLen);
+    final username = utf8.decode(userBytes, allowMalformed: true);
+    offset += userLen;
 
-    return {'fileName': name, 'fileSize': size};
+    final nameBytes = data.sublist(offset);
+    final fileName = utf8.decode(nameBytes, allowMalformed: true);
+
+    return {'fileName': fileName, 'fileSize': size, 'username': username};
   }
 
   // ─── SHARED METHODS ────────────────────────────────────────────────
@@ -497,8 +612,9 @@ class TransferCubit extends Cubit<TransferState> {
 
   /// Starts BLE scanning + advertising for peer discovery.
   Future<void> startDiscovery() async {
-    await _proximityService.startDiscovery();
-    debugPrint('[TapShare-RT] [BLE] Discovery started (scan + advertise)');
+    final mfgData = _encodeIdleUsername();
+    await _proximityService.startDiscovery(manufacturerData: mfgData);
+    debugPrint('[TapShare-RT] [BLE] Discovery started (scan + advertise idle username)');
   }
 
   /// Stops BLE scanning + advertising.

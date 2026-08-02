@@ -11,6 +11,7 @@ TransferCubit? globalTransferCubit;
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Hive.initFlutter();
+  await Hive.openBox('settings');
   TapShareForegroundService.init();
   await NotificationService.init();
   

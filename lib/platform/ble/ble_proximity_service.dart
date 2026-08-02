@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:convert';
 import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -95,14 +96,22 @@ class BleProximityService {
     _lastLogTime.clear();
   }
 
+  final Map<String, DateTime> _lastSeenScan = {};
+
   /// Handles incoming BLE scan packets, applies EMA smoothing, and triggers tap events.
   void _onScanResults(List<ScanResult> results) {
     if (!_isScanning) return;
     for (final result in results) {
       if (!_isScanning) break;
+      
       final deviceId = result.device.remoteId.str;
+      
+      // Ignore cached scan results that haven't updated
+      if (_lastSeenScan[deviceId] == result.timeStamp) continue;
+      _lastSeenScan[deviceId] = result.timeStamp;
+      
       final rawRssi = result.rssi;
-      final deviceName = result.advertisementData.advName.isNotEmpty
+      var deviceName = result.advertisementData.advName.isNotEmpty
           ? result.advertisementData.advName
           : (result.device.platformName.isNotEmpty
               ? result.device.platformName
@@ -114,6 +123,26 @@ class BleProximityService {
       Uint8List? mfgData;
       if (result.advertisementData.manufacturerData.containsKey(0xFFFF)) {
         mfgData = Uint8List.fromList(result.advertisementData.manufacturerData[0xFFFF]!);
+        if (mfgData.isNotEmpty) {
+          try {
+            if (mfgData[0] == 0x01) {
+              // Type 0x01: File Metadata + Username
+              final userLen = mfgData[5];
+              if (userLen > 0 && 6 + userLen <= mfgData.length) {
+                final userBytes = mfgData.sublist(6, 6 + userLen);
+                final decodedName = utf8.decode(userBytes, allowMalformed: true);
+                if (decodedName.isNotEmpty) deviceName = decodedName;
+              }
+            } else if (mfgData[0] == 0x02) {
+              // Type 0x02: Idle Receiver Username
+              if (mfgData.length > 1) {
+                final userBytes = mfgData.sublist(1);
+                final decodedName = utf8.decode(userBytes, allowMalformed: true);
+                if (decodedName.isNotEmpty) deviceName = decodedName;
+              }
+            }
+          } catch (_) {}
+        }
       }
 
       final peer = NearbyDevice(
@@ -213,7 +242,7 @@ class BleProximityService {
   }
 
   /// Waits for an ACK (0x03 Accept or 0x04 Reject) from the expected device.
-  Future<bool> waitForAck(String expectedDeviceId, {Duration timeout = const Duration(seconds: 20)}) async {
+  Future<bool> waitForAck(String expectedDeviceId, {Duration timeout = const Duration(seconds: 120)}) async {
     debugPrint('[TapShare-RT] [BLE] Waiting for ACK from $expectedDeviceId...');
     
     if (!_isScanning) {
