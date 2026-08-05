@@ -12,7 +12,8 @@ class BleUuids {
   static const String handshakeRequest = '0000FF03-0000-1000-8000-00805F9B34FB';
 
   /// Characteristic for receiving encrypted handshake responses (Read/Notify)
-  static const String handshakeResponse = '0000FF04-0000-1000-8000-00805F9B34FB';
+  static const String handshakeResponse =
+      '0000FF04-0000-1000-8000-00805F9B34FB';
 
   /// Characteristic for sending file metadata and session code (Write/Notify)
   static const String fileInfo = '0000FF05-0000-1000-8000-00805F9B34FB';

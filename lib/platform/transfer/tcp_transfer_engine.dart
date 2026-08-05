@@ -3,7 +3,6 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart';
 import 'package:crypto/crypto.dart';
 import 'package:uri_content/uri_content.dart';
 import '../../core/constants/transfer_constants.dart';
@@ -11,10 +10,12 @@ import '../../core/security/ecdh_engine.dart';
 import '../../domain/entities/shared_file.dart';
 import '../../domain/entities/transfer_progress.dart';
 
+import 'transfer_engine_factory.dart';
+
 /// Single-TCP pipelined streaming engine for TapShare file transfers.
 /// Supports 64 KB chunk streaming, optional AES-256-GCM E2E encryption,
 /// and real-time speed/progress tracking.
-class TcpTransferEngine {
+class TcpTransferEngine implements TransferEngine {
   final EcdhEngine _ecdhEngine;
   final StreamController<TransferProgress> _progressController =
       StreamController<TransferProgress>.broadcast();
@@ -25,7 +26,7 @@ class TcpTransferEngine {
   Completer<bool>? _connectionCompleter;
 
   TcpTransferEngine({EcdhEngine? ecdhEngine})
-      : _ecdhEngine = ecdhEngine ?? EcdhEngine();
+    : _ecdhEngine = ecdhEngine ?? EcdhEngine();
 
   /// Stream of real-time file transfer progress and speed metrics.
   Stream<TransferProgress> get progressStream => _progressController.stream;
@@ -42,26 +43,30 @@ class TcpTransferEngine {
   }) async {
     await stopServer();
     _connectionCompleter = Completer<bool>();
-    
+
     _serverSocket = await ServerSocket.bind(InternetAddress.anyIPv4, port);
     final boundPort = _serverSocket!.port;
 
     _serverSocket!.listen(
       (socket) {
         if (_isTransferring) {
-          debugPrint('[TapShare-RT] [TCP] Rejecting overlapping concurrent socket connection.');
+          debugPrint(
+            '[TapShare-RT] [TCP] Rejecting overlapping concurrent socket connection.',
+          );
           socket.close();
           return;
         }
 
         _activeSocket = socket;
-        if (_connectionCompleter != null && !_connectionCompleter!.isCompleted) {
+        if (_connectionCompleter != null &&
+            !_connectionCompleter!.isCompleted) {
           _connectionCompleter!.complete(true);
         }
         _handleIncomingClient(socket, saveDirectory, sessionKey);
       },
       onError: (e) {
-        if (_connectionCompleter != null && !_connectionCompleter!.isCompleted) {
+        if (_connectionCompleter != null &&
+            !_connectionCompleter!.isCompleted) {
           _connectionCompleter!.completeError(e);
         }
         _emitError('Server socket error: $e');
@@ -116,17 +121,19 @@ class TcpTransferEngine {
         : (file.path.isNotEmpty ? await File(file.path).length() : 0);
     final fileId = file.contentUri ?? file.path;
 
-    _emitProgress(TransferProgress(
-      fileId: fileId,
-      fileName: fileName,
-      totalBytes: fileLength,
-      bytesTransferred: 0,
-      status: TransferStatus.connecting,
-    ));
+    _emitProgress(
+      TransferProgress(
+        fileId: fileId,
+        fileName: fileName,
+        totalBytes: fileLength,
+        bytesTransferred: 0,
+        status: TransferStatus.connecting,
+      ),
+    );
 
     try {
       final socket = await Socket.connect(
-        hostIp, 
+        hostIp,
         port,
         timeout: const Duration(seconds: 15),
       );
@@ -161,7 +168,7 @@ class TcpTransferEngine {
       final rawStream = file.contentUri != null
           ? UriContent().getContentStream(Uri.parse(file.contentUri!))
           : File(file.path).openRead();
-      
+
       int bytesTransferred = 0;
       final startTime = DateTime.now();
 
@@ -173,17 +180,20 @@ class TcpTransferEngine {
         bytesTransferred += chunk.length;
         final elapsedSeconds =
             DateTime.now().difference(startTime).inMilliseconds / 1000.0;
-        final speed =
-            elapsedSeconds > 0 ? (bytesTransferred / elapsedSeconds) : 0.0;
+        final speed = elapsedSeconds > 0
+            ? (bytesTransferred / elapsedSeconds)
+            : 0.0;
 
-        _emitProgress(TransferProgress(
-          fileId: fileId,
-          fileName: fileName,
-          totalBytes: fileLength,
-          bytesTransferred: bytesTransferred,
-          speedBytesPerSecond: speed,
-          status: TransferStatus.transferring,
-        ));
+        _emitProgress(
+          TransferProgress(
+            fileId: fileId,
+            fileName: fileName,
+            totalBytes: fileLength,
+            bytesTransferred: bytesTransferred,
+            speedBytesPerSecond: speed,
+            status: TransferStatus.transferring,
+          ),
+        );
 
         return chunk is Uint8List ? chunk : Uint8List.fromList(chunk);
       });
@@ -193,14 +203,16 @@ class TcpTransferEngine {
       await socket.close();
       _isTransferring = false;
 
-      _emitProgress(TransferProgress(
-        fileId: fileId,
-        fileName: fileName,
-        totalBytes: fileLength,
-        bytesTransferred: fileLength,
-        speedBytesPerSecond: 0.0,
-        status: TransferStatus.completed,
-      ));
+      _emitProgress(
+        TransferProgress(
+          fileId: fileId,
+          fileName: fileName,
+          totalBytes: fileLength,
+          bytesTransferred: fileLength,
+          speedBytesPerSecond: 0.0,
+          status: TransferStatus.completed,
+        ),
+      );
 
       return true;
     } catch (e) {
@@ -224,7 +236,7 @@ class TcpTransferEngine {
         // Zero-Trust Authentication: Read 32-byte SHA-256 hash sent by Sender
         final expectedHash = sha256.convert(sessionKey).bytes;
         final receivedHash = await reader.readExactly(32);
-        
+
         bool hashMatch = true;
         for (int i = 0; i < 32; i++) {
           if (expectedHash[i] != receivedHash[i]) {
@@ -233,7 +245,9 @@ class TcpTransferEngine {
           }
         }
         if (!hashMatch) {
-          throw Exception('Zero-Trust Authentication failed: Invalid Session Key Hash (MITM Attack Detected)');
+          throw Exception(
+            'Zero-Trust Authentication failed: Invalid Session Key Hash (MITM Attack Detected)',
+          );
         }
       }
 
@@ -272,13 +286,15 @@ class TcpTransferEngine {
       int bytesReceived = 0;
       final startTime = DateTime.now();
 
-      _emitProgress(TransferProgress(
-        fileId: targetFile.path,
-        fileName: fileName,
-        totalBytes: fileLength,
-        bytesTransferred: 0,
-        status: TransferStatus.transferring,
-      ));
+      _emitProgress(
+        TransferProgress(
+          fileId: targetFile.path,
+          fileName: fileName,
+          totalBytes: fileLength,
+          bytesTransferred: 0,
+          status: TransferStatus.transferring,
+        ),
+      );
 
       // Read incoming chunks (Hardware TLS Decrypted Automatically by SecureServerSocket)
       while (bytesReceived < fileLength) {
@@ -292,17 +308,20 @@ class TcpTransferEngine {
 
         final elapsedSeconds =
             DateTime.now().difference(startTime).inMilliseconds / 1000.0;
-        final speed =
-            elapsedSeconds > 0 ? (bytesReceived / elapsedSeconds) : 0.0;
+        final speed = elapsedSeconds > 0
+            ? (bytesReceived / elapsedSeconds)
+            : 0.0;
 
-        _emitProgress(TransferProgress(
-          fileId: targetFile.path,
-          fileName: fileName,
-          totalBytes: fileLength,
-          bytesTransferred: bytesReceived,
-          speedBytesPerSecond: speed,
-          status: TransferStatus.transferring,
-        ));
+        _emitProgress(
+          TransferProgress(
+            fileId: targetFile.path,
+            fileName: fileName,
+            totalBytes: fileLength,
+            bytesTransferred: bytesReceived,
+            speedBytesPerSecond: speed,
+            status: TransferStatus.transferring,
+          ),
+        );
       }
 
       await sink.flush();
@@ -315,16 +334,20 @@ class TcpTransferEngine {
         await targetFile.delete();
       }
       await tempFile.rename(targetFile.path);
-      debugPrint('[TapShare-RT] [TRANSACTION-COMMIT] Successfully committed file to ${targetFile.path}');
+      debugPrint(
+        '[TapShare-RT] [TRANSACTION-COMMIT] Successfully committed file to ${targetFile.path}',
+      );
 
-      _emitProgress(TransferProgress(
-        fileId: targetFile.path,
-        fileName: fileName,
-        totalBytes: fileLength,
-        bytesTransferred: fileLength,
-        speedBytesPerSecond: 0.0,
-        status: TransferStatus.completed,
-      ));
+      _emitProgress(
+        TransferProgress(
+          fileId: targetFile.path,
+          fileName: fileName,
+          totalBytes: fileLength,
+          bytesTransferred: fileLength,
+          speedBytesPerSecond: 0.0,
+          status: TransferStatus.completed,
+        ),
+      );
     } catch (e) {
       _isTransferring = false;
       // TRANSACTION ROLLBACK: remove partially downloaded temporary file
@@ -334,7 +357,9 @@ class TcpTransferEngine {
           final tempFile = File('${targetDir.path}/$stagingFileName.tmp');
           if (await tempFile.exists()) {
             await tempFile.delete();
-            debugPrint('[TapShare-RT] [TRANSACTION-ROLLBACK] Deleted partial temporary file: ${tempFile.path}');
+            debugPrint(
+              '[TapShare-RT] [TRANSACTION-ROLLBACK] Deleted partial temporary file: ${tempFile.path}',
+            );
           }
         } catch (_) {}
       }
@@ -350,13 +375,15 @@ class TcpTransferEngine {
 
   void _emitError(String message) {
     if (!_progressController.isClosed) {
-      _progressController.add(TransferProgress(
-        fileId: '',
-        fileName: '',
-        totalBytes: 0,
-        status: TransferStatus.failed,
-        error: message,
-      ));
+      _progressController.add(
+        TransferProgress(
+          fileId: '',
+          fileName: '',
+          totalBytes: 0,
+          status: TransferStatus.failed,
+          error: message,
+        ),
+      );
     }
   }
 
@@ -374,7 +401,7 @@ class _TcpStreamReader {
   int _available = 0;
 
   _TcpStreamReader(Stream<Uint8List> stream)
-      : _iterator = StreamIterator(stream);
+    : _iterator = StreamIterator(stream);
 
   Future<Uint8List> readExactly(int count) async {
     while (_available < count) {

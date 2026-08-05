@@ -9,11 +9,13 @@ import '../ble/ble_handshake_service.dart';
 
 /// Manages high-speed WiFi Direct groups and P2P connections for TapShare.
 ///
-/// Uses standard Android APIs (`WifiP2pManager` & `WifiNetworkSpecifier`) 
+/// Uses standard Android APIs (`WifiP2pManager` & `WifiNetworkSpecifier`)
 /// via a custom Native MethodChannel.
 class WifiDirectService {
-  static const MethodChannel _channel = MethodChannel('com.tapshare/wifi_direct');
-  
+  static const MethodChannel _channel = MethodChannel(
+    'com.tapshare/wifi_direct',
+  );
+
   bool _isGroupCreated = false;
   bool get isGroupCreated => _isGroupCreated;
 
@@ -24,8 +26,8 @@ class WifiDirectService {
     try {
       final result = await _channel.invokeMethod<bool>('checkHardwareState');
       return result ?? false;
-    } on PlatformException catch (e) {
-      throw e; // 'WIFI_DISABLED' or 'LOCATION_DISABLED'
+    } on PlatformException {
+      rethrow; // 'WIFI_DISABLED' or 'LOCATION_DISABLED'
     } catch (_) {
       return false;
     }
@@ -44,20 +46,24 @@ class WifiDirectService {
 
     if (Platform.isAndroid) {
       try {
-        debugPrint('[TapShare-RT] [WIFI-GO] Invoking native createGroup (Deterministic)...');
-        final result = await _channel.invokeMapMethod<String, dynamic>('createGroup', {
-          'ssid': ssid,
-          'password': password,
-        });
-        
+        debugPrint(
+          '[TapShare-RT] [WIFI-GO] Invoking native createGroup (Deterministic)...',
+        );
+        final result = await _channel.invokeMapMethod<String, dynamic>(
+          'createGroup',
+          {'ssid': ssid, 'password': password},
+        );
+
         if (result != null) {
           ssid = result['wifiSsid'] as String? ?? ssid;
           password = result['wifiPassword'] as String? ?? password;
           hostIp = result['hostIp'] as String? ?? hostIp;
         }
         _isGroupCreated = true;
-        
-        debugPrint('[TapShare-RT] [WIFI-GO] Group created: SSID=$ssid, IP=$hostIp');
+
+        debugPrint(
+          '[TapShare-RT] [WIFI-GO] Group created: SSID=$ssid, IP=$hostIp',
+        );
       } catch (e) {
         debugPrint('[TapShare-RT] [WIFI-GO] Native Group creation error: $e');
         throw Exception("Failed to start Wi-Fi Direct group: $e");
@@ -82,22 +88,26 @@ class WifiDirectService {
     if (ssid.isEmpty || password.isEmpty) return false;
 
     try {
-      debugPrint('[TapShare-RT] [WIFI-CLIENT] Connecting to network "$ssid" via native WifiNetworkSpecifier...');
-      
+      debugPrint(
+        '[TapShare-RT] [WIFI-CLIENT] Connecting to network "$ssid" via native WifiNetworkSpecifier...',
+      );
+
       final result = await _channel.invokeMethod<bool>('connectToGroup', {
         'ssid': ssid,
         'password': password,
       });
-      
+
       if (result == true) {
-        debugPrint('[TapShare-RT] [WIFI-CLIENT] Connected to WiFi Direct group!');
+        debugPrint(
+          '[TapShare-RT] [WIFI-CLIENT] Connected to WiFi Direct group!',
+        );
         return true;
       }
       return false;
     } catch (e) {
       debugPrint('[TapShare-RT] [WIFI-CLIENT] Native connect failed: $e');
       if (e is PlatformException && e.code == 'WIFI_DISABLED') {
-        throw e; // Rethrow so FileTransferService and Cubit can handle it gracefully
+        rethrow; // Rethrow so FileTransferService and Cubit can handle it gracefully
       }
       return false;
     }
@@ -110,7 +120,7 @@ class WifiDirectService {
       try {
         await _channel.invokeMethod('disconnectFromGroup');
       } catch (_) {}
-      
+
       try {
         await _channel.invokeMethod('removeGroup');
       } catch (_) {}
@@ -139,7 +149,8 @@ class WifiDirectService {
       return 'TS-${hexHash.substring(4, 14)}'; // 3 + 10 = 13 chars
     }
     // Fallback if no session key
-    const chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+    const chars =
+        'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
     final random = Random.secure();
     return List.generate(12, (_) => chars[random.nextInt(chars.length)]).join();
   }

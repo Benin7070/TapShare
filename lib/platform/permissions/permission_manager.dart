@@ -34,13 +34,10 @@ class PermissionManager {
 
       return (allGranted, permanentlyDenied);
     } else if (Platform.isIOS) {
-      final permissions = [
-        Permission.bluetooth,
-        Permission.locationWhenInUse,
-      ];
+      final permissions = [Permission.bluetooth, Permission.locationWhenInUse];
 
       final statuses = await permissions.request();
-      
+
       bool allGranted = true;
       bool permanentlyDenied = false;
 
@@ -52,7 +49,7 @@ class PermissionManager {
           allGranted = false;
         }
       }
-      
+
       return (allGranted, permanentlyDenied);
     }
 

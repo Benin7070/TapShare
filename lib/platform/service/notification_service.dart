@@ -1,48 +1,49 @@
-import 'dart:ui';
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
-
 import '../../core/constants/app_constants.dart';
-import '../../presentation/bloc/transfer_cubit.dart';
-import '../../main.dart'; // To access the global transferCubit
 
 /// Background action handler for when a notification button is tapped while app is in background.
 @pragma('vm:entry-point')
 void notificationTapBackground(NotificationResponse notificationResponse) {
-  _handleNotificationAction(notificationResponse);
-}
-
-void _handleNotificationAction(NotificationResponse response) {
-  final payload = response.payload;
-  final actionId = response.actionId;
-  debugPrint('[TapShare-RT] [NOTIFICATION] Action received: $actionId, payload: $payload');
-  
-  if (actionId == 'ACCEPT') {
-    globalTransferCubit?.acceptIncomingTransfer();
-  } else if (actionId == 'REJECT') {
-    globalTransferCubit?.rejectIncomingTransfer();
-  }
+  NotificationService.handleNotificationAction(notificationResponse);
 }
 
 class NotificationService {
   static final FlutterLocalNotificationsPlugin _flutterLocalNotificationsPlugin = FlutterLocalNotificationsPlugin();
+  
+  // Stream to broadcast notification actions (e.g. 'ACCEPT', 'REJECT')
+  static final StreamController<String> _actionStreamController = StreamController<String>.broadcast();
+  static Stream<String> get actionStream => _actionStreamController.stream;
+
+  static void handleNotificationAction(NotificationResponse response) {
+    final actionId = response.actionId;
+    debugPrint(
+      '[TapShare-RT] [NOTIFICATION] Action received: $actionId',
+    );
+    if (actionId != null) {
+      _actionStreamController.add(actionId);
+    }
+  }
 
   static Future<void> init() async {
-    const AndroidInitializationSettings initializationSettingsAndroid = AndroidInitializationSettings('@drawable/ic_notification');
-    
+    const AndroidInitializationSettings initializationSettingsAndroid =
+        AndroidInitializationSettings('@drawable/ic_notification');
+
     // Request permissions for Android 13+
     _flutterLocalNotificationsPlugin
-        .resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>()
+        .resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin
+        >()
         ?.requestNotificationsPermission();
 
-    const InitializationSettings initializationSettings = InitializationSettings(
-      android: initializationSettingsAndroid,
-    );
+    const InitializationSettings initializationSettings =
+        InitializationSettings(android: initializationSettingsAndroid);
 
     await _flutterLocalNotificationsPlugin.initialize(
       initializationSettings,
       onDidReceiveNotificationResponse: (response) {
-        _handleNotificationAction(response);
+        handleNotificationAction(response);
       },
       onDidReceiveBackgroundNotificationResponse: notificationTapBackground,
     );
@@ -52,26 +53,28 @@ class NotificationService {
     required String senderName,
     required String fileName,
   }) async {
-    const AndroidNotificationDetails androidNotificationDetails = AndroidNotificationDetails(
-      AppConstants.serviceNotificationChannelId + '_high',
-      AppConstants.serviceNotificationChannelName + ' Priority',
-      channelDescription: 'Heads-up notifications for incoming TapShare requests',
-      importance: Importance.max,
-      priority: Priority.high,
-      ticker: 'Incoming file request',
-      actions: [
-        AndroidNotificationAction(
-          'ACCEPT',
-          'Accept',
-          showsUserInterface: true, // Brings app to foreground
-        ),
-        AndroidNotificationAction(
-          'REJECT',
-          'Reject',
-          showsUserInterface: false, // Stays in background
-        ),
-      ],
-    );
+    const AndroidNotificationDetails androidNotificationDetails =
+        AndroidNotificationDetails(
+          '${AppConstants.serviceNotificationChannelId}_high',
+          '${AppConstants.serviceNotificationChannelName} Priority',
+          channelDescription:
+              'Heads-up notifications for incoming TapShare requests',
+          importance: Importance.max,
+          priority: Priority.high,
+          ticker: 'Incoming file request',
+          actions: [
+            AndroidNotificationAction(
+              'ACCEPT',
+              'Accept',
+              showsUserInterface: true, // Brings app to foreground
+            ),
+            AndroidNotificationAction(
+              'REJECT',
+              'Reject',
+              showsUserInterface: false, // Stays in background
+            ),
+          ],
+        );
 
     const NotificationDetails notificationDetails = NotificationDetails(
       android: androidNotificationDetails,
@@ -85,7 +88,7 @@ class NotificationService {
       payload: 'INCOMING_REQUEST',
     );
   }
-  
+
   static Future<void> dismissIncomingTapNotification() async {
     await _flutterLocalNotificationsPlugin.cancel(1001);
   }
@@ -98,19 +101,20 @@ class NotificationService {
   }) async {
     final title = isIncoming ? 'Receiving: $fileName' : 'Sending: $fileName';
 
-    const AndroidNotificationDetails androidPlatformChannelSpecifics = AndroidNotificationDetails(
-      AppConstants.serviceNotificationChannelId + '_transfer',
-      'File Transfers',
-      channelDescription: 'Shows progress of TapShare file transfers',
-      importance: Importance.low,
-      priority: Priority.low,
-      showProgress: true,
-      maxProgress: 100,
-      icon: '@mipmap/ic_launcher',
-      onlyAlertOnce: true,
-      ongoing: true,
-      autoCancel: false,
-    );
+    const AndroidNotificationDetails androidPlatformChannelSpecifics =
+        AndroidNotificationDetails(
+          '${AppConstants.serviceNotificationChannelId}_transfer',
+          'File Transfers',
+          channelDescription: 'Shows progress of TapShare file transfers',
+          importance: Importance.low,
+          priority: Priority.low,
+          showProgress: true,
+          maxProgress: 100,
+          icon: '@mipmap/ic_launcher',
+          onlyAlertOnce: true,
+          ongoing: true,
+          autoCancel: false,
+        );
 
     // Dynamic progress is added to the specifics
     final specificsWithProgress = AndroidNotificationDetails(
@@ -128,7 +132,9 @@ class NotificationService {
       autoCancel: androidPlatformChannelSpecifics.autoCancel,
     );
 
-    final NotificationDetails platformChannelSpecifics = NotificationDetails(android: specificsWithProgress);
+    final NotificationDetails platformChannelSpecifics = NotificationDetails(
+      android: specificsWithProgress,
+    );
 
     await _flutterLocalNotificationsPlugin.show(
       888, // Transfer Notification ID
@@ -139,17 +145,20 @@ class NotificationService {
   }
 
   static Future<void> showTransferComplete({required String fileName}) async {
-    const AndroidNotificationDetails androidPlatformChannelSpecifics = AndroidNotificationDetails(
-      AppConstants.serviceNotificationChannelId + '_transfer',
-      'File Transfers',
-      channelDescription: 'Shows progress of TapShare file transfers',
-      importance: Importance.defaultImportance,
-      priority: Priority.defaultPriority,
-      icon: '@mipmap/ic_launcher',
-      autoCancel: true,
-    );
+    const AndroidNotificationDetails androidPlatformChannelSpecifics =
+        AndroidNotificationDetails(
+          '${AppConstants.serviceNotificationChannelId}_transfer',
+          'File Transfers',
+          channelDescription: 'Shows progress of TapShare file transfers',
+          importance: Importance.defaultImportance,
+          priority: Priority.defaultPriority,
+          icon: '@mipmap/ic_launcher',
+          autoCancel: true,
+        );
 
-    const NotificationDetails platformChannelSpecifics = NotificationDetails(android: androidPlatformChannelSpecifics);
+    const NotificationDetails platformChannelSpecifics = NotificationDetails(
+      android: androidPlatformChannelSpecifics,
+    );
 
     await _flutterLocalNotificationsPlugin.show(
       888,
@@ -159,18 +168,24 @@ class NotificationService {
     );
   }
 
-  static Future<void> showTransferError({required String fileName, required String errorMsg}) async {
-    const AndroidNotificationDetails androidPlatformChannelSpecifics = AndroidNotificationDetails(
-      AppConstants.serviceNotificationChannelId + '_transfer',
-      'File Transfers',
-      channelDescription: 'Shows progress of TapShare file transfers',
-      importance: Importance.high,
-      priority: Priority.high,
-      icon: '@mipmap/ic_launcher',
-      autoCancel: true,
-    );
+  static Future<void> showTransferError({
+    required String fileName,
+    required String errorMsg,
+  }) async {
+    const AndroidNotificationDetails androidPlatformChannelSpecifics =
+        AndroidNotificationDetails(
+          '${AppConstants.serviceNotificationChannelId}_transfer',
+          'File Transfers',
+          channelDescription: 'Shows progress of TapShare file transfers',
+          importance: Importance.high,
+          priority: Priority.high,
+          icon: '@mipmap/ic_launcher',
+          autoCancel: true,
+        );
 
-    const NotificationDetails platformChannelSpecifics = NotificationDetails(android: androidPlatformChannelSpecifics);
+    const NotificationDetails platformChannelSpecifics = NotificationDetails(
+      android: androidPlatformChannelSpecifics,
+    );
 
     await _flutterLocalNotificationsPlugin.show(
       888,

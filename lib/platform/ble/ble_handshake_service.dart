@@ -20,11 +20,11 @@ class HandshakeRequestPayload {
   });
 
   Map<String, dynamic> toJson() => {
-        'senderName': senderName,
-        'fileName': fileName,
-        'fileSize': fileSize,
-        'sessionCode': sessionCode,
-      };
+    'senderName': senderName,
+    'fileName': fileName,
+    'fileSize': fileSize,
+    'sessionCode': sessionCode,
+  };
 
   factory HandshakeRequestPayload.fromJson(Map<String, dynamic> json) {
     return HandshakeRequestPayload(
@@ -53,12 +53,12 @@ class HandshakeResponsePayload {
   });
 
   Map<String, dynamic> toJson() => {
-        'accepted': accepted,
-        'wifiSsid': wifiSsid,
-        'wifiPassword': wifiPassword,
-        'hostIp': hostIp,
-        'port': port,
-      };
+    'accepted': accepted,
+    'wifiSsid': wifiSsid,
+    'wifiPassword': wifiPassword,
+    'hostIp': hostIp,
+    'port': port,
+  };
 
   factory HandshakeResponsePayload.fromJson(Map<String, dynamic> json) {
     return HandshakeResponsePayload(
@@ -82,7 +82,7 @@ class BleHandshakeService {
       StreamController<HandshakeRequestPayload>.broadcast();
 
   BleHandshakeService({EcdhEngine? ecdhEngine})
-      : _ecdhEngine = ecdhEngine ?? EcdhEngine();
+    : _ecdhEngine = ecdhEngine ?? EcdhEngine();
 
   Stream<HandshakeRequestPayload> get incomingRequests =>
       _incomingRequestsController.stream;
@@ -100,11 +100,14 @@ class BleHandshakeService {
   void establishSessionKey(Uint8List peerPublicKeyBytes) {
     if (_keyPair == null) {
       throw StateError(
-          'Call initializeSession() before establishing session key.');
+        'Call initializeSession() before establishing session key.',
+      );
     }
     final peerPubKey = _ecdhEngine.importPublicKey(peerPublicKeyBytes);
-    final sharedSecret =
-        _ecdhEngine.computeSharedSecret(_keyPair!.privateKey, peerPubKey);
+    final sharedSecret = _ecdhEngine.computeSharedSecret(
+      _keyPair!.privateKey,
+      peerPubKey,
+    );
 
     _currentSessionKey = _ecdhEngine.deriveSessionKey(sharedSecret);
   }
@@ -112,17 +115,21 @@ class BleHandshakeService {
   /// Encrypts [requestPayload] using the active session key.
   Uint8List prepareSenderRequest(HandshakeRequestPayload requestPayload) {
     _ensureSessionKey();
-    final plaintext =
-        Uint8List.fromList(utf8.encode(jsonEncode(requestPayload.toJson())));
+    final plaintext = Uint8List.fromList(
+      utf8.encode(jsonEncode(requestPayload.toJson())),
+    );
     return _ecdhEngine.encryptAesGcm(plaintext, _currentSessionKey!);
   }
 
   /// Decrypts an incoming encrypted request using the active session key.
   HandshakeRequestPayload processIncomingRequest(
-      Uint8List encryptedRequestBytes) {
+    Uint8List encryptedRequestBytes,
+  ) {
     _ensureSessionKey();
-    final decryptedBytes =
-        _ecdhEngine.decryptAesGcm(encryptedRequestBytes, _currentSessionKey!);
+    final decryptedBytes = _ecdhEngine.decryptAesGcm(
+      encryptedRequestBytes,
+      _currentSessionKey!,
+    );
     final jsonMap =
         jsonDecode(utf8.decode(decryptedBytes)) as Map<String, dynamic>;
 
@@ -134,8 +141,9 @@ class BleHandshakeService {
   /// Encrypts the [responsePayload] using the active session key.
   Uint8List prepareHandshakeResponse(HandshakeResponsePayload responsePayload) {
     _ensureSessionKey();
-    final plaintext =
-        Uint8List.fromList(utf8.encode(jsonEncode(responsePayload.toJson())));
+    final plaintext = Uint8List.fromList(
+      utf8.encode(jsonEncode(responsePayload.toJson())),
+    );
     return _ecdhEngine.encryptAesGcm(plaintext, _currentSessionKey!);
   }
 
@@ -144,8 +152,10 @@ class BleHandshakeService {
     Uint8List encryptedResponseBytes,
   ) {
     _ensureSessionKey();
-    final decryptedBytes =
-        _ecdhEngine.decryptAesGcm(encryptedResponseBytes, _currentSessionKey!);
+    final decryptedBytes = _ecdhEngine.decryptAesGcm(
+      encryptedResponseBytes,
+      _currentSessionKey!,
+    );
     final jsonMap =
         jsonDecode(utf8.decode(decryptedBytes)) as Map<String, dynamic>;
 
@@ -155,7 +165,8 @@ class BleHandshakeService {
   void _ensureSessionKey() {
     if (_currentSessionKey == null) {
       throw StateError(
-          'No active session key. Call establishSessionKey() first.');
+        'No active session key. Call establishSessionKey() first.',
+      );
     }
   }
 

@@ -33,8 +33,14 @@ class ServiceToggle extends StatelessWidget {
           borderRadius: BorderRadius.circular(32),
           gradient: LinearGradient(
             colors: isRunning
-                ? [activeColor.withValues(alpha: 0.25), activeColor.withValues(alpha: 0.1)]
-                : [inactiveColor.withValues(alpha: 0.2), Colors.white.withValues(alpha: 0.05)],
+                ? [
+                    activeColor.withValues(alpha: 0.25),
+                    activeColor.withValues(alpha: 0.1),
+                  ]
+                : [
+                    inactiveColor.withValues(alpha: 0.2),
+                    Colors.white.withValues(alpha: 0.05),
+                  ],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),

@@ -43,7 +43,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
       appBar: AppBar(
         backgroundColor: Colors.transparent,
         elevation: 0,
-        title: const Text('Settings', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
+        title: const Text(
+          'Settings',
+          style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
+        ),
         leading: IconButton(
           icon: const Icon(Icons.arrow_back, color: Colors.white),
           onPressed: () => Navigator.pop(context),
@@ -56,7 +59,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
           children: [
             const Text(
               'Profile',
-              style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white),
+              style: TextStyle(
+                fontSize: 20,
+                fontWeight: FontWeight.bold,
+                color: Colors.white,
+              ),
             ),
             const SizedBox(height: 8),
             const Text(
@@ -79,13 +86,23 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       height: 56,
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
-                        color: isSelected ? const Color(0xFF00F5D4).withValues(alpha: 0.2) : const Color(0xFF141620),
+                        color: isSelected
+                            ? const Color(0xFF00F5D4).withValues(alpha: 0.2)
+                            : const Color(0xFF141620),
                         border: Border.all(
-                          color: isSelected ? const Color(0xFF00F5D4) : Colors.transparent,
+                          color: isSelected
+                              ? const Color(0xFF00F5D4)
+                              : Colors.transparent,
                           width: 2,
                         ),
                       ),
-                      child: Icon(ProfileService.avatars[index], color: isSelected ? const Color(0xFF00F5D4) : Colors.white54, size: 28),
+                      child: Icon(
+                        ProfileService.avatars[index],
+                        color: isSelected
+                            ? const Color(0xFF00F5D4)
+                            : Colors.white54,
+                        size: 28,
+                      ),
                     ),
                   );
                 }),
@@ -100,7 +117,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 hintStyle: const TextStyle(color: Colors.white38),
                 filled: true,
                 fillColor: const Color(0xFF141620),
-                contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 18),
+                contentPadding: const EdgeInsets.symmetric(
+                  horizontal: 20,
+                  vertical: 18,
+                ),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(16),
                   borderSide: BorderSide.none,
@@ -116,10 +136,15 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF00F5D4),
                   foregroundColor: Colors.black,
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(16),
+                  ),
                 ),
                 onPressed: _saveSettings,
-                child: const Text('Save Changes', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
+                child: const Text(
+                  'Save Changes',
+                  style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+                ),
               ),
             ),
           ],

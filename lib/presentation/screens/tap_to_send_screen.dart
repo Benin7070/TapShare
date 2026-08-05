@@ -56,7 +56,7 @@ class TapToSendScreen extends StatelessWidget {
                 shape: BoxShape.circle,
                 gradient: RadialGradient(
                   colors: [
-                    const Color(0xFF6366F1).withOpacity(0.25),
+                    const Color(0xFF6366F1).withValues(alpha: 0.25),
                     Colors.transparent,
                   ],
                 ),
@@ -69,14 +69,21 @@ class TapToSendScreen extends StatelessWidget {
               children: [
                 // Top bar with close button
                 Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 8.0),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16.0,
+                    vertical: 8.0,
+                  ),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       IconButton(
                         key: const Key('cancel_button'),
-                        icon: const Icon(Icons.close_rounded, color: Colors.white70),
-                        onPressed: onCancel ?? () => Navigator.of(context).pop(),
+                        icon: const Icon(
+                          Icons.close_rounded,
+                          color: Colors.white70,
+                        ),
+                        onPressed:
+                            onCancel ?? () => Navigator.of(context).pop(),
                       ),
                       const Text(
                         'READY TO SEND',
@@ -104,10 +111,10 @@ class TapToSendScreen extends StatelessWidget {
                       child: Container(
                         padding: const EdgeInsets.all(20),
                         decoration: BoxDecoration(
-                          color: Colors.white.withOpacity(0.07),
+                          color: Colors.white.withValues(alpha: 0.07),
                           borderRadius: BorderRadius.circular(20),
                           border: Border.all(
-                            color: Colors.white.withOpacity(0.15),
+                            color: Colors.white.withValues(alpha: 0.15),
                             width: 1,
                           ),
                         ),
@@ -118,7 +125,10 @@ class TapToSendScreen extends StatelessWidget {
                               height: 56,
                               decoration: BoxDecoration(
                                 gradient: const LinearGradient(
-                                  colors: [Color(0xFF6366F1), Color(0xFF8B5CF6)],
+                                  colors: [
+                                    Color(0xFF6366F1),
+                                    Color(0xFF8B5CF6),
+                                  ],
                                   begin: Alignment.topLeft,
                                   end: Alignment.bottomRight,
                                 ),
@@ -154,8 +164,12 @@ class TapToSendScreen extends StatelessWidget {
                                           vertical: 3,
                                         ),
                                         decoration: BoxDecoration(
-                                          color: const Color(0xFF6366F1).withOpacity(0.2),
-                                          borderRadius: BorderRadius.circular(8),
+                                          color: const Color(
+                                            0xFF6366F1,
+                                          ).withValues(alpha: 0.2),
+                                          borderRadius: BorderRadius.circular(
+                                            8,
+                                          ),
                                         ),
                                         child: Text(
                                           _formatSize(file.size),
@@ -171,7 +185,9 @@ class TapToSendScreen extends StatelessWidget {
                                         Text(
                                           file.mimeType!,
                                           style: TextStyle(
-                                            color: Colors.white.withOpacity(0.5),
+                                            color: Colors.white.withValues(
+                                              alpha: 0.5,
+                                            ),
                                             fontSize: 12,
                                           ),
                                         ),
@@ -190,10 +206,7 @@ class TapToSendScreen extends StatelessWidget {
                 const Spacer(),
 
                 // Animated radar pulse prompt
-                const PulseIndicator(
-                  isRunning: true,
-                  size: 200,
-                ),
+                const PulseIndicator(isRunning: true, size: 200),
 
                 const SizedBox(height: 24),
 
@@ -211,7 +224,7 @@ class TapToSendScreen extends StatelessWidget {
                 Text(
                   'Secure 5GHz WiFi Direct • AES-256-GCM Encryption',
                   style: TextStyle(
-                    color: Colors.white.withOpacity(0.5),
+                    color: Colors.white.withValues(alpha: 0.5),
                     fontSize: 13,
                   ),
                 ),
@@ -241,7 +254,9 @@ class TapToSendScreen extends StatelessWidget {
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(12),
                           side: BorderSide(
-                            color: const Color(0xFF818CF8).withOpacity(0.3),
+                            color: const Color(
+                              0xFF818CF8,
+                            ).withValues(alpha: 0.3),
                           ),
                         ),
                       ),

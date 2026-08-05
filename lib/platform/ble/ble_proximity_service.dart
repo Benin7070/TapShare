@@ -24,7 +24,7 @@ class BleProximityService {
   final Map<String, DateTime> _lastLogTime = {};
 
   BleProximityService({RssiFilter? rssiFilter})
-      : _rssiFilter = rssiFilter ?? RssiFilter();
+    : _rssiFilter = rssiFilter ?? RssiFilter();
 
   /// Stream of discovered nearby TapShare devices with smoothed RSSI.
   Stream<NearbyDevice> get discoveredDevices =>
@@ -49,9 +49,11 @@ class BleProximityService {
       const channel = MethodChannel('com.tapshare/intent');
       await channel.invokeMethod('startBleAdvertising', {
         'uuid': BleUuids.serviceUuid,
-        if (manufacturerData != null) 'manufacturerData': manufacturerData,
+        'manufacturerData': ?manufacturerData,
       });
-      debugPrint('[TapShare-RT] [BLE] Started native BLE advertising (with data: ${manufacturerData != null})');
+      debugPrint(
+        '[TapShare-RT] [BLE] Started native BLE advertising (with data: ${manufacturerData != null})',
+      );
     } catch (e) {
       debugPrint('[TapShare-RT] [BLE] Failed to start native advertising: $e');
     }
@@ -70,7 +72,9 @@ class BleProximityService {
         continuousUpdates: true,
         continuousDivisor: 1,
       );
-      debugPrint('[TapShare-RT] [BLE] Started scanning for TapShare devices...');
+      debugPrint(
+        '[TapShare-RT] [BLE] Started scanning for TapShare devices...',
+      );
     }
   }
 
@@ -83,7 +87,7 @@ class BleProximityService {
     try {
       await FlutterBluePlus.stopScan();
     } catch (_) {}
-    
+
     try {
       const channel = MethodChannel('com.tapshare/intent');
       await channel.invokeMethod('stopBleAdvertising');
@@ -91,7 +95,7 @@ class BleProximityService {
     } catch (e) {
       debugPrint('[TapShare-RT] [BLE] Failed to stop native advertising: $e');
     }
-    
+
     _rssiFilter.resetAll();
     _lastLogTime.clear();
   }
@@ -103,26 +107,30 @@ class BleProximityService {
     if (!_isScanning) return;
     for (final result in results) {
       if (!_isScanning) break;
-      
+
       final deviceId = result.device.remoteId.str;
-      
+
       // Ignore cached scan results that haven't updated
       if (_lastSeenScan[deviceId] == result.timeStamp) continue;
       _lastSeenScan[deviceId] = result.timeStamp;
-      
+
       final rawRssi = result.rssi;
       var deviceName = result.advertisementData.advName.isNotEmpty
           ? result.advertisementData.advName
           : (result.device.platformName.isNotEmpty
-              ? result.device.platformName
-              : 'TapShare Device');
+                ? result.device.platformName
+                : 'TapShare Device');
 
-      final smoothedRssi =
-          _rssiFilter.updateAndGetSmoothedRssi(deviceId, rawRssi);
+      final smoothedRssi = _rssiFilter.updateAndGetSmoothedRssi(
+        deviceId,
+        rawRssi,
+      );
 
       Uint8List? mfgData;
       if (result.advertisementData.manufacturerData.containsKey(0xFFFF)) {
-        mfgData = Uint8List.fromList(result.advertisementData.manufacturerData[0xFFFF]!);
+        mfgData = Uint8List.fromList(
+          result.advertisementData.manufacturerData[0xFFFF]!,
+        );
         if (mfgData.isNotEmpty) {
           try {
             if (mfgData[0] == 0x01) {
@@ -130,14 +138,20 @@ class BleProximityService {
               final userLen = mfgData[5];
               if (userLen > 0 && 6 + userLen <= mfgData.length) {
                 final userBytes = mfgData.sublist(6, 6 + userLen);
-                final decodedName = utf8.decode(userBytes, allowMalformed: true);
+                final decodedName = utf8.decode(
+                  userBytes,
+                  allowMalformed: true,
+                );
                 if (decodedName.isNotEmpty) deviceName = decodedName;
               }
             } else if (mfgData[0] == 0x02) {
               // Type 0x02: Idle Receiver Username
               if (mfgData.length > 1) {
                 final userBytes = mfgData.sublist(1);
-                final decodedName = utf8.decode(userBytes, allowMalformed: true);
+                final decodedName = utf8.decode(
+                  userBytes,
+                  allowMalformed: true,
+                );
                 if (decodedName.isNotEmpty) deviceName = decodedName;
               }
             }
@@ -162,17 +176,26 @@ class BleProximityService {
       final lastLog = _lastLogTime[deviceId];
       if (lastLog == null ||
           now.difference(lastLog).inMilliseconds >= 1500 ||
-          smoothedRssi >= -50) {
+          smoothedRssi >= -40) {
         _lastLogTime[deviceId] = now;
         final distanceZone = _estimateDistance(smoothedRssi);
         debugPrint(
-            '[TapShare-RT] [BLE-DISCOVERY] Peer "$deviceName" ($deviceId) | Raw: $rawRssi dBm | Smoothed: $smoothedRssi dBm | $distanceZone');
+          '[TapShare-RT] [BLE-DISCOVERY] Peer "$deviceName" ($deviceId) | Raw: $rawRssi dBm | Smoothed: $smoothedRssi dBm | $distanceZone',
+        );
       }
 
       // Check if physical touch threshold (-40 dBm) is reached
       if (_rssiFilter.isPhysicalTapDetected(deviceId, smoothedRssi)) {
         debugPrint(
-            '[TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold (-40 dBm) crossed for "$deviceName" ($smoothedRssi dBm)! Triggering handshake...');
+          '[TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold crossed for "$deviceName" ($smoothedRssi dBm)! Triggering handshake...',
+        );
+        _triggerTapEvent(peer);
+      } else if (mfgData != null && mfgData.isNotEmpty && (mfgData[0] == 0x03 || mfgData[0] == 0x04)) {
+        // If the peer is already broadcasting an ACK, they definitively felt our tap!
+        // This solves asymmetric BLE TX power issues when the receiver is in the background.
+        debugPrint(
+          '[TapShare-RT] [TAP-THRESHOLD] 💡 Peer "$deviceName" already broadcasting ACK! Bypassing physical threshold...',
+        );
         _triggerTapEvent(peer);
       }
     }
@@ -180,8 +203,8 @@ class BleProximityService {
 
   String _estimateDistance(double rssi) {
     if (rssi >= -40) return '🔥 TOUCHING (< 5 cm) — READY TO TAP!';
-    if (rssi >= -55) return '🟢 VERY CLOSE (~10-30 cm)';
-    if (rssi >= -70) return '🟡 NEAR (~1-2 meters)';
+    if (rssi >= -60) return '🟢 VERY CLOSE (~10-30 cm)';
+    if (rssi >= -75) return '🟡 NEAR (~1-2 meters)';
     return '🔴 FAR (> 3 meters)';
   }
 
@@ -192,11 +215,9 @@ class BleProximityService {
 
   Future<void> _triggerTapEvent(NearbyDevice peer) async {
     debugPrint(
-        '[TapShare-RT] [TAP-EVENT] Firing tap event for "${peer.deviceName}" (RSSI: ${peer.smoothedRssi} dBm)');
-    final event = TapEvent(
-      device: peer,
-      timestamp: DateTime.now(),
+      '[TapShare-RT] [TAP-EVENT] Firing tap event for "${peer.deviceName}" (RSSI: ${peer.smoothedRssi} dBm)',
     );
+    final event = TapEvent(device: peer, timestamp: DateTime.now());
     _tapEventController.add(event);
   }
 
@@ -227,7 +248,7 @@ class BleProximityService {
     final buffer = Uint8List(1);
     buffer[0] = 0x03;
     await startDiscovery(manufacturerData: buffer);
-    await Future.delayed(const Duration(seconds: 4));
+    await Future.delayed(const Duration(milliseconds: 1500));
     await stopDiscovery(); // Clean up before transfer
   }
 
@@ -242,26 +263,37 @@ class BleProximityService {
   }
 
   /// Waits for an ACK (0x03 Accept or 0x04 Reject) from the expected device.
-  Future<bool> waitForAck(String expectedDeviceId, {Duration timeout = const Duration(seconds: 120)}) async {
+  Future<bool> waitForAck(
+    String expectedDeviceId, {
+    Duration timeout = const Duration(seconds: 120),
+  }) async {
     debugPrint('[TapShare-RT] [BLE] Waiting for ACK from $expectedDeviceId...');
-    
+
     if (!_isScanning) {
       await startDiscovery();
     }
-    
+
     try {
-      final ackEvent = await discoveredDevices.firstWhere((device) {
-        if (device.manufacturerData == null || device.manufacturerData!.isEmpty) return false;
-        final type = device.manufacturerData![0];
-        return type == 0x03 || type == 0x04;
-      }).timeout(timeout);
-      
+      final ackEvent = await discoveredDevices
+          .firstWhere((device) {
+            if (device.manufacturerData == null ||
+                device.manufacturerData!.isEmpty)
+              return false;
+            final type = device.manufacturerData![0];
+            return type == 0x03 || type == 0x04;
+          })
+          .timeout(timeout);
+
       final type = ackEvent.manufacturerData![0];
       if (type == 0x03) {
-        debugPrint('[TapShare-RT] [BLE] Received ACCEPT ACK (0x03) from ${ackEvent.deviceId} (previously expected $expectedDeviceId)');
+        debugPrint(
+          '[TapShare-RT] [BLE] Received ACCEPT ACK (0x03) from ${ackEvent.deviceId} (previously expected $expectedDeviceId)',
+        );
         return true;
       } else {
-        debugPrint('[TapShare-RT] [BLE] Received REJECT ACK (0x04) from ${ackEvent.deviceId} (previously expected $expectedDeviceId)');
+        debugPrint(
+          '[TapShare-RT] [BLE] Received REJECT ACK (0x04) from ${ackEvent.deviceId} (previously expected $expectedDeviceId)',
+        );
         return false;
       }
     } catch (e) {

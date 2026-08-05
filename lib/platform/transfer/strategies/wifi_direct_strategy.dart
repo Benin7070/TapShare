@@ -1,22 +1,21 @@
 import 'dart:io';
-import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import '../../../domain/entities/shared_file.dart';
 import '../../ble/ble_handshake_service.dart';
 import '../../wifi/wifi_direct_service.dart';
-import '../tcp_transfer_engine.dart';
+import '../transfer_engine_factory.dart';
 import 'transfer_strategy.dart';
 
 class WifiDirectStrategy implements TransferStrategy {
-  final TcpTransferEngine _tcpEngine;
+  final TransferEngine _transferEngine;
   final WifiDirectService _wifiDirectService;
 
   WifiDirectStrategy({
-    required TcpTransferEngine tcpEngine,
+    required TransferEngine transferEngine,
     required WifiDirectService wifiDirectService,
-  })  : _tcpEngine = tcpEngine,
+  })  : _transferEngine = transferEngine,
         _wifiDirectService = wifiDirectService;
 
   @override
@@ -29,11 +28,18 @@ class WifiDirectStrategy implements TransferStrategy {
       await _wifiDirectService.checkHardwareState();
       return true;
     } on PlatformException catch (e) {
-      debugPrint('[TapShare-RT] [WI-FI DIRECT] Hardware check failed: ${e.code}');
-      // Return false instead of throwing so the strategy pipeline fails gracefully
+      debugPrint(
+        '[TapShare-RT] [WI-FI DIRECT] Hardware check failed: ${e.code}',
+      );
+      // Rethrow WIFI_DISABLED/LOCATION_DISABLED so the cubit can prompt the user
+      if (e.code == 'WIFI_DISABLED' || e.code == 'LOCATION_DISABLED') {
+        rethrow;
+      }
       return false;
     } catch (e) {
-      debugPrint('[TapShare-RT] [WI-FI DIRECT] Unknown Hardware check error: $e');
+      debugPrint(
+        '[TapShare-RT] [WI-FI DIRECT] Unknown Hardware check error: $e',
+      );
       return false;
     }
   }
@@ -45,14 +51,26 @@ class WifiDirectStrategy implements TransferStrategy {
     Uint8List? sessionKey,
   }) async {
     debugPrint('[TapShare-RT] [WI-FI DIRECT] Creating Wi-Fi Direct GO...');
-    
+
     final hostInfo = await _wifiDirectService.createHostNetwork(
       sessionKey: sessionKey,
       prefer5GHz: true,
       port: port,
     );
-    
-    debugPrint('[TapShare-RT] [WI-FI DIRECT] GO ready: ${hostInfo.wifiSsid} @ ${hostInfo.hostIp}:${hostInfo.port}');
+
+    debugPrint(
+      '[TapShare-RT] [WI-FI DIRECT] GO ready: ${hostInfo.wifiSsid} @ ${hostInfo.hostIp}:${hostInfo.port}',
+    );
+
+    // Start TCP/QUIC server on the receiver side
+    final boundPort = await _transferEngine.startServer(
+      port: port,
+      saveDirectory: saveDirectory,
+      sessionKey: sessionKey,
+    );
+    debugPrint(
+      '[TapShare-RT] [WI-FI DIRECT] Server started on port $boundPort.',
+    );
 
     return HandshakeResponsePayload(
       accepted: true,
@@ -72,7 +90,9 @@ class WifiDirectStrategy implements TransferStrategy {
     bool connected = false;
 
     for (int p2pAttempt = 1; p2pAttempt <= 3; p2pAttempt++) {
-      debugPrint('[TapShare-RT] [WI-FI DIRECT] Connecting to GO (Attempt $p2pAttempt/3)...');
+      debugPrint(
+        '[TapShare-RT] [WI-FI DIRECT] Connecting to GO (Attempt $p2pAttempt/3)...',
+      );
       try {
         connected = await _wifiDirectService.connectToHostNetwork(
           peerNetwork.wifiSsid,
@@ -80,23 +100,27 @@ class WifiDirectStrategy implements TransferStrategy {
         );
       } on PlatformException catch (e) {
         if (e.code == 'WIFI_DISABLED') {
-          throw e; // Bubble up
+          rethrow; // Bubble up
         }
       }
       if (connected) break;
-      debugPrint('[TapShare-RT] [WI-FI DIRECT] P2P Attempt $p2pAttempt failed, retrying in 3 seconds...');
+      debugPrint(
+        '[TapShare-RT] [WI-FI DIRECT] P2P Attempt $p2pAttempt failed, retrying in 3 seconds...',
+      );
       await Future.delayed(const Duration(seconds: 3));
     }
 
     if (!connected) {
-      debugPrint('[TapShare-RT] [WI-FI DIRECT] Failed to connect to GO after retries');
+      debugPrint(
+        '[TapShare-RT] [WI-FI DIRECT] Failed to connect to GO after retries',
+      );
       return false;
     }
-    
-    debugPrint('[TapShare-RT] [WI-FI DIRECT] Network ready! Starting TCP transfer...');
+
+    debugPrint('[TapShare-RT] [WI-FI DIRECT] Network ready! Starting transfer...');
     await Future.delayed(const Duration(seconds: 2));
 
-    final success = await _tcpEngine.sendFile(
+    final success = await _transferEngine.sendFile(
       hostIp: peerNetwork.hostIp,
       port: peerNetwork.port,
       file: file,

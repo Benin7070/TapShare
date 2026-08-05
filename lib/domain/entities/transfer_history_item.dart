@@ -95,15 +95,15 @@ class TransferHistoryItem extends Equatable {
 
   @override
   List<Object?> get props => [
-        id,
-        fileName,
-        fileSizeBytes,
-        peerName,
-        timestamp,
-        isIncoming,
-        isSuccess,
-        filePath,
-        maxSpeedMBps,
-        avgSpeedMBps,
-      ];
+    id,
+    fileName,
+    fileSizeBytes,
+    peerName,
+    timestamp,
+    isIncoming,
+    isSuccess,
+    filePath,
+    maxSpeedMBps,
+    avgSpeedMBps,
+  ];
 }

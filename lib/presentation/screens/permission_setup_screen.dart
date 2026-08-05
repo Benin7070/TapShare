@@ -13,7 +13,8 @@ class _PermissionSetupScreenState extends State<PermissionSetupScreen> {
   bool _isPermanentlyDenied = false;
 
   Future<void> _requestPermissions() async {
-    final (granted, permanentlyDenied) = await PermissionManager.requestAllPermissions();
+    final (granted, permanentlyDenied) =
+        await PermissionManager.requestAllPermissions();
 
     if (granted) {
       if (mounted) {
@@ -67,19 +68,31 @@ class _PermissionSetupScreenState extends State<PermissionSetupScreen> {
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 32),
-              _buildFeatureItem(Icons.bluetooth, 'Bluetooth & Location', 'To discover nearby devices instantly when you tap them.'),
+              _buildFeatureItem(
+                Icons.bluetooth,
+                'Bluetooth & Location',
+                'To discover nearby devices instantly when you tap them.',
+              ),
               const SizedBox(height: 16),
-              _buildFeatureItem(Icons.wifi, 'Nearby Devices', 'To establish high-speed direct transfers via Wi-Fi.'),
+              _buildFeatureItem(
+                Icons.wifi,
+                'Nearby Devices',
+                'To establish high-speed direct transfers via Wi-Fi.',
+              ),
               const SizedBox(height: 16),
-              _buildFeatureItem(Icons.notifications, 'Notifications', 'To keep the service alive in the background.'),
-              
+              _buildFeatureItem(
+                Icons.notifications,
+                'Notifications',
+                'To keep the service alive in the background.',
+              ),
+
               const Spacer(),
-              
+
               if (_isPermanentlyDenied)
                 Container(
                   padding: const EdgeInsets.all(16),
                   decoration: BoxDecoration(
-                    color: Colors.redAccent.withOpacity(0.1),
+                    color: Colors.redAccent.withValues(alpha: 0.1),
                     borderRadius: BorderRadius.circular(12),
                     border: Border.all(color: Colors.redAccent),
                   ),
@@ -87,7 +100,10 @@ class _PermissionSetupScreenState extends State<PermissionSetupScreen> {
                     children: [
                       Text(
                         'Permissions Denied',
-                        style: TextStyle(color: Colors.redAccent, fontWeight: FontWeight.bold),
+                        style: TextStyle(
+                          color: Colors.redAccent,
+                          fontWeight: FontWeight.bold,
+                        ),
                       ),
                       SizedBox(height: 8),
                       Text(
@@ -98,26 +114,39 @@ class _PermissionSetupScreenState extends State<PermissionSetupScreen> {
                     ],
                   ),
                 ),
-              
+
               const SizedBox(height: 16),
-              
+
               ElevatedButton(
-                onPressed: _isPermanentlyDenied ? _openSettings : _requestPermissions,
+                onPressed: _isPermanentlyDenied
+                    ? _openSettings
+                    : _requestPermissions,
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: _isPermanentlyDenied ? Colors.orange : Colors.blueAccent,
+                  backgroundColor: _isPermanentlyDenied
+                      ? Colors.orange
+                      : Colors.blueAccent,
                   padding: const EdgeInsets.symmetric(vertical: 16),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(12),
+                  ),
                 ),
                 child: Text(
                   _isPermanentlyDenied ? 'Open Settings' : 'Grant Permissions',
-                  style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold, color: Colors.white),
+                  style: const TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.white,
+                  ),
                 ),
               ),
               if (_isPermanentlyDenied)
                 TextButton(
                   onPressed: _requestPermissions,
-                  child: const Text('I have enabled them, continue', style: TextStyle(color: Colors.blueAccent)),
-                )
+                  child: const Text(
+                    'I have enabled them, continue',
+                    style: TextStyle(color: Colors.blueAccent),
+                  ),
+                ),
             ],
           ),
         ),
@@ -131,7 +160,7 @@ class _PermissionSetupScreenState extends State<PermissionSetupScreen> {
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
-            color: Colors.white.withOpacity(0.1),
+            color: Colors.white.withValues(alpha: 0.1),
             borderRadius: BorderRadius.circular(12),
           ),
           child: Icon(icon, color: Colors.white),
@@ -141,9 +170,18 @@ class _PermissionSetupScreenState extends State<PermissionSetupScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(title, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
+              Text(
+                title,
+                style: const TextStyle(
+                  color: Colors.white,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
               const SizedBox(height: 4),
-              Text(desc, style: const TextStyle(color: Colors.white70, fontSize: 13)),
+              Text(
+                desc,
+                style: const TextStyle(color: Colors.white70, fontSize: 13),
+              ),
             ],
           ),
         ),

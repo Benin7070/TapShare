@@ -37,12 +37,13 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     await ProfileService.setUsername(_usernameController.text.trim());
     await ProfileService.setAvatarId(_selectedAvatar);
     await ProfileService.completeOnboarding();
-    
+
     if (mounted) {
       final hasPerms = await PermissionManager.arePermissionsGranted();
       Navigator.of(context).pushReplacement(
         MaterialPageRoute(
-          builder: (_) => hasPerms ? const HomeScreen() : const PermissionSetupScreen(),
+          builder: (_) =>
+              hasPerms ? const HomeScreen() : const PermissionSetupScreen(),
         ),
       );
     }
@@ -52,7 +53,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFF0A0B10),
-      resizeToAvoidBottomInset: false, // Prevents overflow when keyboard pops up
+      resizeToAvoidBottomInset:
+          false, // Prevents overflow when keyboard pops up
       body: PageView(
         controller: _pageController,
         physics: const NeverScrollableScrollPhysics(),
@@ -81,22 +83,37 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 color: const Color(0xFF00F5D4).withValues(alpha: 0.1),
-                border: Border.all(color: const Color(0xFF00F5D4).withValues(alpha: 0.3), width: 2),
+                border: Border.all(
+                  color: const Color(0xFF00F5D4).withValues(alpha: 0.3),
+                  width: 2,
+                ),
               ),
               child: const Center(
-                child: Icon(Icons.tap_and_play, size: 60, color: Color(0xFF00F5D4)),
+                child: Icon(
+                  Icons.tap_and_play,
+                  size: 60,
+                  color: Color(0xFF00F5D4),
+                ),
               ),
             ),
             const SizedBox(height: 48),
             const Text(
               'What is TapShare?',
-              style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold, color: Colors.white),
+              style: TextStyle(
+                fontSize: 32,
+                fontWeight: FontWeight.bold,
+                color: Colors.white,
+              ),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 16),
             const Text(
               'The fastest and most magical way to share files across devices. Just tap and share. Instantly.',
-              style: TextStyle(fontSize: 16, color: Colors.white70, height: 1.5),
+              style: TextStyle(
+                fontSize: 16,
+                color: Colors.white70,
+                height: 1.5,
+              ),
               textAlign: TextAlign.center,
             ),
             const Spacer(),
@@ -107,10 +124,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF00F5D4),
                   foregroundColor: Colors.black,
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(16),
+                  ),
                 ),
                 onPressed: _nextPage,
-                child: const Text('Get Started', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
+                child: const Text(
+                  'Get Started',
+                  style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+                ),
               ),
             ),
             const SizedBox(height: 16),
@@ -130,13 +152,18 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             const SizedBox(height: 40),
             const Text(
               'Why TapShare?',
-              style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold, color: Colors.white),
+              style: TextStyle(
+                fontSize: 32,
+                fontWeight: FontWeight.bold,
+                color: Colors.white,
+              ),
             ),
             const SizedBox(height: 48),
             _buildBenefitRow(
               icon: Icons.shield_rounded,
               title: '100% Local & Offline',
-              description: 'Does not connect or transfer data to any servers in the world.',
+              description:
+                  'Does not connect or transfer data to any servers in the world.',
               color: const Color(0xFF00F5D4),
             ),
             const SizedBox(height: 32),
@@ -161,10 +188,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF00F5D4),
                   foregroundColor: Colors.black,
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(16),
+                  ),
                 ),
                 onPressed: _nextPage,
-                child: const Text('Next', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
+                child: const Text(
+                  'Next',
+                  style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+                ),
               ),
             ),
             const SizedBox(height: 16),
@@ -174,7 +206,12 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     );
   }
 
-  Widget _buildBenefitRow({required IconData icon, required String title, required String description, required Color color}) {
+  Widget _buildBenefitRow({
+    required IconData icon,
+    required String title,
+    required String description,
+    required Color color,
+  }) {
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -191,9 +228,23 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(title, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: Colors.white)),
+              Text(
+                title,
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.white,
+                ),
+              ),
               const SizedBox(height: 6),
-              Text(description, style: const TextStyle(fontSize: 15, color: Colors.white70, height: 1.4)),
+              Text(
+                description,
+                style: const TextStyle(
+                  fontSize: 15,
+                  color: Colors.white70,
+                  height: 1.4,
+                ),
+              ),
             ],
           ),
         ),
@@ -211,12 +262,20 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             const SizedBox(height: 20),
             const Text(
               'Set up Profile',
-              style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold, color: Colors.white),
+              style: TextStyle(
+                fontSize: 32,
+                fontWeight: FontWeight.bold,
+                color: Colors.white,
+              ),
             ),
             const SizedBox(height: 12),
             const Text(
               'Choose an avatar and enter your display name so others know who they are connecting with.',
-              style: TextStyle(fontSize: 16, color: Colors.white70, height: 1.5),
+              style: TextStyle(
+                fontSize: 16,
+                color: Colors.white70,
+                height: 1.5,
+              ),
             ),
             const SizedBox(height: 40),
             Center(
@@ -234,13 +293,23 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                       height: 64,
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
-                        color: isSelected ? const Color(0xFF00F5D4).withValues(alpha: 0.2) : const Color(0xFF141620),
+                        color: isSelected
+                            ? const Color(0xFF00F5D4).withValues(alpha: 0.2)
+                            : const Color(0xFF141620),
                         border: Border.all(
-                          color: isSelected ? const Color(0xFF00F5D4) : Colors.transparent,
+                          color: isSelected
+                              ? const Color(0xFF00F5D4)
+                              : Colors.transparent,
                           width: 2,
                         ),
                       ),
-                      child: Icon(ProfileService.avatars[index], color: isSelected ? const Color(0xFF00F5D4) : Colors.white54, size: 32),
+                      child: Icon(
+                        ProfileService.avatars[index],
+                        color: isSelected
+                            ? const Color(0xFF00F5D4)
+                            : Colors.white54,
+                        size: 32,
+                      ),
                     ),
                   );
                 }),
@@ -256,7 +325,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 hintStyle: const TextStyle(color: Colors.white38),
                 filled: true,
                 fillColor: const Color(0xFF141620),
-                contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 20),
+                contentPadding: const EdgeInsets.symmetric(
+                  horizontal: 20,
+                  vertical: 20,
+                ),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(16),
                   borderSide: BorderSide.none,
@@ -272,8 +344,12 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF00F5D4),
                   foregroundColor: Colors.black,
-                  disabledBackgroundColor: const Color(0xFF00F5D4).withValues(alpha: 0.3),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+                  disabledBackgroundColor: const Color(
+                    0xFF00F5D4,
+                  ).withValues(alpha: 0.3),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(16),
+                  ),
                 ),
                 onPressed: _usernameController.text.trim().isNotEmpty
                     ? () {
@@ -281,7 +357,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         _startSimulatedLoading();
                       }
                     : null,
-                child: const Text('Save & Continue', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
+                child: const Text(
+                  'Save & Continue',
+                  style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+                ),
               ),
             ),
             const SizedBox(height: 16),
@@ -316,7 +395,11 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           const SizedBox(height: 32),
           const Text(
             'Getting things ready...',
-            style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600, color: Colors.white),
+            style: TextStyle(
+              fontSize: 20,
+              fontWeight: FontWeight.w600,
+              color: Colors.white,
+            ),
           ),
         ],
       ),

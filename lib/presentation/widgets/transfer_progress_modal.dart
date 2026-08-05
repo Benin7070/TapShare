@@ -75,11 +75,11 @@ class TransferProgressModal extends StatelessWidget {
         child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 28),
           decoration: BoxDecoration(
-            color: const Color(0xFF1E293B).withOpacity(0.85),
+            color: const Color(0xFF1E293B).withValues(alpha: 0.85),
             borderRadius: const BorderRadius.vertical(top: Radius.circular(28)),
             border: Border(
               top: BorderSide(
-                color: Colors.white.withOpacity(0.15),
+                color: Colors.white.withValues(alpha: 0.15),
                 width: 1.5,
               ),
             ),
@@ -92,7 +92,7 @@ class TransferProgressModal extends StatelessWidget {
                 width: 40,
                 height: 4,
                 decoration: BoxDecoration(
-                  color: Colors.white.withOpacity(0.2),
+                  color: Colors.white.withValues(alpha: 0.2),
                   borderRadius: BorderRadius.circular(2),
                 ),
               ),
@@ -109,7 +109,7 @@ class TransferProgressModal extends StatelessWidget {
                         Text(
                           state.isReceiver ? 'RECEIVING FILE' : 'SENDING FILE',
                           style: TextStyle(
-                            color: Colors.white.withOpacity(0.5),
+                            color: Colors.white.withValues(alpha: 0.5),
                             fontSize: 12,
                             fontWeight: FontWeight.w600,
                             letterSpacing: 1.2,
@@ -130,11 +130,16 @@ class TransferProgressModal extends StatelessWidget {
                     ),
                   ),
                   Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 12,
+                      vertical: 6,
+                    ),
                     decoration: BoxDecoration(
-                      color: statusColor.withOpacity(0.15),
+                      color: statusColor.withValues(alpha: 0.15),
                       borderRadius: BorderRadius.circular(20),
-                      border: Border.all(color: statusColor.withOpacity(0.4)),
+                      border: Border.all(
+                        color: statusColor.withValues(alpha: 0.4),
+                      ),
                     ),
                     child: Text(
                       _getStatusText(),
@@ -184,7 +189,7 @@ class TransferProgressModal extends StatelessWidget {
                 child: LinearProgressIndicator(
                   value: percentage,
                   minHeight: 10,
-                  backgroundColor: Colors.white.withOpacity(0.1),
+                  backgroundColor: Colors.white.withValues(alpha: 0.1),
                   valueColor: AlwaysStoppedAnimation<Color>(statusColor),
                 ),
               ),
@@ -198,14 +203,14 @@ class TransferProgressModal extends StatelessWidget {
                   Text(
                     '$transferredText / $totalText',
                     style: TextStyle(
-                      color: Colors.white.withOpacity(0.6),
+                      color: Colors.white.withValues(alpha: 0.6),
                       fontSize: 13,
                     ),
                   ),
                   Text(
                     state.activeFile?.name ?? 'File',
                     style: TextStyle(
-                      color: Colors.white.withOpacity(0.6),
+                      color: Colors.white.withValues(alpha: 0.6),
                       fontSize: 13,
                       fontWeight: FontWeight.w500,
                     ),
@@ -218,7 +223,8 @@ class TransferProgressModal extends StatelessWidget {
               // Action Buttons
               SizedBox(
                 width: double.infinity,
-                child: state.status == TransferStateStatus.completed ||
+                child:
+                    state.status == TransferStateStatus.completed ||
                         state.status == TransferStateStatus.error
                     ? ElevatedButton(
                         key: const Key('modal_done_button'),
@@ -248,7 +254,9 @@ class TransferProgressModal extends StatelessWidget {
                         style: OutlinedButton.styleFrom(
                           foregroundColor: const Color(0xFFEF4444),
                           side: BorderSide(
-                            color: const Color(0xFFEF4444).withOpacity(0.5),
+                            color: const Color(
+                              0xFFEF4444,
+                            ).withValues(alpha: 0.5),
                           ),
                           padding: const EdgeInsets.symmetric(vertical: 16),
                           shape: RoundedRectangleBorder(

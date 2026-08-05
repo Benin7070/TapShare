@@ -64,12 +64,12 @@ class TransferProgress extends Equatable {
 
   @override
   List<Object?> get props => [
-        fileId,
-        fileName,
-        totalBytes,
-        bytesTransferred,
-        speedBytesPerSecond,
-        status,
-        error,
-      ];
+    fileId,
+    fileName,
+    totalBytes,
+    bytesTransferred,
+    speedBytesPerSecond,
+    status,
+    error,
+  ];
 }

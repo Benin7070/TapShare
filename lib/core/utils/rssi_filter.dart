@@ -13,13 +13,10 @@ class RssiFilter {
   // Stores the last time a tap event was triggered per device ID
   final Map<String, DateTime> _lastTapTimeMap = {};
 
-  RssiFilter({
-    double? alpha,
-    int? threshold,
-    Duration? cooldown,
-  })  : _alpha = alpha ?? ProximityConfig.emaAlpha,
-        _threshold = threshold ?? ProximityConfig.touchRssiThreshold,
-        _cooldown = cooldown ?? ProximityConfig.tapDebounceCooldown;
+  RssiFilter({double? alpha, int? threshold, Duration? cooldown})
+    : _alpha = alpha ?? ProximityConfig.emaAlpha,
+      _threshold = threshold ?? ProximityConfig.touchRssiThreshold,
+      _cooldown = cooldown ?? ProximityConfig.tapDebounceCooldown;
 
   /// Updates the smoothed RSSI for [deviceId] with a new [rawRssi] reading
   /// using EMA: smoothed = alpha * raw + (1 - alpha) * previous.

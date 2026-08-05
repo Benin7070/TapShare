@@ -13,7 +13,6 @@ import '../widgets/pulse_indicator.dart';
 import '../widgets/service_toggle.dart';
 import '../widgets/tap_detected_overlay.dart';
 import '../../data/repositories/transfer_history_repository.dart';
-import '../../data/services/profile_service.dart';
 import 'permission_setup_screen.dart';
 import 'history_screen.dart';
 import 'settings_screen.dart';
@@ -53,22 +52,28 @@ class _HomeScreenState extends State<HomeScreen> {
     });
 
     // Check if app was launched via an intent
-    _intentChannel.invokeMethod<List>('getInitialIntent').then((data) {
-      if (data != null && data.isNotEmpty) {
-        _handleSharedFiles(data);
-      }
-    }).catchError((err) {
-      debugPrint('[TapShare-RT] [INTENT-ERROR] Failed to get initial intent: $err');
-    }).whenComplete(() {
-      if (mounted) {
-        setState(() => _isCheckingIntent = false);
-      }
-    });
+    _intentChannel
+        .invokeMethod<List>('getInitialIntent')
+        .then((data) {
+          if (data != null && data.isNotEmpty) {
+            _handleSharedFiles(data);
+          }
+        })
+        .catchError((err) {
+          debugPrint(
+            '[TapShare-RT] [INTENT-ERROR] Failed to get initial intent: $err',
+          );
+        })
+        .whenComplete(() {
+          if (mounted) {
+            setState(() => _isCheckingIntent = false);
+          }
+        });
   }
 
   Future<void> _handleSharedFiles(List files) async {
     if (files.isEmpty) return;
-    
+
     final isServiceRunning = await TapShareForegroundService.isRunning();
     if (!isServiceRunning) {
       if (mounted) {
@@ -76,7 +81,10 @@ class _HomeScreenState extends State<HomeScreen> {
           context: context,
           builder: (context) => AlertDialog(
             backgroundColor: const Color(0xFF141620),
-            title: const Text('Service Offline', style: TextStyle(color: Colors.white)),
+            title: const Text(
+              'Service Offline',
+              style: TextStyle(color: Colors.white),
+            ),
             content: const Text(
               'The TapShare service is not active. Please activate the service in the app and enjoy fast P2P sharing!',
               style: TextStyle(color: Colors.white70),
@@ -84,7 +92,10 @@ class _HomeScreenState extends State<HomeScreen> {
             actions: [
               TextButton(
                 onPressed: () => Navigator.pop(context),
-                child: const Text('Got it', style: TextStyle(color: Colors.blueAccent)),
+                child: const Text(
+                  'Got it',
+                  style: TextStyle(color: Colors.blueAccent),
+                ),
               ),
             ],
           ),
@@ -109,7 +120,9 @@ class _HomeScreenState extends State<HomeScreen> {
       mimeType: mimeType,
     );
 
-    debugPrint('[TapShare-RT] [ZERO-COPY] Prepared shared file from URI: $contentUri ($name, $size bytes)');
+    debugPrint(
+      '[TapShare-RT] [ZERO-COPY] Prepared shared file from URI: $contentUri ($name, $size bytes)',
+    );
     context.read<TransferCubit>().prepareToSendFile(sharedFile);
   }
 
@@ -129,15 +142,20 @@ class _HomeScreenState extends State<HomeScreen> {
     setState(() => _isLoading = true);
 
     if (!_hasPermissions) {
-      final (granted, permanentlyDenied) = await PermissionManager.requestAllPermissions();
+      final (granted, permanentlyDenied) =
+          await PermissionManager.requestAllPermissions();
       if (!granted) {
         if (mounted) {
           if (permanentlyDenied) {
-            Navigator.of(context).push(MaterialPageRoute(builder: (_) => const PermissionSetupScreen()));
+            Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const PermissionSetupScreen()),
+            );
           } else {
             ScaffoldMessenger.of(context).showSnackBar(
               const SnackBar(
-                content: Text('Permissions required to run TapShare background service.'),
+                content: Text(
+                  'Permissions required to run TapShare background service.',
+                ),
                 backgroundColor: Colors.redAccent,
               ),
             );
@@ -200,13 +218,17 @@ class _HomeScreenState extends State<HomeScreen> {
         barrierDismissible: false,
         builder: (ctx) => AlertDialog(
           backgroundColor: const Color(0xFF1A1B2E),
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(20),
+          ),
           title: const Row(
             children: [
               Icon(Icons.bluetooth_disabled, color: Colors.redAccent, size: 28),
               SizedBox(width: 12),
-              Text('Bluetooth Required',
-                  style: TextStyle(color: Colors.white, fontSize: 18)),
+              Text(
+                'Bluetooth Required',
+                style: TextStyle(color: Colors.white, fontSize: 18),
+              ),
             ],
           ),
           content: const Text(
@@ -216,12 +238,17 @@ class _HomeScreenState extends State<HomeScreen> {
           actions: [
             TextButton(
               onPressed: () => Navigator.of(ctx).pop(false),
-              child: const Text('Cancel', style: TextStyle(color: Colors.white54)),
+              child: const Text(
+                'Cancel',
+                style: TextStyle(color: Colors.white54),
+              ),
             ),
             ElevatedButton(
               style: ElevatedButton.styleFrom(
                 backgroundColor: const Color(0xFF6C63FF),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(12),
+                ),
               ),
               onPressed: () => Navigator.of(ctx).pop(true),
               child: const Text('Turn On Bluetooth'),
@@ -245,7 +272,9 @@ class _HomeScreenState extends State<HomeScreen> {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
-            content: Text('Bluetooth is still off. Please enable it from system settings.'),
+            content: Text(
+              'Bluetooth is still off. Please enable it from system settings.',
+            ),
             backgroundColor: Colors.redAccent,
           ),
         );
@@ -264,7 +293,8 @@ class _HomeScreenState extends State<HomeScreen> {
       enableDrag: false,
       backgroundColor: Colors.transparent,
       builder: (ctx) => _IncomingRequestSheet(
-        senderName: state.incomingSenderName ?? state.peerName ?? 'Unknown Device',
+        senderName:
+            state.incomingSenderName ?? state.peerName ?? 'Unknown Device',
         fileName: state.incomingFileName ?? 'File',
         fileSize: state.incomingFileSize ?? 0,
         onAccept: () {
@@ -294,7 +324,7 @@ class _HomeScreenState extends State<HomeScreen> {
             !state.showTapAnimation) {
           _showIncomingRequestSheet(state);
         }
-        
+
         // Auto-restart receiver listening if we returned to idle and the service is still ON
         if (state.status == TransferStateStatus.idle && _isRunning) {
           context.read<TransferCubit>().startReceiverListening();
@@ -326,7 +356,8 @@ class _HomeScreenState extends State<HomeScreen> {
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (context) => HistoryScreen(
-                      repository: widget.historyRepository ??
+                      repository:
+                          widget.historyRepository ??
                           TransferHistoryRepository(),
                     ),
                   ),
@@ -349,7 +380,9 @@ class _HomeScreenState extends State<HomeScreen> {
                   shape: BoxShape.circle,
                   gradient: RadialGradient(
                     colors: [
-                      (_isRunning ? activeColor : inactiveColor).withValues(alpha: 0.15),
+                      (_isRunning ? activeColor : inactiveColor).withValues(
+                        alpha: 0.15,
+                      ),
                       Colors.transparent,
                     ],
                   ),
@@ -368,7 +401,10 @@ class _HomeScreenState extends State<HomeScreen> {
                           SizedBox(height: 16),
                           Text(
                             'Loading File...',
-                            style: TextStyle(color: Colors.white70, fontSize: 16),
+                            style: TextStyle(
+                              color: Colors.white70,
+                              fontSize: 16,
+                            ),
                           ),
                         ],
                       ),
@@ -377,7 +413,10 @@ class _HomeScreenState extends State<HomeScreen> {
 
                   return SingleChildScrollView(
                     physics: const BouncingScrollPhysics(),
-                    padding: const EdgeInsets.symmetric(horizontal: 24.0, vertical: 20.0),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 24.0,
+                      vertical: 20.0,
+                    ),
                     child: ConstrainedBox(
                       constraints: BoxConstraints(
                         minHeight: constraints.maxHeight - 40.0,
@@ -444,7 +483,8 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             // Tap Detection Animation Overlay
             BlocBuilder<TransferCubit, TransferState>(
-              buildWhen: (prev, curr) => prev.showTapAnimation != curr.showTapAnimation,
+              buildWhen: (prev, curr) =>
+                  prev.showTapAnimation != curr.showTapAnimation,
               builder: (context, state) {
                 if (!state.showTapAnimation) return const SizedBox.shrink();
                 return TapDetectedOverlay(
@@ -453,6 +493,54 @@ class _HomeScreenState extends State<HomeScreen> {
                   onDismiss: () {
                     context.read<TransferCubit>().dismissTapAnimation();
                   },
+                );
+              },
+            ),
+            // Success Animation Overlay
+            BlocBuilder<TransferCubit, TransferState>(
+              buildWhen: (prev, curr) =>
+                  prev.showSuccessAnimation != curr.showSuccessAnimation,
+              builder: (context, state) {
+                if (!state.showSuccessAnimation) return const SizedBox.shrink();
+                return Container(
+                  color: Colors.black87,
+                  alignment: Alignment.center,
+                  child: TweenAnimationBuilder<double>(
+                    tween: Tween(begin: 0.0, end: 1.0),
+                    duration: const Duration(milliseconds: 600),
+                    curve: Curves.elasticOut,
+                    builder: (context, value, child) {
+                      return Transform.scale(
+                        scale: value,
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            const Icon(
+                              Icons.check_circle_rounded,
+                              color: Color(0xFF00F5D4),
+                              size: 120,
+                            ),
+                            const SizedBox(height: 24),
+                            Text(
+                              'Transfer Complete!',
+                              style: TextStyle(
+                                color: Colors.white,
+                                fontSize: 26,
+                                fontWeight: FontWeight.bold,
+                                letterSpacing: 1.2,
+                                shadows: [
+                                  Shadow(
+                                    color: const Color(0xFF00F5D4).withValues(alpha: 0.5),
+                                    blurRadius: 10,
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ),
+                      );
+                    },
+                  ),
                 );
               },
             ),
@@ -467,7 +555,7 @@ class _HomeScreenState extends State<HomeScreen> {
       builder: (context, state) {
         String statusText;
         Color statusColor;
-        
+
         switch (state.status) {
           case TransferStateStatus.readyToSend:
             statusText = 'FILE READY — TAP TO SHARE';
@@ -499,9 +587,7 @@ class _HomeScreenState extends State<HomeScreen> {
           decoration: BoxDecoration(
             color: Colors.white.withValues(alpha: 0.05),
             borderRadius: BorderRadius.circular(20),
-            border: Border.all(
-              color: Colors.white.withValues(alpha: 0.1),
-            ),
+            border: Border.all(color: Colors.white.withValues(alpha: 0.1)),
           ),
           child: Row(
             mainAxisSize: MainAxisSize.min,
@@ -540,21 +626,20 @@ class _HomeScreenState extends State<HomeScreen> {
       decoration: BoxDecoration(
         color: Colors.amber.withValues(alpha: 0.1),
         borderRadius: BorderRadius.circular(16),
-        border: Border.all(
-          color: Colors.amber.withValues(alpha: 0.4),
-        ),
+        border: Border.all(color: Colors.amber.withValues(alpha: 0.4)),
       ),
       child: Row(
         children: [
-          const Icon(Icons.warning_amber_rounded, color: Colors.amber, size: 28),
+          const Icon(
+            Icons.warning_amber_rounded,
+            color: Colors.amber,
+            size: 28,
+          ),
           const SizedBox(width: 14),
           Expanded(
             child: Text(
               'TapShare requires Bluetooth, Location & Nearby Devices permissions.',
-              style: TextStyle(
-                color: Colors.amber.shade200,
-                fontSize: 13,
-              ),
+              style: TextStyle(color: Colors.amber.shade200, fontSize: 13),
             ),
           ),
         ],
@@ -593,7 +678,10 @@ class _HomeScreenState extends State<HomeScreen> {
               Row(
                 children: [
                   Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 10,
+                      vertical: 4,
+                    ),
                     decoration: BoxDecoration(
                       color: const Color(0xFF6C63FF).withValues(alpha: 0.2),
                       borderRadius: BorderRadius.circular(12),
@@ -610,7 +698,11 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   const Spacer(),
                   IconButton(
-                    icon: const Icon(Icons.close_rounded, color: Colors.white70, size: 20),
+                    icon: const Icon(
+                      Icons.close_rounded,
+                      color: Colors.white70,
+                      size: 20,
+                    ),
                     tooltip: 'Remove File',
                     visualDensity: VisualDensity.compact,
                     onPressed: () {
@@ -673,7 +765,10 @@ class _HomeScreenState extends State<HomeScreen> {
                   icon: const Icon(Icons.delete_outline_rounded, size: 18),
                   label: const Text(
                     'REMOVE FILE',
-                    style: TextStyle(fontWeight: FontWeight.w700, letterSpacing: 0.5),
+                    style: TextStyle(
+                      fontWeight: FontWeight.w700,
+                      letterSpacing: 0.5,
+                    ),
                   ),
                   style: OutlinedButton.styleFrom(
                     foregroundColor: const Color(0xFFEF4444),
@@ -712,26 +807,29 @@ class _HomeScreenState extends State<HomeScreen> {
         final Color themeColor = isError
             ? const Color(0xFFEF4444) // Red for error
             : (isComplete
-                ? const Color(0xFF00F5D4) // Green for complete
-                : (isHandshaking
-                    ? Colors.orangeAccent // Orange for connecting
-                    : const Color(0xFF6C63FF))); // Purple for transferring
+                  ? const Color(0xFF00F5D4) // Green for complete
+                  : (isHandshaking
+                        ? Colors
+                              .orangeAccent // Orange for connecting
+                        : const Color(0xFF6C63FF))); // Purple for transferring
 
         final String statusHeader = isError
             ? 'TRANSFER FAILED'
             : (isComplete
-                ? 'TRANSFER COMPLETE!'
-                : (isHandshaking
-                    ? 'ESTABLISHING CONNECTION...'
-                    : '${state.isReceiver ? 'RECEIVING FROM' : 'SENDING TO'} ${(state.peerName ?? 'NEARBY PEER').toUpperCase()}'));
+                  ? 'TRANSFER COMPLETE!'
+                  : (isHandshaking
+                        ? 'ESTABLISHING CONNECTION...'
+                        : '${state.isReceiver ? 'RECEIVING FROM' : 'SENDING TO'} ${(state.peerName ?? 'NEARBY PEER').toUpperCase()}'));
 
         final String subtitleText = isError
             ? (state.errorMessage ?? 'Transaction failed. Please try again.')
             : (isComplete
-                ? 'Successfully ${state.isReceiver ? 'received from' : 'sent to'} ${state.peerName ?? 'peer'}'
-                : (isHandshaking
-                    ? 'Connecting with ${state.peerName ?? 'Nearby Device'}'
-                    : (progress?.fileName ?? state.activeFile?.name ?? 'File transfer in progress')));
+                  ? 'Successfully ${state.isReceiver ? 'received from' : 'sent to'} ${state.peerName ?? 'peer'}'
+                  : (isHandshaking
+                        ? 'Connecting with ${state.peerName ?? 'Nearby Device'}'
+                        : (progress?.fileName ??
+                              state.activeFile?.name ??
+                              'File transfer in progress')));
 
         return AnimatedContainer(
           duration: const Duration(milliseconds: 300),
@@ -751,7 +849,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       color: const Color(0xFFEF4444).withValues(alpha: 0.15),
                       blurRadius: 16,
                       spreadRadius: 2,
-                    )
+                    ),
                   ]
                 : null,
           ),
@@ -765,8 +863,10 @@ class _HomeScreenState extends State<HomeScreen> {
                     isError
                         ? Icons.error_outline_rounded
                         : (isComplete
-                            ? Icons.check_circle
-                            : (isHandshaking ? Icons.sync_rounded : Icons.sync)),
+                              ? Icons.check_circle
+                              : (isHandshaking
+                                    ? Icons.sync_rounded
+                                    : Icons.sync)),
                     color: themeColor,
                     size: 26,
                   ),
@@ -789,14 +889,20 @@ class _HomeScreenState extends State<HomeScreen> {
                                 overflow: TextOverflow.ellipsis,
                               ),
                             ),
-                            if (state.activeTransferMode != null && !isError) ...[
+                            if (state.activeTransferMode != null &&
+                                !isError) ...[
                               const SizedBox(width: 8),
                               Container(
-                                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 6,
+                                  vertical: 2,
+                                ),
                                 decoration: BoxDecoration(
                                   color: themeColor.withValues(alpha: 0.2),
                                   borderRadius: BorderRadius.circular(4),
-                                  border: Border.all(color: themeColor.withValues(alpha: 0.5)),
+                                  border: Border.all(
+                                    color: themeColor.withValues(alpha: 0.5),
+                                  ),
                                 ),
                                 child: Text(
                                   state.activeTransferMode!,
@@ -827,7 +933,9 @@ class _HomeScreenState extends State<HomeScreen> {
                   if (isTransferring) ...[
                     const SizedBox(width: 8),
                     Text(
-                      (state.progress?.totalBytes ?? 0) > 0 ? '${(percentage * 100).toInt()}%' : '...',
+                      (state.progress?.totalBytes ?? 0) > 0
+                          ? '${(percentage * 100).toInt()}%'
+                          : '...',
                       style: TextStyle(
                         color: themeColor,
                         fontSize: 12,
@@ -883,7 +991,9 @@ class _HomeScreenState extends State<HomeScreen> {
                 ClipRRect(
                   borderRadius: BorderRadius.circular(4),
                   child: LinearProgressIndicator(
-                    value: (state.progress?.totalBytes ?? 0) > 0 ? percentage : null,
+                    value: (state.progress?.totalBytes ?? 0) > 0
+                        ? percentage
+                        : null,
                     minHeight: 6,
                     backgroundColor: Colors.white.withValues(alpha: 0.1),
                     valueColor: AlwaysStoppedAnimation(themeColor),
@@ -1004,7 +1114,11 @@ class _IncomingRequestSheet extends StatelessWidget {
             ),
             child: Row(
               children: [
-                const Icon(Icons.insert_drive_file, color: Color(0xFF00F5D4), size: 36),
+                const Icon(
+                  Icons.insert_drive_file,
+                  color: Color(0xFF00F5D4),
+                  size: 36,
+                ),
                 const SizedBox(width: 14),
                 Expanded(
                   child: Column(
@@ -1042,7 +1156,9 @@ class _IncomingRequestSheet extends StatelessWidget {
                 child: OutlinedButton(
                   onPressed: onReject,
                   style: OutlinedButton.styleFrom(
-                    side: BorderSide(color: Colors.white.withValues(alpha: 0.2)),
+                    side: BorderSide(
+                      color: Colors.white.withValues(alpha: 0.2),
+                    ),
                     padding: const EdgeInsets.symmetric(vertical: 16),
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(16),

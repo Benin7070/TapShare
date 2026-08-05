@@ -15,7 +15,7 @@ if %errorlevel% neq 0 (
     exit /b 1
 )
 
-:: Run the python script
-python scripts\deploy_and_test.py
+:: Run the python script and pass all arguments
+python scripts\deploy_and_test.py %*
 
 pause

@@ -1,16 +1,14 @@
 import 'dart:async';
 import 'dart:io';
-import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
-import '../../core/constants/transfer_constants.dart';
 import '../../domain/entities/shared_file.dart';
 import '../../domain/entities/transfer_progress.dart';
 import '../ble/ble_handshake_service.dart';
 import '../wifi/wifi_direct_service.dart';
-import 'tcp_transfer_engine.dart';
+import 'transfer_engine_factory.dart';
 import 'strategies/transfer_strategy.dart';
 import 'strategies/local_lan_strategy.dart';
 import 'strategies/wifi_direct_strategy.dart';
@@ -18,7 +16,7 @@ import 'strategies/wifi_direct_strategy.dart';
 /// Service orchestrating the ordered execution of Transfer Strategies.
 class FileTransferService {
   final WifiDirectService _wifiDirectService;
-  final TcpTransferEngine _tcpEngine;
+  final TransferEngine _transferEngine;
   final StreamController<TransferProgress> _progressController =
       StreamController<TransferProgress>.broadcast();
 
@@ -26,21 +24,24 @@ class FileTransferService {
   late final List<TransferStrategy> _strategies;
 
   /// Emits the active strategy name whenever a transfer successfully establishes connection.
-  final StreamController<String> _activeStrategyController = StreamController<String>.broadcast();
+  final StreamController<String> _activeStrategyController =
+      StreamController<String>.broadcast();
   Stream<String> get activeStrategyStream => _activeStrategyController.stream;
 
   FileTransferService({
     WifiDirectService? wifiDirectService,
-    TcpTransferEngine? tcpEngine,
-  })  : _wifiDirectService = wifiDirectService ?? WifiDirectService(),
-        _tcpEngine = tcpEngine ?? TcpTransferEngine() {
-    
+    TransferEngine? transferEngine,
+  }) : _wifiDirectService = wifiDirectService ?? WifiDirectService(),
+       _transferEngine = transferEngine ?? TransferEngineFactory.createEngine() {
     _strategies = [
-      LocalLanStrategy(tcpEngine: _tcpEngine),
-      WifiDirectStrategy(tcpEngine: _tcpEngine, wifiDirectService: _wifiDirectService),
+      LocalLanStrategy(transferEngine: _transferEngine),
+      WifiDirectStrategy(
+        transferEngine: _transferEngine,
+        wifiDirectService: _wifiDirectService,
+      ),
     ];
 
-    _engineProgressSub = _tcpEngine.progressStream.listen((progress) {
+    _engineProgressSub = _transferEngine.progressStream.listen((progress) {
       _progressController.add(progress);
     });
   }
@@ -48,7 +49,7 @@ class FileTransferService {
   /// Stream of real-time transfer progress from the underlying engine.
   Stream<TransferProgress> get progressStream => _progressController.stream;
 
-  bool get isTransferring => _tcpEngine.isTransferring;
+  bool get isTransferring => _transferEngine.isTransferring;
 
   /// [RECEIVER] Iterates through strategies and prepares the receiver host.
   /// If a strategy successfully prepares, it returns the payload (for broadcast).
@@ -60,13 +61,27 @@ class FileTransferService {
     String? receiverLanIp,
   }) async {
     for (final strategy in _strategies) {
-      debugPrint('[TapShare-RT] [TRANSFER] Evaluating strategy: ${strategy.strategyName}');
-      
+      debugPrint(
+        '[TapShare-RT] [TRANSFER] Evaluating strategy: ${strategy.strategyName}',
+      );
+
       try {
-        final supported = await strategy.checkRequirements(targetLanIp: receiverLanIp);
+        final supported = await strategy.checkRequirements(
+          targetLanIp: receiverLanIp,
+        );
         if (!supported) continue;
+      } on PlatformException catch (e) {
+        if (e.code == 'WIFI_DISABLED' || e.code == 'LOCATION_DISABLED') {
+          rethrow; // Bubble up so the cubit can prompt the user
+        }
+        debugPrint(
+          '[TapShare-RT] [TRANSFER] Strategy ${strategy.strategyName} requirements failed: $e',
+        );
+        continue;
       } catch (e) {
-        debugPrint('[TapShare-RT] [TRANSFER] Strategy ${strategy.strategyName} requirements failed: $e');
+        debugPrint(
+          '[TapShare-RT] [TRANSFER] Strategy ${strategy.strategyName} requirements failed: $e',
+        );
         continue;
       }
 
@@ -79,7 +94,9 @@ class FileTransferService {
         _activeStrategyController.add(strategy.strategyName);
         return payload;
       } catch (e) {
-        debugPrint('[TapShare-RT] [TRANSFER] Strategy ${strategy.strategyName} prepare failed: $e. Moving to next strategy...');
+        debugPrint(
+          '[TapShare-RT] [TRANSFER] Strategy ${strategy.strategyName} prepare failed: $e. Moving to next strategy...',
+        );
         await strategy.cleanup();
       }
     }
@@ -95,13 +112,27 @@ class FileTransferService {
     Uint8List? sessionKey,
   }) async {
     for (final strategy in _strategies) {
-      debugPrint('[TapShare-RT] [TRANSFER] Evaluating strategy: ${strategy.strategyName}');
-      
+      debugPrint(
+        '[TapShare-RT] [TRANSFER] Evaluating strategy: ${strategy.strategyName}',
+      );
+
       try {
-        final supported = await strategy.checkRequirements(targetLanIp: targetLanIp);
+        final supported = await strategy.checkRequirements(
+          targetLanIp: targetLanIp,
+        );
         if (!supported) continue;
+      } on PlatformException catch (e) {
+        if (e.code == 'WIFI_DISABLED' || e.code == 'LOCATION_DISABLED') {
+          rethrow;
+        }
+        debugPrint(
+          '[TapShare-RT] [TRANSFER] Strategy ${strategy.strategyName} requirements failed: $e',
+        );
+        continue;
       } catch (e) {
-        debugPrint('[TapShare-RT] [TRANSFER] Strategy ${strategy.strategyName} requirements failed: $e');
+        debugPrint(
+          '[TapShare-RT] [TRANSFER] Strategy ${strategy.strategyName} requirements failed: $e',
+        );
         continue;
       }
 
@@ -110,7 +141,9 @@ class FileTransferService {
       HandshakeResponsePayload activePayload;
       if (strategy.strategyName == 'LOCAL LAN') {
         if (targetLanIp == null) {
-          debugPrint('[TapShare-RT] [TRANSFER] Skipping LOCAL LAN because no target IP is available.');
+          debugPrint(
+            '[TapShare-RT] [TRANSFER] Skipping LOCAL LAN because no target IP is available.',
+          );
           continue;
         }
         activePayload = HandshakeResponsePayload(
@@ -122,8 +155,10 @@ class FileTransferService {
         );
       } else {
         if (peerNetwork == null) {
-           debugPrint('[TapShare-RT] [TRANSFER] Skipping ${strategy.strategyName} because no peer network info was received.');
-           continue;
+          debugPrint(
+            '[TapShare-RT] [TRANSFER] Skipping ${strategy.strategyName} because no peer network info was received.',
+          );
+          continue;
         }
         activePayload = peerNetwork;
       }
@@ -140,7 +175,9 @@ class FileTransferService {
           return true;
         }
       } catch (e) {
-        debugPrint('[TapShare-RT] [TRANSFER] Strategy ${strategy.strategyName} transfer failed: $e. Moving to next strategy...');
+        debugPrint(
+          '[TapShare-RT] [TRANSFER] Strategy ${strategy.strategyName} transfer failed: $e. Moving to next strategy...',
+        );
         await strategy.cleanup();
       }
     }
@@ -151,7 +188,7 @@ class FileTransferService {
 
   /// Cancels any ongoing transfer, shuts down the TCP engine, and cleans up strategies.
   Future<void> cancelTransfer() async {
-    await _tcpEngine.stopServer();
+    await _transferEngine.stopServer();
     for (final strategy in _strategies) {
       await strategy.cleanup();
     }
@@ -162,7 +199,7 @@ class FileTransferService {
     _progressController.close();
     _activeStrategyController.close();
     cancelTransfer();
-    _tcpEngine.dispose();
+    _transferEngine.dispose();
     _wifiDirectService.dispose();
   }
 }

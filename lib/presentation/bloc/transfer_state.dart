@@ -30,6 +30,7 @@ class TransferState extends Equatable {
   final String? incomingSenderName;
   // Tap animation trigger
   final bool showTapAnimation;
+  final bool showSuccessAnimation;
 
   const TransferState({
     this.status = TransferStateStatus.idle,
@@ -45,6 +46,7 @@ class TransferState extends Equatable {
     this.incomingFileSize,
     this.incomingSenderName,
     this.showTapAnimation = false,
+    this.showSuccessAnimation = false,
   });
 
   TransferState copyWith({
@@ -61,6 +63,7 @@ class TransferState extends Equatable {
     int? incomingFileSize,
     String? incomingSenderName,
     bool? showTapAnimation,
+    bool? showSuccessAnimation,
   }) {
     return TransferState(
       status: status ?? this.status,
@@ -76,24 +79,25 @@ class TransferState extends Equatable {
       incomingFileSize: incomingFileSize ?? this.incomingFileSize,
       incomingSenderName: incomingSenderName ?? this.incomingSenderName,
       showTapAnimation: showTapAnimation ?? this.showTapAnimation,
+      showSuccessAnimation: showSuccessAnimation ?? this.showSuccessAnimation,
     );
   }
 
   @override
   List<Object?> get props => [
-        status,
-        activeFile,
-        progress,
-        peerId,
-        peerName,
-        errorMessage,
-        isReceiver,
-        receiverLanIp,
-        activeTransferMode,
-        incomingFileName,
-        incomingFileSize,
-        incomingSenderName,
-        showTapAnimation,
-      ];
+    status,
+    activeFile,
+    progress,
+    peerId,
+    peerName,
+    errorMessage,
+    isReceiver,
+    receiverLanIp,
+    activeTransferMode,
+    incomingFileName,
+    incomingFileSize,
+    incomingSenderName,
+    showTapAnimation,
+    showSuccessAnimation,
+  ];
 }
-

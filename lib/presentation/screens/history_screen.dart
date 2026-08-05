@@ -9,11 +9,7 @@ class HistoryScreen extends StatefulWidget {
   final TransferHistoryRepository repository;
   final void Function(String filePath)? onOpenFile;
 
-  const HistoryScreen({
-    super.key,
-    required this.repository,
-    this.onOpenFile,
-  });
+  const HistoryScreen({super.key, required this.repository, this.onOpenFile});
 
   @override
   State<HistoryScreen> createState() => _HistoryScreenState();
@@ -66,10 +62,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
             SizedBox(height: 2),
             Text(
               'Saved to Download/TapShare',
-              style: TextStyle(
-                color: Colors.white54,
-                fontSize: 12,
-              ),
+              style: TextStyle(color: Colors.white54, fontSize: 12),
             ),
           ],
         ),
@@ -106,13 +99,13 @@ class _HistoryScreenState extends State<HistoryScreen> {
                       Container(
                         padding: const EdgeInsets.all(24),
                         decoration: BoxDecoration(
-                          color: Colors.white.withOpacity(0.05),
+                          color: Colors.white.withValues(alpha: 0.05),
                           shape: BoxShape.circle,
                         ),
                         child: Icon(
                           Icons.history_toggle_off_rounded,
                           size: 64,
-                          color: Colors.white.withOpacity(0.3),
+                          color: Colors.white.withValues(alpha: 0.3),
                         ),
                       ),
                       const SizedBox(height: 20),
@@ -128,7 +121,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
                       Text(
                         'Files shared via TapShare will appear here',
                         style: TextStyle(
-                          color: Colors.white.withOpacity(0.5),
+                          color: Colors.white.withValues(alpha: 0.5),
                           fontSize: 14,
                         ),
                       ),
@@ -138,9 +131,13 @@ class _HistoryScreenState extends State<HistoryScreen> {
               }
 
               return ListView.separated(
-                padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 12,
+                ),
                 itemCount: items.length,
-                separatorBuilder: (context, index) => const SizedBox(height: 12),
+                separatorBuilder: (context, index) =>
+                    const SizedBox(height: 12),
                 itemBuilder: (context, index) {
                   final item = items[index];
                   final isIncoming = item.isIncoming;
@@ -155,10 +152,10 @@ class _HistoryScreenState extends State<HistoryScreen> {
                       child: Container(
                         padding: const EdgeInsets.all(16),
                         decoration: BoxDecoration(
-                          color: Colors.white.withOpacity(0.06),
+                          color: Colors.white.withValues(alpha: 0.06),
                           borderRadius: BorderRadius.circular(16),
                           border: Border.all(
-                            color: Colors.white.withOpacity(0.12),
+                            color: Colors.white.withValues(alpha: 0.12),
                           ),
                         ),
                         child: InkWell(
@@ -171,7 +168,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
                                 width: 44,
                                 height: 44,
                                 decoration: BoxDecoration(
-                                  color: accentColor.withOpacity(0.15),
+                                  color: accentColor.withValues(alpha: 0.15),
                                   borderRadius: BorderRadius.circular(12),
                                 ),
                                 child: Icon(
@@ -201,7 +198,9 @@ class _HistoryScreenState extends State<HistoryScreen> {
                                     Text(
                                       '${isIncoming ? "Received from" : "Sent to"} ${item.peerName} • ${item.formattedSize}',
                                       style: TextStyle(
-                                        color: Colors.white.withOpacity(0.6),
+                                        color: Colors.white.withValues(
+                                          alpha: 0.6,
+                                        ),
                                         fontSize: 12,
                                       ),
                                       maxLines: 1,
@@ -211,7 +210,9 @@ class _HistoryScreenState extends State<HistoryScreen> {
                                     Text(
                                       _formatDate(item.timestamp),
                                       style: TextStyle(
-                                        color: Colors.white.withOpacity(0.4),
+                                        color: Colors.white.withValues(
+                                          alpha: 0.4,
+                                        ),
                                         fontSize: 11,
                                       ),
                                     ),
@@ -219,23 +220,39 @@ class _HistoryScreenState extends State<HistoryScreen> {
                                       const SizedBox(height: 6),
                                       Row(
                                         children: [
-                                          Icon(Icons.speed_rounded, size: 12, color: accentColor.withOpacity(0.7)),
+                                          Icon(
+                                            Icons.speed_rounded,
+                                            size: 12,
+                                            color: accentColor.withValues(
+                                              alpha: 0.7,
+                                            ),
+                                          ),
                                           const SizedBox(width: 4),
                                           Text(
                                             'Max: ${item.maxSpeedMBps.toStringAsFixed(1)} MB/s',
                                             style: TextStyle(
-                                              color: accentColor.withOpacity(0.9),
+                                              color: accentColor.withValues(
+                                                alpha: 0.9,
+                                              ),
                                               fontSize: 11,
                                               fontWeight: FontWeight.w600,
                                             ),
                                           ),
                                           const SizedBox(width: 12),
-                                          Icon(Icons.analytics_outlined, size: 12, color: Colors.white.withOpacity(0.5)),
+                                          Icon(
+                                            Icons.analytics_outlined,
+                                            size: 12,
+                                            color: Colors.white.withValues(
+                                              alpha: 0.5,
+                                            ),
+                                          ),
                                           const SizedBox(width: 4),
                                           Text(
                                             'Avg: ${item.avgSpeedMBps.toStringAsFixed(1)} MB/s',
                                             style: TextStyle(
-                                              color: Colors.white.withOpacity(0.6),
+                                              color: Colors.white.withValues(
+                                                alpha: 0.6,
+                                              ),
                                               fontSize: 11,
                                               fontWeight: FontWeight.w500,
                                             ),

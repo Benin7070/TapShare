@@ -17,5 +17,11 @@ class IncomingShareRequest extends Equatable {
   });
 
   @override
-  List<Object?> get props => [peerId, senderName, fileName, fileSize, sessionCode];
+  List<Object?> get props => [
+    peerId,
+    senderName,
+    fileName,
+    fileSize,
+    sessionCode,
+  ];
 }

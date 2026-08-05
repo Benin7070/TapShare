@@ -15,7 +15,7 @@ class TransferHistoryRepository {
   bool _isInitialized = false;
   final bool _useHive;
 
-  TransferHistoryRepository({bool useHive = true}) : _useHive = useHive;
+  TransferHistoryRepository({this._useHive = true});
 
   Stream<List<TransferHistoryItem>> get historyStream =>
       _historyController.stream;

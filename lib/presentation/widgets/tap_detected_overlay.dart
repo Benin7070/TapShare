@@ -78,7 +78,9 @@ class _TapDetectedOverlayState extends State<TapDetectedOverlay>
           return Opacity(
             opacity: _scaleAnimation.value.clamp(0.0, 1.0),
             child: Container(
-              color: Colors.black.withValues(alpha: 0.75 * _scaleAnimation.value),
+              color: Colors.black.withValues(
+                alpha: 0.75 * _scaleAnimation.value,
+              ),
               child: Stack(
                 children: [
                   // Full-screen Premium Liquid Wave Flow
@@ -109,13 +111,18 @@ class _TapDetectedOverlayState extends State<TapDetectedOverlay>
                                 decoration: BoxDecoration(
                                   shape: BoxShape.circle,
                                   gradient: const LinearGradient(
-                                    colors: [Color(0xFF00F5D4), Color(0xFF00B4D8)],
+                                    colors: [
+                                      Color(0xFF00F5D4),
+                                      Color(0xFF00B4D8),
+                                    ],
                                     begin: Alignment.topLeft,
                                     end: Alignment.bottomRight,
                                   ),
                                   boxShadow: [
                                     BoxShadow(
-                                      color: const Color(0xFF00F5D4).withValues(alpha: 0.4 + 0.6 * glow),
+                                      color: const Color(
+                                        0xFF00F5D4,
+                                      ).withValues(alpha: 0.4 + 0.6 * glow),
                                       blurRadius: 40 + 30 * glow,
                                       spreadRadius: 10 + 15 * glow,
                                     ),
@@ -146,7 +153,7 @@ class _TapDetectedOverlayState extends State<TapDetectedOverlay>
                                 Shadow(
                                   color: Color(0xFF00F5D4),
                                   blurRadius: 20,
-                                )
+                                ),
                               ],
                             ),
                           ),
@@ -199,10 +206,11 @@ class _PremiumWaveFlowPainter extends CustomPainter {
       // Receiver: top (0) -> bottom (size.height)
       double baseY = isReceiver
           ? (size.height * 1.5 * waveProgress) - (size.height * 0.2)
-          : size.height - ((size.height * 1.5 * waveProgress) - (size.height * 0.2));
+          : size.height -
+                ((size.height * 1.5 * waveProgress) - (size.height * 0.2));
 
       final path = Path();
-      
+
       // We will draw the wave as a large block of color that sweeps over
       path.moveTo(0, isReceiver ? 0 : size.height);
       path.lineTo(0, baseY);
@@ -210,10 +218,10 @@ class _PremiumWaveFlowPainter extends CustomPainter {
       // Create organic bezier curves for the fluid wave front
       for (double x = 0; x <= size.width; x += 10) {
         // Use sine waves combined with time (progress) and space (x)
-        double waveHeight = 
+        double waveHeight =
             sin((x / size.width * 2 * pi) + (progress * 4 * pi) + i) * 30 +
             cos((x / size.width * 3 * pi) - (progress * 2 * pi)) * 20;
-            
+
         // If it's a sender (moving up), the wave front crests upwards (subtract waveHeight)
         // If receiver (moving down), the wave front crests downwards (add waveHeight)
         double y = isReceiver ? baseY + waveHeight : baseY - waveHeight;
@@ -236,9 +244,15 @@ class _PremiumWaveFlowPainter extends CustomPainter {
       final gradient = LinearGradient(
         begin: Alignment.topCenter,
         end: Alignment.bottomCenter,
-        colors: isReceiver 
-            ? [const Color(0xFF00B4D8).withValues(alpha: opacity * 0.6), const Color(0xFF00F5D4).withValues(alpha: opacity * 0.1)]
-            : [const Color(0xFF00F5D4).withValues(alpha: opacity * 0.1), const Color(0xFF00B4D8).withValues(alpha: opacity * 0.6)],
+        colors: isReceiver
+            ? [
+                const Color(0xFF00B4D8).withValues(alpha: opacity * 0.6),
+                const Color(0xFF00F5D4).withValues(alpha: opacity * 0.1),
+              ]
+            : [
+                const Color(0xFF00F5D4).withValues(alpha: opacity * 0.1),
+                const Color(0xFF00B4D8).withValues(alpha: opacity * 0.6),
+              ],
       );
 
       final paint = Paint()
@@ -246,18 +260,18 @@ class _PremiumWaveFlowPainter extends CustomPainter {
         ..style = PaintingStyle.fill;
 
       canvas.drawPath(path, paint);
-      
+
       // Draw a highly glowing bright neon leading edge line
       final linePaint = Paint()
         ..color = const Color(0xFF00F5D4).withValues(alpha: opacity * 0.8)
         ..style = PaintingStyle.stroke
         ..strokeWidth = 4.0 - i
         ..maskFilter = const MaskFilter.blur(BlurStyle.solid, 8);
-        
+
       final edgePath = Path();
       edgePath.moveTo(0, baseY);
       for (double x = 0; x <= size.width; x += 10) {
-        double waveHeight = 
+        double waveHeight =
             sin((x / size.width * 2 * pi) + (progress * 4 * pi) + i) * 30 +
             cos((x / size.width * 3 * pi) - (progress * 2 * pi)) * 20;
         double y = isReceiver ? baseY + waveHeight : baseY - waveHeight;

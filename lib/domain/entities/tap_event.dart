@@ -6,10 +6,7 @@ class TapEvent extends Equatable {
   final NearbyDevice device;
   final DateTime timestamp;
 
-  const TapEvent({
-    required this.device,
-    required this.timestamp,
-  });
+  const TapEvent({required this.device, required this.timestamp});
 
   @override
   List<Object?> get props => [device, timestamp];

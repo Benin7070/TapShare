@@ -60,7 +60,10 @@ class _PulseIndicatorState extends State<PulseIndicator>
         decoration: BoxDecoration(
           shape: BoxShape.circle,
           color: Colors.white.withValues(alpha: 0.05),
-          border: Border.all(color: Colors.white.withValues(alpha: 0.1), width: 1.5),
+          border: Border.all(
+            color: Colors.white.withValues(alpha: 0.1),
+            width: 1.5,
+          ),
         ),
         child: const Center(
           child: Icon(

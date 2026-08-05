@@ -8,7 +8,9 @@ class AppConstants {
 
   /// Notification Channel ID for foreground service
   static const String serviceNotificationChannelId = 'tapshare_service_channel';
-  static const String serviceNotificationChannelName = 'TapShare Background Service';
+  static const String serviceNotificationChannelName =
+      'TapShare Background Service';
   static const String serviceNotificationTitle = '📡 TapShare Active';
-  static const String serviceNotificationText = 'Ready to send and receive files via tap';
+  static const String serviceNotificationText =
+      'Ready to send and receive files via tap';
 }

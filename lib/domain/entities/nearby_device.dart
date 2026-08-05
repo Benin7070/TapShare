@@ -22,6 +22,12 @@ class NearbyDevice extends Equatable {
   });
 
   @override
-  List<Object?> get props => [deviceId, deviceName, rssi, smoothedRssi, platform, manufacturerData];
+  List<Object?> get props => [
+    deviceId,
+    deviceName,
+    rssi,
+    smoothedRssi,
+    platform,
+    manufacturerData,
+  ];
 }
-
