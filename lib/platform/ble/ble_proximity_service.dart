@@ -190,13 +190,18 @@ class BleProximityService {
           '[TapShare-RT] [TAP-THRESHOLD] 🔥 Physical tap threshold crossed for "$deviceName" ($smoothedRssi dBm)! Triggering handshake...',
         );
         _triggerTapEvent(peer);
-      } else if (mfgData != null && mfgData.isNotEmpty && (mfgData[0] == 0x03 || mfgData[0] == 0x04)) {
-        // If the peer is already broadcasting an ACK, they definitively felt our tap!
-        // This solves asymmetric BLE TX power issues when the receiver is in the background.
-        debugPrint(
-          '[TapShare-RT] [TAP-THRESHOLD] 💡 Peer "$deviceName" already broadcasting ACK! Bypassing physical threshold...',
-        );
-        _triggerTapEvent(peer);
+      } else if (mfgData != null && mfgData.isNotEmpty) {
+        if (mfgData[0] == 0x03 || mfgData[0] == 0x04) {
+          // If the peer is already broadcasting an ACK, they definitively felt our tap!
+          debugPrint(
+            '[TapShare-RT] [TAP-THRESHOLD] 💡 Peer "$deviceName" already broadcasting ACK! Bypassing physical threshold...',
+          );
+          _triggerTapEvent(peer);
+        } else if (mfgData[0] == 0x05) {
+          // If the sender cancelled the request
+          debugPrint('[TapShare-RT] [TAP-THRESHOLD] 💡 Peer "$deviceName" broadcasting CANCEL!');
+          _cancelEventController.add(deviceId);
+        }
       }
     }
   }
@@ -242,6 +247,10 @@ class BleProximityService {
     _tapEventController.close();
   }
 
+  final StreamController<String> _cancelEventController =
+      StreamController<String>.broadcast();
+  Stream<String> get cancelEvents => _cancelEventController.stream;
+
   /// Temporarily advertises a 0x03 packet so the sender knows the tap was ACCEPTED.
   Future<void> sendAcceptAck() async {
     debugPrint('[TapShare-RT] [BLE] Sending ACCEPT ACK (0x03)...');
@@ -260,6 +269,16 @@ class BleProximityService {
     await startDiscovery(manufacturerData: buffer);
     await Future.delayed(const Duration(seconds: 4));
     await stopDiscovery(); // Clean up before reverting to idle
+  }
+  
+  /// Temporarily advertises a 0x05 packet so the receiver knows the sender CANCELLED.
+  Future<void> sendCancelAck() async {
+    debugPrint('[TapShare-RT] [BLE] Sending CANCEL ACK (0x05)...');
+    final buffer = Uint8List(1);
+    buffer[0] = 0x05;
+    await startDiscovery(manufacturerData: buffer);
+    await Future.delayed(const Duration(seconds: 2));
+    await stopDiscovery(); 
   }
 
   /// Waits for an ACK (0x03 Accept or 0x04 Reject) from the expected device.

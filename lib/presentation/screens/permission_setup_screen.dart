@@ -1,4 +1,6 @@
+import 'dart:io';
 import 'package:flutter/material.dart';
+import 'package:flutter_overlay_window/flutter_overlay_window.dart';
 import '../../platform/permissions/permission_manager.dart';
 import 'home_screen.dart';
 
@@ -17,6 +19,14 @@ class _PermissionSetupScreenState extends State<PermissionSetupScreen> {
         await PermissionManager.requestAllPermissions();
 
     if (granted) {
+      if (Platform.isAndroid) {
+        final overlayGranted = await FlutterOverlayWindow.isPermissionGranted();
+        if (!overlayGranted) {
+          await FlutterOverlayWindow.requestPermission();
+          // We don't block on this, if they don't grant it we fallback to notifications
+        }
+      }
+      
       if (mounted) {
         Navigator.of(context).pushReplacement(
           MaterialPageRoute(builder: (_) => const HomeScreen()),
@@ -84,6 +94,12 @@ class _PermissionSetupScreenState extends State<PermissionSetupScreen> {
                 Icons.notifications,
                 'Notifications',
                 'To keep the service alive in the background.',
+              ),
+              const SizedBox(height: 16),
+              _buildFeatureItem(
+                Icons.layers_rounded,
+                'Display Over Other Apps',
+                'To show instant Fast Pair popups when a device taps you.',
               ),
 
               const Spacer(),

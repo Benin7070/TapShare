@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
+import 'package:flutter_overlay_window/flutter_overlay_window.dart';
 import '../../core/constants/app_constants.dart';
 
 /// Background action handler for when a notification button is tapped while app is in background.
@@ -47,6 +48,13 @@ class NotificationService {
       },
       onDidReceiveBackgroundNotificationResponse: notificationTapBackground,
     );
+
+    // Listen to overlay actions
+    FlutterOverlayWindow.overlayListener.listen((event) {
+      if (event == 'ACCEPT' || event == 'REJECT') {
+        _actionStreamController.add(event as String);
+      }
+    });
   }
 
   static Future<void> showIncomingTapNotification({

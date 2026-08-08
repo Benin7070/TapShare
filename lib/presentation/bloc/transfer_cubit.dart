@@ -5,6 +5,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:network_info_plus/network_info_plus.dart';
+import 'package:flutter_overlay_window/flutter_overlay_window.dart';
+import 'package:vibration/vibration.dart';
 
 import '../../platform/network/network_utils.dart';
 import '../../data/repositories/transfer_history_repository.dart';
@@ -39,6 +41,7 @@ class TransferCubit extends Cubit<TransferState> {
   StreamSubscription<TransferProgress>? _progressSub;
   StreamSubscription? _tapSub;
   StreamSubscription? _receiverTapSub;
+  StreamSubscription<String>? _cancelEventSub;
   StreamSubscription<String>? _notificationActionSub;
   double _speedSum = 0.0;
   int _speedCount = 0;
@@ -282,7 +285,8 @@ class TransferCubit extends Cubit<TransferState> {
         emit(
           state.copyWith(
             status: TransferStateStatus.waitingForAck,
-            showTapAnimation: true,
+            showTapAnimation: false, // Removed the tap animation on sender side
+            statusMessage: 'The receiver is notified...',
             peerId: event.device.deviceId,
             peerName: event.device.deviceName,
             receiverLanIp: receiverIp, // Store it in state
@@ -291,9 +295,6 @@ class TransferCubit extends Cubit<TransferState> {
 
         Future.delayed(const Duration(milliseconds: 500), () async {
           if (isClosed) return;
-          if (state.showTapAnimation) {
-            emit(state.copyWith(showTapAnimation: false));
-          }
 
           final isAccepted = await _proximityService.waitForAck(
             event.device.deviceId,
@@ -302,7 +303,19 @@ class TransferCubit extends Cubit<TransferState> {
           if (isClosed) return;
 
           if (isAccepted) {
-            emit(state.copyWith(status: TransferStateStatus.handshaking));
+            // Double vibration for acceptance
+            try {
+              if (await Vibration.hasVibrator() == true) {
+                Vibration.vibrate(pattern: [0, 150, 100, 150]);
+              }
+            } catch (_) {}
+
+            emit(
+              state.copyWith(
+                status: TransferStateStatus.handshaking,
+                statusMessage: 'Receiver accepts the request',
+              ),
+            );
             _startSenderTransferFlow();
           } else {
             debugPrint(
@@ -326,7 +339,8 @@ class TransferCubit extends Cubit<TransferState> {
             emit(
               state.copyWith(
                 status: TransferStateStatus.readyToSend,
-                errorMessage: 'Transfer rejected by receiver.',
+                errorMessage: 'Receiver cancelled the request',
+                statusMessage: 'Receiver cancelled the request',
               ),
             );
 
@@ -494,6 +508,7 @@ class TransferCubit extends Cubit<TransferState> {
   /// Called when the user toggles the service ON without a file staged.
   Future<void> startReceiverListening() async {
     _receiverTapSub?.cancel();
+    _cancelEventSub?.cancel();
     debugPrint('[TapShare-RT] [RECEIVER] Listening for incoming tap events...');
 
     // Try to get our local LAN IP so we can broadcast it to the sender
@@ -523,6 +538,23 @@ class TransferCubit extends Cubit<TransferState> {
     // Ensure state is idle + receiver so tap listener can fire
     emit(const TransferState(status: TransferStateStatus.idle, isReceiver: true));
 
+    _cancelEventSub = _proximityService.cancelEvents.listen((peerId) {
+      if (state.status == TransferStateStatus.receivingRequest && state.peerId == peerId) {
+        debugPrint('[TapShare-RT] [RECEIVER] Peer cancelled the request. Reverting to idle.');
+        NotificationService.dismissIncomingTapNotification();
+        emit(state.copyWith(
+          status: TransferStateStatus.error,
+          errorMessage: 'Sender cancelled the request',
+        ));
+        
+        Future.delayed(const Duration(milliseconds: 2500), () {
+          if (!isClosed && state.status == TransferStateStatus.error) {
+            startReceiverListening();
+          }
+        });
+      }
+    });
+
     _receiverTapSub = _proximityService.tapEvents.listen((event) {
       if (state.status == TransferStateStatus.idle) {
         debugPrint(
@@ -539,8 +571,8 @@ class TransferCubit extends Cubit<TransferState> {
           return;
         }
 
-        // Stop scanning to prevent duplicate taps while processing
-        _proximityService.stopDiscovery();
+        // Keep scanning so we can hear if the sender broadcasts a CANCEL (0x05) packet!
+        // We will ignore duplicate taps because state.status is no longer idle.
         _proximityService.triggerTactileFeedback();
 
         String fileName = 'Incoming file';
@@ -575,10 +607,25 @@ class TransferCubit extends Cubit<TransferState> {
         final inForeground = lifecycle == AppLifecycleState.resumed;
 
         if (!inForeground) {
-          NotificationService.showIncomingTapNotification(
-            senderName: event.device.deviceName,
-            fileName: fileName,
-          );
+          FlutterOverlayWindow.isPermissionGranted().then((granted) {
+            if (granted) {
+              FlutterOverlayWindow.showOverlay(
+                height: 380, // Matches the bottom sheet height roughly
+                width: WindowSize.matchParent,
+                alignment: OverlayAlignment.bottomCenter,
+                flag: OverlayFlag.focusPointer,
+              );
+              // Send the sender's name to the overlay isolate
+              Future.delayed(const Duration(milliseconds: 100), () {
+                FlutterOverlayWindow.shareData({'senderName': event.device.deviceName});
+              });
+            } else {
+              NotificationService.showIncomingTapNotification(
+                senderName: event.device.deviceName,
+                fileName: fileName,
+              );
+            }
+          });
         }
 
         // Dismiss animation after delay
@@ -754,6 +801,11 @@ class TransferCubit extends Cubit<TransferState> {
     NotificationService.cancelTransferNotification();
     
     final wasReceiver = state.isReceiver;
+    
+    if (!wasReceiver) {
+      // If we are the sender, broadcast a cancel packet so the receiver knows!
+      _proximityService.sendCancelAck();
+    }
     
     emit(
       state.copyWith(

@@ -31,6 +31,8 @@ class TransferState extends Equatable {
   // Tap animation trigger
   final bool showTapAnimation;
   final bool showSuccessAnimation;
+  // Optional explicit text to display for the current status
+  final String? statusMessage;
 
   const TransferState({
     this.status = TransferStateStatus.idle,
@@ -47,6 +49,7 @@ class TransferState extends Equatable {
     this.incomingSenderName,
     this.showTapAnimation = false,
     this.showSuccessAnimation = false,
+    this.statusMessage,
   });
 
   TransferState copyWith({
@@ -64,6 +67,7 @@ class TransferState extends Equatable {
     String? incomingSenderName,
     bool? showTapAnimation,
     bool? showSuccessAnimation,
+    String? statusMessage,
   }) {
     return TransferState(
       status: status ?? this.status,
@@ -80,6 +84,7 @@ class TransferState extends Equatable {
       incomingSenderName: incomingSenderName ?? this.incomingSenderName,
       showTapAnimation: showTapAnimation ?? this.showTapAnimation,
       showSuccessAnimation: showSuccessAnimation ?? this.showSuccessAnimation,
+      statusMessage: statusMessage ?? this.statusMessage,
     );
   }
 
@@ -99,5 +104,6 @@ class TransferState extends Equatable {
     incomingSenderName,
     showTapAnimation,
     showSuccessAnimation,
+    statusMessage,
   ];
 }

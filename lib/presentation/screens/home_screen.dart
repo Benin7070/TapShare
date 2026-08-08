@@ -32,6 +32,7 @@ class _HomeScreenState extends State<HomeScreen> {
   bool _isLoading = false;
   bool _hasPermissions = false;
   bool _isCheckingIntent = true;
+  bool _isIncomingSheetShowing = false;
 
   @override
   void initState() {
@@ -287,6 +288,9 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   void _showIncomingRequestSheet(TransferState state) {
+    if (_isIncomingSheetShowing) return;
+    _isIncomingSheetShowing = true;
+
     showModalBottomSheet(
       context: context,
       isDismissible: false,
@@ -298,15 +302,26 @@ class _HomeScreenState extends State<HomeScreen> {
         fileName: state.incomingFileName ?? 'File',
         fileSize: state.incomingFileSize ?? 0,
         onAccept: () {
+          _isIncomingSheetShowing = false;
           Navigator.of(ctx).pop();
           context.read<TransferCubit>().acceptIncomingTransfer();
         },
         onReject: () {
+          _isIncomingSheetShowing = false;
           Navigator.of(ctx).pop();
           context.read<TransferCubit>().rejectIncomingTransfer();
         },
       ),
-    );
+    ).then((_) {
+      _isIncomingSheetShowing = false;
+    });
+  }
+
+  void _dismissIncomingRequestSheet() {
+    if (_isIncomingSheetShowing && mounted) {
+      _isIncomingSheetShowing = false;
+      Navigator.of(context, rootNavigator: true).pop();
+    }
   }
 
   @override
@@ -319,6 +334,11 @@ class _HomeScreenState extends State<HomeScreen> {
           prev.status != curr.status ||
           prev.showTapAnimation != curr.showTapAnimation,
       listener: (context, state) {
+        // Automatically dismiss bottom sheet if state changed away from receivingRequest
+        if (state.status != TransferStateStatus.receivingRequest) {
+          _dismissIncomingRequestSheet();
+        }
+
         // Show incoming request bottom sheet when receiver gets a tap
         if (state.status == TransferStateStatus.receivingRequest &&
             !state.showTapAnimation) {
@@ -558,27 +578,30 @@ class _HomeScreenState extends State<HomeScreen> {
 
         switch (state.status) {
           case TransferStateStatus.readyToSend:
-            statusText = 'FILE READY — TAP TO SHARE';
+            statusText = state.statusMessage ?? 'FILE READY — TAP TO SHARE';
             statusColor = const Color(0xFF6C63FF);
+          case TransferStateStatus.waitingForAck:
+            statusText = state.statusMessage ?? 'WAITING FOR ACK...';
+            statusColor = Colors.orangeAccent;
           case TransferStateStatus.receivingRequest:
-            statusText = 'INCOMING REQUEST';
+            statusText = state.statusMessage ?? 'INCOMING REQUEST';
             statusColor = Colors.amber;
           case TransferStateStatus.handshaking:
-            statusText = 'ESTABLISHING CONNECTION...';
+            statusText = state.statusMessage ?? 'ESTABLISHING CONNECTION...';
             statusColor = Colors.orange;
           case TransferStateStatus.transferring:
-            statusText = 'TRANSFERRING...';
+            statusText = state.statusMessage ?? 'TRANSFERRING...';
             statusColor = activeColor;
           case TransferStateStatus.completed:
-            statusText = 'TRANSFER COMPLETE ✓';
+            statusText = state.statusMessage ?? 'TRANSFER COMPLETE ✓';
             statusColor = activeColor;
           case TransferStateStatus.error:
-            statusText = 'TRANSFER FAILED';
+            statusText = state.statusMessage ?? 'TRANSFER FAILED';
             statusColor = Colors.redAccent;
           default:
-            statusText = _isRunning
+            statusText = state.statusMessage ?? (_isRunning
                 ? 'SERVICE ACTIVE — READY TO TAP'
-                : 'SERVICE INACTIVE';
+                : 'SERVICE INACTIVE');
             statusColor = _isRunning ? activeColor : Colors.white70;
         }
 
@@ -821,7 +844,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         ? 'ESTABLISHING CONNECTION...'
                         : '${state.isReceiver ? 'RECEIVING FROM' : 'SENDING TO'} ${(state.peerName ?? 'NEARBY PEER').toUpperCase()}'));
 
-        final String subtitleText = isError
+        final String subtitleText = state.statusMessage ?? (isError
             ? (state.errorMessage ?? 'Transaction failed. Please try again.')
             : (isComplete
                   ? 'Successfully ${state.isReceiver ? 'received from' : 'sent to'} ${state.peerName ?? 'peer'}'
@@ -829,7 +852,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         ? 'Connecting with ${state.peerName ?? 'Nearby Device'}'
                         : (progress?.fileName ??
                               state.activeFile?.name ??
-                              'File transfer in progress')));
+                              'File transfer in progress'))));
 
         return AnimatedContainer(
           duration: const Duration(milliseconds: 300),

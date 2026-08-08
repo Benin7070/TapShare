@@ -59,9 +59,13 @@ def deploy_to_device(device_id, apk_path):
     run_cmd(['adb', '-s', device_id, 'install', '-r', apk_path])
     
     # Grant permissions
-    print(f"[{device_id}] Granting permissions...")
+    print(f"[{device_id}] Granting runtime permissions...")
     for perm in PERMISSIONS:
         run_cmd(['adb', '-s', device_id, 'shell', 'pm', 'grant', PACKAGE_NAME, perm], check=False)
+        
+    # Grant Overlay permission (SYSTEM_ALERT_WINDOW) via AppOps
+    print(f"[{device_id}] Granting Overlay permission (SYSTEM_ALERT_WINDOW)...")
+    run_cmd(['adb', '-s', device_id, 'shell', 'appops', 'set', PACKAGE_NAME, 'SYSTEM_ALERT_WINDOW', 'allow'], check=False)
         
     # Launch app
     print(f"[{device_id}] Launching application...")
